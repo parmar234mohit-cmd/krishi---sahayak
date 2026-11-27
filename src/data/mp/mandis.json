@@ -1,0 +1,2950 @@
+{
+  "state": "Madhya Pradesh",
+  "stateId": 19,
+  "source": "Directorate of Marketing & Inspection (DMI), AGMARKNET, Ministry of Agriculture & Farmers Welfare, GoI",
+  "lastUpdated": "2026-11-22T16:54:50.472Z",
+  "totalDistricts": 55,
+  "totalMandis": 435,
+  "districts": {
+    "Shajapur": {
+      "districtId": 328,
+      "districtName": "Shajapur",
+      "mandis": [
+        {
+          "id": 1236,
+          "name": "Agar APMC",
+          "isFV": false,
+          "nameHi": "आगर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3286,
+          "name": "Akodiya APMC",
+          "isFV": false,
+          "nameHi": "अकोदिया मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2353,
+          "name": "Badod APMC",
+          "isFV": false,
+          "nameHi": "बड़ौद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2647,
+          "name": "Berachha APMC",
+          "isFV": false,
+          "nameHi": "बेरछा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2103,
+          "name": "Kalapipal APMC",
+          "isFV": false,
+          "nameHi": "कालापीपल मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2337,
+          "name": "Maksi APMC",
+          "isFV": false,
+          "nameHi": "मक्सी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2342,
+          "name": "Momanbadodiya APMC",
+          "isFV": false,
+          "nameHi": "मोमन बड़ोदिया मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2097,
+          "name": "Shajapur APMC",
+          "isFV": false,
+          "nameHi": "शाजापुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1086,
+          "name": "Shujalpur APMC",
+          "isFV": false,
+          "nameHi": "शुजालपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4418,
+          "name": "Akodiya(F&V) APMC",
+          "isFV": true,
+          "nameHi": "अकोदिया मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4437,
+          "name": "Berachha (F&V) APMC",
+          "isFV": true,
+          "nameHi": "बेरछा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4475,
+          "name": "Kalapipal(F&V) APMC",
+          "isFV": true,
+          "nameHi": "कालापीपल मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4500,
+          "name": "Maksi(F&V) APMC",
+          "isFV": true,
+          "nameHi": "मक्सी मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4508,
+          "name": "Momanbadodiya(F&V) APMC",
+          "isFV": true,
+          "nameHi": "मोमन बड़ोदिया मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3058,
+          "name": "Shajapur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "शाजापुर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4544,
+          "name": "Shujalpur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "शुजालपुर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Mandla": {
+      "districtId": 314,
+      "districtName": "Mandla",
+      "mandis": [
+        {
+          "id": 2366,
+          "name": "Krishi Upaj Mandi Samiti Bichhiya",
+          "isFV": false,
+          "nameHi": "Krishi Upaj Mandi Samiti Bichhiya मंडी (कृषि उपज)"
+        },
+        {
+          "id": 791,
+          "name": "Mandla APMC",
+          "isFV": false,
+          "nameHi": "मंडला मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2646,
+          "name": "Nainpur APMC",
+          "isFV": false,
+          "nameHi": "नैनपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4443,
+          "name": "Bichhiya (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Bichhiya मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4504,
+          "name": "Mandla(F&V) APMC",
+          "isFV": true,
+          "nameHi": "मंडला मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Sidhi": {
+      "districtId": 332,
+      "districtName": "Sidhi",
+      "mandis": [
+        {
+          "id": 792,
+          "name": "Sidhi APMC",
+          "isFV": false,
+          "nameHi": "सीधी मंडी (कृषि उपज)"
+        }
+      ]
+    },
+    "Mandsaur": {
+      "districtId": 315,
+      "districtName": "Mandsaur",
+      "mandis": [
+        {
+          "id": 3106,
+          "name": "Bhanpura APMC",
+          "isFV": false,
+          "nameHi": "भानपुरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3773,
+          "name": "Daloda APMC",
+          "isFV": false,
+          "nameHi": "Daloda मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3285,
+          "name": "Garoth APMC",
+          "isFV": false,
+          "nameHi": "गरोठ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 522,
+          "name": "Mandsaur APMC",
+          "isFV": false,
+          "nameHi": "मंदसौर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2336,
+          "name": "Piplya APMC",
+          "isFV": false,
+          "nameHi": "Piplya मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2325,
+          "name": "Shamgarh APMC",
+          "isFV": false,
+          "nameHi": "Shamgarh मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2662,
+          "name": "Sitamau APMC",
+          "isFV": false,
+          "nameHi": "सीतामऊ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2123,
+          "name": "Suvasra APMC",
+          "isFV": false,
+          "nameHi": "Suvasra मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4441,
+          "name": "Bhanpura(F&V) APMC",
+          "isFV": true,
+          "nameHi": "भानपुरा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4457,
+          "name": "Garoth(F&V) APMC",
+          "isFV": true,
+          "nameHi": "गरोठ मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3055,
+          "name": "Mandsaur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "मंदसौर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4525,
+          "name": "Piplya (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Piplya मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3056,
+          "name": "Shamgarh(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Shamgarh मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4547,
+          "name": "Sitamau(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सीतामऊ मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4552,
+          "name": "Suvasra(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Suvasra मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Panna": {
+      "districtId": 319,
+      "districtName": "Panna",
+      "mandis": [
+        {
+          "id": 2357,
+          "name": "Ajaygarh APMC",
+          "isFV": false,
+          "nameHi": "Ajaygarh मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2346,
+          "name": "Devandranagar APMC",
+          "isFV": false,
+          "nameHi": "Devandranagar मंडी (कृषि उपज)"
+        },
+        {
+          "id": 788,
+          "name": "Panna APMC",
+          "isFV": false,
+          "nameHi": "पन्ना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3782,
+          "name": "Pawai APMC",
+          "isFV": false,
+          "nameHi": "पवई मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3783,
+          "name": "Simariya APMC",
+          "isFV": false,
+          "nameHi": "Simariya मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4520,
+          "name": "Panna(F&V) APMC",
+          "isFV": true,
+          "nameHi": "पन्ना मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Morena": {
+      "districtId": 316,
+      "districtName": "Morena",
+      "mandis": [
+        {
+          "id": 2663,
+          "name": "Ambaha APMC",
+          "isFV": false,
+          "nameHi": "अम्बाह मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3777,
+          "name": "Banmorkalan APMC",
+          "isFV": false,
+          "nameHi": "Banmorkalan मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3002,
+          "name": "Jora APMC",
+          "isFV": false,
+          "nameHi": "Jora मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1239,
+          "name": "Kailaras APMC",
+          "isFV": false,
+          "nameHi": "कैलारस मंडी (कृषि उपज)"
+        },
+        {
+          "id": 530,
+          "name": "Morena APMC",
+          "isFV": false,
+          "nameHi": "मुरैना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2367,
+          "name": "Porsa APMC",
+          "isFV": false,
+          "nameHi": "पोरसा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2121,
+          "name": "Sabalgarh APMC",
+          "isFV": false,
+          "nameHi": "सबलगढ़ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4422,
+          "name": "Ambaha (F&V) APMC",
+          "isFV": true,
+          "nameHi": "अम्बाह मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4473,
+          "name": "Jora(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Jora मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4474,
+          "name": "Kailaras(F&V) APMC",
+          "isFV": true,
+          "nameHi": "कैलारस मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3064,
+          "name": "Morena(F&V) APMC",
+          "isFV": true,
+          "nameHi": "मुरैना मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3065,
+          "name": "Porsa(F&V) APMC",
+          "isFV": true,
+          "nameHi": "पोरसा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4532,
+          "name": "Sabalgarh(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सबलगढ़ मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Rewa": {
+      "districtId": 323,
+      "districtName": "Rewa",
+      "mandis": [
+        {
+          "id": 1247,
+          "name": "Baikunthpur APMC",
+          "isFV": false,
+          "nameHi": "बैकुंठपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2651,
+          "name": "Chaakghat APMC",
+          "isFV": false,
+          "nameHi": "Chaakghat मंडी (कृषि उपज)"
+        },
+        {
+          "id": 536,
+          "name": "Rewa APMC",
+          "isFV": false,
+          "nameHi": "रीवा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4430,
+          "name": "Baikunthpur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बैकुंठपुर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4444,
+          "name": "Chaakghat (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Chaakghat मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4531,
+          "name": "Rewa(F&V) APMC",
+          "isFV": true,
+          "nameHi": "रीवा मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Chhindwara": {
+      "districtId": 298,
+      "districtName": "Chhindwara",
+      "mandis": [
+        {
+          "id": 3789,
+          "name": "Amarwda APMC",
+          "isFV": false,
+          "nameHi": "Amarwda मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1245,
+          "name": "Chaurai APMC",
+          "isFV": false,
+          "nameHi": "Chaurai मंडी (कृषि उपज)"
+        },
+        {
+          "id": 517,
+          "name": "Chhindwara APMC",
+          "isFV": false,
+          "nameHi": "छिंदवाड़ा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4448,
+          "name": "Chaurai (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Chaurai मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3075,
+          "name": "Chhindwara(F&V) APMC",
+          "isFV": true,
+          "nameHi": "छिंदवाड़ा मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Narsinghpur": {
+      "districtId": 317,
+      "districtName": "Narsinghpur",
+      "mandis": [
+        {
+          "id": 2090,
+          "name": "Gadarwada APMC",
+          "isFV": false,
+          "nameHi": "Gadarwada मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2094,
+          "name": "Gotegaon APMC",
+          "isFV": false,
+          "nameHi": "गोटेगांव मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2081,
+          "name": "Kareli APMC",
+          "isFV": false,
+          "nameHi": "करेली मंडी (कृषि उपज)"
+        },
+        {
+          "id": 533,
+          "name": "Narsinghpur APMC",
+          "isFV": false,
+          "nameHi": "नरसिंहपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2340,
+          "name": "Tendukheda APMC",
+          "isFV": false,
+          "nameHi": "तेन्दूखेड़ा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4454,
+          "name": "Gadarwada (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Gadarwada मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4461,
+          "name": "Gotegaon(F&V) APMC",
+          "isFV": true,
+          "nameHi": "गोटेगांव मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4477,
+          "name": "Kareli(F&V) APMC",
+          "isFV": true,
+          "nameHi": "करेली मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4514,
+          "name": "Narsinghpur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "नरसिंहपुर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Rajgarh": {
+      "districtId": 321,
+      "districtName": "Rajgarh",
+      "mandis": [
+        {
+          "id": 1660,
+          "name": "Biaora APMC",
+          "isFV": false,
+          "nameHi": "ब्यावरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2350,
+          "name": "Chhapiheda APMC",
+          "isFV": false,
+          "nameHi": "Chhapiheda मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2104,
+          "name": "Jeerapur APMC",
+          "isFV": false,
+          "nameHi": "Jeerapur मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2327,
+          "name": "Khilchipur APMC",
+          "isFV": false,
+          "nameHi": "खिलचीपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2348,
+          "name": "Khujner APMC",
+          "isFV": false,
+          "nameHi": "Khujner मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2323,
+          "name": "Kurawar APMC",
+          "isFV": false,
+          "nameHi": "Kurawar मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2644,
+          "name": "Machalpur APMC",
+          "isFV": false,
+          "nameHi": "माचलपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2086,
+          "name": "Narsinghgarh APMC",
+          "isFV": false,
+          "nameHi": "नरसिंहगढ़ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2085,
+          "name": "Pachaur APMC",
+          "isFV": false,
+          "nameHi": "Pachaur मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2334,
+          "name": "Sarangpur APMC",
+          "isFV": false,
+          "nameHi": "सारंगपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2656,
+          "name": "Suthalia APMC",
+          "isFV": false,
+          "nameHi": "Suthalia मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4442,
+          "name": "Biaora(F&V) APMC",
+          "isFV": true,
+          "nameHi": "ब्यावरा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4471,
+          "name": "Jeerapur (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Jeerapur मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4488,
+          "name": "Khujner(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Khujner मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4496,
+          "name": "Machalpur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "माचलपुर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4513,
+          "name": "Narsinghgarh(F&V) APMC",
+          "isFV": true,
+          "nameHi": "नरसिंहगढ़ मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4518,
+          "name": "Pachaur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Pachaur मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4536,
+          "name": "Sarangpur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सारंगपुर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Seoni": {
+      "districtId": 327,
+      "districtName": "Seoni",
+      "mandis": [
+        {
+          "id": 3006,
+          "name": "Barghat APMC",
+          "isFV": false,
+          "nameHi": "बरघाट मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2661,
+          "name": "Chhpara APMC",
+          "isFV": false,
+          "nameHi": "Chhpara मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2653,
+          "name": "Ghansour APMC",
+          "isFV": false,
+          "nameHi": "Ghansour मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2120,
+          "name": "Keolari APMC",
+          "isFV": false,
+          "nameHi": "केवलारी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2658,
+          "name": "Lakhnadon APMC",
+          "isFV": false,
+          "nameHi": "लखनादौन मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3790,
+          "name": "Palari APMC",
+          "isFV": false,
+          "nameHi": "Palari मंडी (कृषि उपज)"
+        },
+        {
+          "id": 537,
+          "name": "Seoni APMC",
+          "isFV": false,
+          "nameHi": "सिवनी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4435,
+          "name": "Barghat(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बरघाट मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4446,
+          "name": "Chhpara (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Chhpara मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4459,
+          "name": "Ghansour (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Ghansour मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4480,
+          "name": "Keolari (F&V) APMC",
+          "isFV": true,
+          "nameHi": "केवलारी मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3078,
+          "name": "Lakhnadon(F&V) APMC",
+          "isFV": true,
+          "nameHi": "लखनादौन मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4519,
+          "name": "Palari(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Palari मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4540,
+          "name": "Seoni(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सिवनी मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Sheopur": {
+      "districtId": 330,
+      "districtName": "Sheopur",
+      "mandis": [
+        {
+          "id": 2326,
+          "name": "Sheopurbadod APMC",
+          "isFV": false,
+          "nameHi": "श्योपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1087,
+          "name": "Sheopurkalan APMC",
+          "isFV": false,
+          "nameHi": "श्योपुरकलां मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2654,
+          "name": "Vijaypur APMC",
+          "isFV": false,
+          "nameHi": "विजयपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4542,
+          "name": "Sheopurbadod(F&V) APMC",
+          "isFV": true,
+          "nameHi": "श्योपुर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3066,
+          "name": "Sheopurkalan (F&V) APMC",
+          "isFV": true,
+          "nameHi": "श्योपुरकलां मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Dewas": {
+      "districtId": 301,
+      "districtName": "Dewas",
+      "mandis": [
+        {
+          "id": 2728,
+          "name": "Bagli APMC",
+          "isFV": false,
+          "nameHi": "Bagli मंडी (कृषि उपज)"
+        },
+        {
+          "id": 174,
+          "name": "Dewas APMC",
+          "isFV": false,
+          "nameHi": "देवास मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2345,
+          "name": "Haatpipliya APMC",
+          "isFV": false,
+          "nameHi": "Haatpipliya मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2101,
+          "name": "Kannod APMC",
+          "isFV": false,
+          "nameHi": "कन्नौद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1233,
+          "name": "Khategaon APMC",
+          "isFV": false,
+          "nameHi": "खातेगांव मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2320,
+          "name": "Loharda APMC",
+          "isFV": false,
+          "nameHi": "Loharda मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1234,
+          "name": "Sonkatch APMC",
+          "isFV": false,
+          "nameHi": "Sonkatch मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3054,
+          "name": "Dewas(F&V) APMC",
+          "isFV": true,
+          "nameHi": "देवास मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4463,
+          "name": "Haatpipliya (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Haatpipliya मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4476,
+          "name": "Kannod(F&V) APMC",
+          "isFV": true,
+          "nameHi": "कन्नौद मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4485,
+          "name": "Khategaon(F&V) APMC",
+          "isFV": true,
+          "nameHi": "खातेगांव मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4495,
+          "name": "Loharda(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Loharda मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4548,
+          "name": "Sonkatch (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Sonkatch मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Ujjain": {
+      "districtId": 335,
+      "districtName": "Ujjain",
+      "mandis": [
+        {
+          "id": 2082,
+          "name": "Badnagar APMC",
+          "isFV": false,
+          "nameHi": "बड़नगर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2333,
+          "name": "Khachrod APMC",
+          "isFV": false,
+          "nameHi": "खाचरौद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1231,
+          "name": "Mahidpur APMC",
+          "isFV": false,
+          "nameHi": "महिदपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2118,
+          "name": "Nagda APMC",
+          "isFV": false,
+          "nameHi": "नागदा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1232,
+          "name": "Tarana APMC",
+          "isFV": false,
+          "nameHi": "तराना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 186,
+          "name": "Ujjain APMC",
+          "isFV": false,
+          "nameHi": "उज्जैन मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2341,
+          "name": "Unhel APMC",
+          "isFV": false,
+          "nameHi": "Unhel मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4426,
+          "name": "Badnagar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बड़नगर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4481,
+          "name": "Khachrod (F&V) APMC",
+          "isFV": true,
+          "nameHi": "खाचरौद मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4498,
+          "name": "Mahidpur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "महिदपुर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4511,
+          "name": "Nagda(F&V) APMC",
+          "isFV": true,
+          "nameHi": "नागदा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4554,
+          "name": "Tarana(F&V) APMC",
+          "isFV": true,
+          "nameHi": "तराना मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3053,
+          "name": "Ujjain(F&V) APMC",
+          "isFV": true,
+          "nameHi": "उज्जैन मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4558,
+          "name": "Unhel(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Unhel मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Sehore": {
+      "districtId": 326,
+      "districtName": "Sehore",
+      "mandis": [
+        {
+          "id": 4416,
+          "name": "Ashta  APMC",
+          "isFV": false,
+          "nameHi": "आष्टा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 528,
+          "name": "Ashta APMC",
+          "isFV": false,
+          "nameHi": "आष्टा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2666,
+          "name": "Baktara APMC",
+          "isFV": false,
+          "nameHi": "बक्तरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1659,
+          "name": "Bherunda (Nasrullaganj) APMC",
+          "isFV": false,
+          "nameHi": "भैरूंदा (नसरुल्लागंज) मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2642,
+          "name": "Ichhawar APMC",
+          "isFV": false,
+          "nameHi": "इछावर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3769,
+          "name": "Jawar APMC",
+          "isFV": false,
+          "nameHi": "Jawar मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2322,
+          "name": "Rehati APMC",
+          "isFV": false,
+          "nameHi": "Rehati मंडी (कृषि उपज)"
+        },
+        {
+          "id": 526,
+          "name": "Sehore APMC",
+          "isFV": false,
+          "nameHi": "सीहोर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2355,
+          "name": "Shyampur APMC",
+          "isFV": false,
+          "nameHi": "श्यामपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4432,
+          "name": "Baktara(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बक्तरा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4516,
+          "name": "Bherunda (Nasrullaganj) (F&V) APMC",
+          "isFV": true,
+          "nameHi": "भैरूंदा (नसरुल्लागंज) मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4465,
+          "name": "Ichhawar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "इछावर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4468,
+          "name": "Jawar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Jawar मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4530,
+          "name": "Rehati (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Rehati मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4538,
+          "name": "Sehore(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सीहोर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Shivpuri": {
+      "districtId": 331,
+      "districtName": "Shivpuri",
+      "mandis": [
+        {
+          "id": 2331,
+          "name": "Badarwas APMC",
+          "isFV": false,
+          "nameHi": "बदरवास मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3775,
+          "name": "Barad APMC",
+          "isFV": false,
+          "nameHi": "Barad मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2339,
+          "name": "Karera APMC",
+          "isFV": false,
+          "nameHi": "करैरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2124,
+          "name": "Khaniadhana APMC",
+          "isFV": false,
+          "nameHi": "Khaniadhana मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3000,
+          "name": "Khatora APMC",
+          "isFV": false,
+          "nameHi": "Khatora मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2105,
+          "name": "Kolaras APMC",
+          "isFV": false,
+          "nameHi": "कोलारस मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2361,
+          "name": "Magroni APMC",
+          "isFV": false,
+          "nameHi": "Magroni मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2360,
+          "name": "Pichhour APMC",
+          "isFV": false,
+          "nameHi": "Pichhour मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2102,
+          "name": "Pohari APMC",
+          "isFV": false,
+          "nameHi": "पोहरी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3774,
+          "name": "Rannod APMC",
+          "isFV": false,
+          "nameHi": "Rannod मंडी (कृषि उपज)"
+        },
+        {
+          "id": 539,
+          "name": "Shivpuri APMC",
+          "isFV": false,
+          "nameHi": "शिवपुरी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4425,
+          "name": "Badarwas(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बदरवास मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4431,
+          "name": "Barad (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Barad मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4478,
+          "name": "Karera(F&V) APMC",
+          "isFV": true,
+          "nameHi": "करैरा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4483,
+          "name": "Khaniadhana (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Khaniadhana मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4490,
+          "name": "Kolaras(F&V) APMC",
+          "isFV": true,
+          "nameHi": "कोलारस मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4497,
+          "name": "Magroni(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Magroni मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4526,
+          "name": "Pohari (F&V) APMC",
+          "isFV": true,
+          "nameHi": "पोहरी मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3062,
+          "name": "Shivpuri(F&V) APMC",
+          "isFV": true,
+          "nameHi": "शिवपुरी मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Indore": {
+      "districtId": 308,
+      "districtName": "Indore",
+      "mandis": [
+        {
+          "id": 2113,
+          "name": "Gautampura APMC",
+          "isFV": false,
+          "nameHi": "गौतमपुरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3046,
+          "name": "Indore APMC",
+          "isFV": false,
+          "nameHi": "इंदौर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 790,
+          "name": "Mhow (Ambedkar Nagar) APMC",
+          "isFV": false,
+          "nameHi": "महू (डॉ. अंबेडकर नगर) मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2074,
+          "name": "Sanwer APMC",
+          "isFV": false,
+          "nameHi": "सांवेर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4458,
+          "name": "Gautampura(F&V) APMC",
+          "isFV": true,
+          "nameHi": "गौतमपुरा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 179,
+          "name": "Indore(F&V) APMC",
+          "isFV": true,
+          "nameHi": "इंदौर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4506,
+          "name": "Mhow (Ambedkar Nagar) (F&V) APMC",
+          "isFV": true,
+          "nameHi": "महू (डॉ. अंबेडकर नगर) मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4535,
+          "name": "Sanwer(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सांवेर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Agar Malwa": {
+      "districtId": 287,
+      "districtName": "Agar Malwa",
+      "mandis": [
+        {
+          "id": 2114,
+          "name": "Nalkheda APMC",
+          "isFV": false,
+          "nameHi": "नलखेड़ा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3287,
+          "name": "Soyatkalan APMC",
+          "isFV": false,
+          "nameHi": "Soyatkalan मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2347,
+          "name": "Susner APMC",
+          "isFV": false,
+          "nameHi": "सुसनेर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4417,
+          "name": "Agar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "आगर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4427,
+          "name": "Badod(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बड़ौद मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4512,
+          "name": "Nalkheda(F&V) APMC",
+          "isFV": true,
+          "nameHi": "नलखेड़ा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4550,
+          "name": "Soyatkalan(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Soyatkalan मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4551,
+          "name": "Susner(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सुसनेर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Jhabua": {
+      "districtId": 310,
+      "districtName": "Jhabua",
+      "mandis": [
+        {
+          "id": 2115,
+          "name": "Jhabua APMC",
+          "isFV": false,
+          "nameHi": "झाबुआ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1229,
+          "name": "Petlawad APMC",
+          "isFV": false,
+          "nameHi": "पेटलावद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2096,
+          "name": "Thandla APMC",
+          "isFV": false,
+          "nameHi": "थांदला मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4470,
+          "name": "Jhabua(F&V) APMC",
+          "isFV": true,
+          "nameHi": "झाबुआ मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4523,
+          "name": "Petlawad(F&V) APMC",
+          "isFV": true,
+          "nameHi": "पेटलावद मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4555,
+          "name": "Thandla(F&V) APMC",
+          "isFV": true,
+          "nameHi": "थांदला मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Balaghat": {
+      "districtId": 292,
+      "districtName": "Balaghat",
+      "mandis": [
+        {
+          "id": 1082,
+          "name": "Balaghat APMC",
+          "isFV": false,
+          "nameHi": "बालाघाट मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3074,
+          "name": "Balaghat(F&aV) APMC",
+          "isFV": false,
+          "nameHi": "बालाघाट मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2125,
+          "name": "Katangi APMC",
+          "isFV": false,
+          "nameHi": "कटंगी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3788,
+          "name": "Khairlangi APMC",
+          "isFV": false,
+          "nameHi": "Khairlangi मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3003,
+          "name": "Lalbarra APMC",
+          "isFV": false,
+          "nameHi": "Lalbarra मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3004,
+          "name": "Mohgaon APMC",
+          "isFV": false,
+          "nameHi": "Mohgaon मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3005,
+          "name": "Paraswada APMC",
+          "isFV": false,
+          "nameHi": "Paraswada मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2100,
+          "name": "Varaseoni APMC",
+          "isFV": false,
+          "nameHi": "Varaseoni मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4479,
+          "name": "Katangi(F&V) APMC",
+          "isFV": true,
+          "nameHi": "कटंगी मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4482,
+          "name": "Khairlangi (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Khairlangi मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4494,
+          "name": "Lalbarra(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Lalbarra मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4507,
+          "name": "Mohgaon(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Mohgaon मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4521,
+          "name": "Paraswada(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Paraswada मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4559,
+          "name": "Varaseoni (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Varaseoni मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Badwani": {
+      "districtId": 291,
+      "districtName": "Badwani",
+      "mandis": [
+        {
+          "id": 2324,
+          "name": "Anjad APMC",
+          "isFV": false,
+          "nameHi": "अंजड़ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2119,
+          "name": "Badwani APMC",
+          "isFV": false,
+          "nameHi": "Badwani मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2648,
+          "name": "Balwadi APMC",
+          "isFV": false,
+          "nameHi": "Balwadi मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2317,
+          "name": "Khetia APMC",
+          "isFV": false,
+          "nameHi": "Khetia मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1091,
+          "name": "Sendhwa APMC",
+          "isFV": false,
+          "nameHi": "सेंधवा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4423,
+          "name": "Anjad(F&V) APMC",
+          "isFV": true,
+          "nameHi": "अंजड़ मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4429,
+          "name": "Badwani(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Badwani मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4486,
+          "name": "Khetia (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Khetia मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4539,
+          "name": "Sendhwa(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सेंधवा मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Ashoknagar": {
+      "districtId": 290,
+      "districtName": "Ashoknagar",
+      "mandis": [
+        {
+          "id": 177,
+          "name": "Ashoknagar APMC",
+          "isFV": false,
+          "nameHi": "अशोकनगर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3666,
+          "name": "Chanderi APMC",
+          "isFV": false,
+          "nameHi": "चंदेरी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2655,
+          "name": "Isagarh APMC",
+          "isFV": false,
+          "nameHi": "ईसागढ़ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2262,
+          "name": "Mungawali APMC",
+          "isFV": false,
+          "nameHi": "Mungawali मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2999,
+          "name": "Piprai APMC",
+          "isFV": false,
+          "nameHi": "Piprai मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2664,
+          "name": "Shadora APMC",
+          "isFV": false,
+          "nameHi": "Shadora मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3061,
+          "name": "Ashoknagar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "अशोकनगर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4510,
+          "name": "Mungawali(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Mungawali मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Jabalpur": {
+      "districtId": 309,
+      "districtName": "Jabalpur",
+      "mandis": [
+        {
+          "id": 535,
+          "name": "Jabalpur APMC",
+          "isFV": false,
+          "nameHi": "जबलपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3787,
+          "name": "Paatan APMC",
+          "isFV": false,
+          "nameHi": "Paatan मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1608,
+          "name": "Sehora APMC",
+          "isFV": false,
+          "nameHi": "Sehora मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1244,
+          "name": "Shahpura Bhitoni APMC",
+          "isFV": false,
+          "nameHi": "शाहपुरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3071,
+          "name": "Jabalpur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "जबलपुर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4522,
+          "name": "Paatan (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Paatan मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3070,
+          "name": "Sehora (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Sehora मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3072,
+          "name": "Shahpura Bhitoni (F&V) APMC",
+          "isFV": true,
+          "nameHi": "शाहपुरा मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Maihar": {
+      "districtId": 749,
+      "districtName": "Maihar",
+      "mandis": [
+        {
+          "id": 2641,
+          "name": "Amarpatan APMC",
+          "isFV": false,
+          "nameHi": "Amarpatan मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2650,
+          "name": "Maihar APMC",
+          "isFV": false,
+          "nameHi": "मैहर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3007,
+          "name": "Ramnagar APMC",
+          "isFV": false,
+          "nameHi": "Ramnagar मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4421,
+          "name": "Amarpatan(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Amarpatan मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4499,
+          "name": "Maihar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "मैहर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Sagar": {
+      "districtId": 324,
+      "districtName": "Sagar",
+      "mandis": [
+        {
+          "id": 2338,
+          "name": "Bamora APMC",
+          "isFV": false,
+          "nameHi": "Bamora मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2122,
+          "name": "Banda APMC",
+          "isFV": false,
+          "nameHi": "बांदा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2083,
+          "name": "Bina APMC",
+          "isFV": false,
+          "nameHi": "बीना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1241,
+          "name": "Deori APMC",
+          "isFV": false,
+          "nameHi": "देवरी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2117,
+          "name": "Gadakota APMC",
+          "isFV": false,
+          "nameHi": "Gadakota मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3778,
+          "name": "Jaisinagar APMC",
+          "isFV": false,
+          "nameHi": "Jaisinagar मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2652,
+          "name": "Kesli APMC",
+          "isFV": false,
+          "nameHi": "Kesli मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1240,
+          "name": "Khurai APMC",
+          "isFV": false,
+          "nameHi": "खुरई मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3400,
+          "name": "Malthone APMC",
+          "isFV": false,
+          "nameHi": "Malthone मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2335,
+          "name": "Rahatgarh APMC",
+          "isFV": false,
+          "nameHi": "राहतगढ़ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2116,
+          "name": "Rehli APMC",
+          "isFV": false,
+          "nameHi": "रेहली मंडी (कृषि उपज)"
+        },
+        {
+          "id": 525,
+          "name": "Sagar APMC",
+          "isFV": false,
+          "nameHi": "सागर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2359,
+          "name": "Shahagarh APMC",
+          "isFV": false,
+          "nameHi": "Shahagarh मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4451,
+          "name": "Deori (F&V) APMC",
+          "isFV": true,
+          "nameHi": "देवरी मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4453,
+          "name": "Gadakota(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Gadakota मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4489,
+          "name": "Khurai(F&V) APMC",
+          "isFV": true,
+          "nameHi": "खुरई मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4501,
+          "name": "Malthone(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Malthone मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4529,
+          "name": "Rehli(F&V) APMC",
+          "isFV": true,
+          "nameHi": "रेहली मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3067,
+          "name": "Sagar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सागर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Khandwa": {
+      "districtId": 312,
+      "districtName": "Khandwa",
+      "mandis": [
+        {
+          "id": 2349,
+          "name": "Harsood APMC",
+          "isFV": false,
+          "nameHi": "हरसूद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 523,
+          "name": "Khandwa APMC",
+          "isFV": false,
+          "nameHi": "खंडवा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3969,
+          "name": "Mundi APMC",
+          "isFV": false,
+          "nameHi": "Mundi मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2107,
+          "name": "Pandhana APMC",
+          "isFV": false,
+          "nameHi": "पंधाना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3050,
+          "name": "Khandwa(F&V) APMC",
+          "isFV": true,
+          "nameHi": "खंडवा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3051,
+          "name": "Pandhana(F&V) APMC",
+          "isFV": true,
+          "nameHi": "पंधाना मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Vidisha": {
+      "districtId": 337,
+      "districtName": "Vidisha",
+      "mandis": [
+        {
+          "id": 187,
+          "name": "Ganjbasoda APMC",
+          "isFV": false,
+          "nameHi": "Ganjbasoda मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2998,
+          "name": "Gulabganj APMC",
+          "isFV": false,
+          "nameHi": "Gulabganj मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2369,
+          "name": "Kurwai APMC",
+          "isFV": false,
+          "nameHi": "कुरवाई मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2643,
+          "name": "Lateri APMC",
+          "isFV": false,
+          "nameHi": "लटेरी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2332,
+          "name": "Shamshabad APMC",
+          "isFV": false,
+          "nameHi": "शमशाबाद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2084,
+          "name": "Sironj APMC",
+          "isFV": false,
+          "nameHi": "सिरोंज मंडी (कृषि उपज)"
+        },
+        {
+          "id": 188,
+          "name": "Vidisha APMC",
+          "isFV": false,
+          "nameHi": "विदिशा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4456,
+          "name": "Ganjbasoda(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Ganjbasoda मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4560,
+          "name": "Vidisha(F&V) APMC",
+          "isFV": true,
+          "nameHi": "विदिशा मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Neemuch": {
+      "districtId": 318,
+      "districtName": "Neemuch",
+      "mandis": [
+        {
+          "id": 2727,
+          "name": "Javad APMC",
+          "isFV": false,
+          "nameHi": "जावद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2111,
+          "name": "Manasa APMC",
+          "isFV": false,
+          "nameHi": "मनासा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 182,
+          "name": "Neemuch APMC",
+          "isFV": false,
+          "nameHi": "नीमच मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4467,
+          "name": "Javad (F&V) APMC",
+          "isFV": true,
+          "nameHi": "जावद मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4502,
+          "name": "Manasa(F&V) APMC",
+          "isFV": true,
+          "nameHi": "मनासा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4515,
+          "name": "Neemuch(F&V) APMC",
+          "isFV": true,
+          "nameHi": "नीमच मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Ratlam": {
+      "districtId": 322,
+      "districtName": "Ratlam",
+      "mandis": [
+        {
+          "id": 1235,
+          "name": "A lot APMC",
+          "isFV": false,
+          "nameHi": "A lot मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1085,
+          "name": "Jaora APMC",
+          "isFV": false,
+          "nameHi": "जावरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 527,
+          "name": "Ratlam APMC",
+          "isFV": false,
+          "nameHi": "रतलाम मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2088,
+          "name": "Sailana APMC",
+          "isFV": false,
+          "nameHi": "सैलाना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2365,
+          "name": "Taal APMC",
+          "isFV": false,
+          "nameHi": "Taal मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4420,
+          "name": "A lot (F&V) APMC",
+          "isFV": true,
+          "nameHi": "A lot मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4469,
+          "name": "Jaora (F&V) APMC",
+          "isFV": true,
+          "nameHi": "जावरा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3057,
+          "name": "Ratlam(F&V) APMC",
+          "isFV": true,
+          "nameHi": "रतलाम मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4533,
+          "name": "Sailana(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सैलाना मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4553,
+          "name": "Taal(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Taal मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Bhind": {
+      "districtId": 294,
+      "districtName": "Bhind",
+      "mandis": [
+        {
+          "id": 2645,
+          "name": "Alampur APMC",
+          "isFV": false,
+          "nameHi": "आलमपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 532,
+          "name": "Bhind APMC",
+          "isFV": false,
+          "nameHi": "भिंड मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1238,
+          "name": "Gohad APMC",
+          "isFV": false,
+          "nameHi": "गोहद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2363,
+          "name": "Lahar APMC",
+          "isFV": false,
+          "nameHi": "लहार मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3001,
+          "name": "Mehgaon APMC",
+          "isFV": false,
+          "nameHi": "Mehgaon मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2660,
+          "name": "Mow APMC",
+          "isFV": false,
+          "nameHi": "Mow मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4419,
+          "name": "Alampur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "आलमपुर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3063,
+          "name": "Bhind(F&V) APMC",
+          "isFV": true,
+          "nameHi": "भिंड मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4460,
+          "name": "Gohad(F&V) APMC",
+          "isFV": true,
+          "nameHi": "गोहद मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4492,
+          "name": "Lahar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "लहार मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4505,
+          "name": "Mehgaon(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Mehgaon मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Chhatarpur": {
+      "districtId": 297,
+      "districtName": "Chhatarpur",
+      "mandis": [
+        {
+          "id": 2110,
+          "name": "Badamalhera APMC",
+          "isFV": false,
+          "nameHi": "Badamalhera मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3780,
+          "name": "Bakswaha APMC",
+          "isFV": false,
+          "nameHi": "Bakswaha मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3779,
+          "name": "Bijawar APMC",
+          "isFV": false,
+          "nameHi": "बिजावर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 789,
+          "name": "Chhatarpur APMC",
+          "isFV": false,
+          "nameHi": "छतरपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2319,
+          "name": "Harpalpur APMC",
+          "isFV": false,
+          "nameHi": "हरपालपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1243,
+          "name": "LavKush Nagar(Laundi) APMC",
+          "isFV": false,
+          "nameHi": "LavKush Nagar(Laundi) मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3781,
+          "name": "Naugaon APMC",
+          "isFV": false,
+          "nameHi": "Naugaon मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2352,
+          "name": "Rajnagar APMC",
+          "isFV": false,
+          "nameHi": "राजनगर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4445,
+          "name": "Chhatarpur (F&V) APMC",
+          "isFV": true,
+          "nameHi": "छतरपुर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Niwadi": {
+      "districtId": 750,
+      "districtName": "Niwadi",
+      "mandis": [
+        {
+          "id": 2108,
+          "name": "Niwadi APMC",
+          "isFV": false,
+          "nameHi": "Niwadi मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3786,
+          "name": "Prithvipur APMC",
+          "isFV": false,
+          "nameHi": "पृथ्वीपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3069,
+          "name": "Niwadi(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Niwadi मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Tikamgarh": {
+      "districtId": 334,
+      "districtName": "Tikamgarh",
+      "mandis": [
+        {
+          "id": 2362,
+          "name": "Jatara APMC",
+          "isFV": false,
+          "nameHi": "जतारा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3784,
+          "name": "Khargapur APMC",
+          "isFV": false,
+          "nameHi": "Khargapur मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3785,
+          "name": "Palera APMC",
+          "isFV": false,
+          "nameHi": "पलेरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 540,
+          "name": "Tikamgarh APMC",
+          "isFV": false,
+          "nameHi": "टीकमगढ़ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4556,
+          "name": "Tikamgarh(F&V) APMC",
+          "isFV": true,
+          "nameHi": "टीकमगढ़ मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Damoh": {
+      "districtId": 299,
+      "districtName": "Damoh",
+      "mandis": [
+        {
+          "id": 541,
+          "name": "Damoh APMC",
+          "isFV": false,
+          "nameHi": "दमोह मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2344,
+          "name": "Hata APMC",
+          "isFV": false,
+          "nameHi": "Hata मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2126,
+          "name": "Javera APMC",
+          "isFV": false,
+          "nameHi": "Javera मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1242,
+          "name": "Patharia APMC",
+          "isFV": false,
+          "nameHi": "Patharia मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3068,
+          "name": "Damoh(F&V) APMC",
+          "isFV": true,
+          "nameHi": "दमोह मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Mauganj": {
+      "districtId": 748,
+      "districtName": "Mauganj",
+      "mandis": [
+        {
+          "id": 2364,
+          "name": "Hanumana APMC",
+          "isFV": false,
+          "nameHi": "Hanumana मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4462,
+          "name": "Hanumana(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Hanumana मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Dindori": {
+      "districtId": 303,
+      "districtName": "Dindori",
+      "mandis": [
+        {
+          "id": 1246,
+          "name": "Dindori APMC",
+          "isFV": false,
+          "nameHi": "डिंडोरी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2358,
+          "name": "Gorakhpur APMC",
+          "isFV": false,
+          "nameHi": "Gorakhpur मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2762,
+          "name": "Shahpura Niwas APMC",
+          "isFV": false,
+          "nameHi": "शाहपुरा मंडी (कृषि उपज)"
+        }
+      ]
+    },
+    "Satna": {
+      "districtId": 325,
+      "districtName": "Satna",
+      "mandis": [
+        {
+          "id": 2092,
+          "name": "Nagod APMC",
+          "isFV": false,
+          "nameHi": "नागौद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 185,
+          "name": "Satna APMC",
+          "isFV": false,
+          "nameHi": "सतना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3079,
+          "name": "Satna(F&V) APMC",
+          "isFV": true,
+          "nameHi": "सतना मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Shehdol": {
+      "districtId": 329,
+      "districtName": "Shehdol",
+      "mandis": [
+        {
+          "id": 2351,
+          "name": "Beohari APMC",
+          "isFV": false,
+          "nameHi": "ब्यौहारी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3008,
+          "name": "Budhar APMC",
+          "isFV": false,
+          "nameHi": "Budhar मंडी (कृषि उपज)"
+        },
+        {
+          "id": 538,
+          "name": "Shahdol APMC",
+          "isFV": false,
+          "nameHi": "शहडोल मंडी (कृषि उपज)"
+        }
+      ]
+    },
+    "Anupur": {
+      "districtId": 289,
+      "districtName": "Anupur",
+      "mandis": [
+        {
+          "id": 2729,
+          "name": "Anuppur APMC",
+          "isFV": false,
+          "nameHi": "अनूपपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3009,
+          "name": "Jaithari APMC",
+          "isFV": false,
+          "nameHi": "Jaithari मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3010,
+          "name": "Kotma APMC",
+          "isFV": false,
+          "nameHi": "कोतमा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4424,
+          "name": "Anuppur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "अनूपपुर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Singroli": {
+      "districtId": 333,
+      "districtName": "Singroli",
+      "mandis": [
+        {
+          "id": 2354,
+          "name": "Singroli APMC",
+          "isFV": false,
+          "nameHi": "Singroli मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4545,
+          "name": "Singroli(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Singroli मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Pandhurna": {
+      "districtId": 747,
+      "districtName": "Pandhurna",
+      "mandis": [
+        {
+          "id": 2075,
+          "name": "Pandhurna APMC",
+          "isFV": false,
+          "nameHi": "पांढुरना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2089,
+          "name": "Saunsar APMC",
+          "isFV": false,
+          "nameHi": "सौंसर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3076,
+          "name": "Pandhurna(F&V) APMC",
+          "isFV": true,
+          "nameHi": "पांढुरना मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4549,
+          "name": "Saunsar (F&V) APMC",
+          "isFV": true,
+          "nameHi": "सौंसर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Narmadapuram": {
+      "districtId": 307,
+      "districtName": "Narmadapuram",
+      "mandis": [
+        {
+          "id": 3772,
+          "name": "Babai (Makhan Nagar) APMC",
+          "isFV": false,
+          "nameHi": "बाबई मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2077,
+          "name": "Banapura APMC",
+          "isFV": false,
+          "nameHi": "Banapura मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2112,
+          "name": "Bankhedi APMC",
+          "isFV": false,
+          "nameHi": "Bankhedi मंडी (कृषि उपज)"
+        },
+        {
+          "id": 519,
+          "name": "Itarsi APMC",
+          "isFV": false,
+          "nameHi": "इटारसी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2667,
+          "name": "Narmadapuram APMC",
+          "isFV": false,
+          "nameHi": "Narmadapuram मंडी (कृषि उपज)"
+        },
+        {
+          "id": 529,
+          "name": "Pipariya APMC",
+          "isFV": false,
+          "nameHi": "पिपरिया मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2109,
+          "name": "Semriharchand APMC",
+          "isFV": false,
+          "nameHi": "Semriharchand मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4433,
+          "name": "Banapura(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Banapura मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4466,
+          "name": "Itarsi(F&V) APMC",
+          "isFV": true,
+          "nameHi": "इटारसी मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4464,
+          "name": "Narmadapuram (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Narmadapuram मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4524,
+          "name": "Pipariya(F&V) APMC",
+          "isFV": true,
+          "nameHi": "पिपरिया मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Gwalior": {
+      "districtId": 305,
+      "districtName": "Gwalior",
+      "mandis": [
+        {
+          "id": 3776,
+          "name": "Bhitarwar APMC",
+          "isFV": false,
+          "nameHi": "Bhitarwar मंडी (कृषि उपज)"
+        },
+        {
+          "id": 178,
+          "name": "Dabra APMC",
+          "isFV": false,
+          "nameHi": "डबरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 521,
+          "name": "Lashkar APMC",
+          "isFV": false,
+          "nameHi": "Lashkar मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4449,
+          "name": "Dabra(F&V) APMC",
+          "isFV": true,
+          "nameHi": "डबरा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3059,
+          "name": "Lashkar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Lashkar मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Datia": {
+      "districtId": 300,
+      "districtName": "Datia",
+      "mandis": [
+        {
+          "id": 2649,
+          "name": "Bhander APMC",
+          "isFV": false,
+          "nameHi": "भांडेर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 542,
+          "name": "Datia APMC",
+          "isFV": false,
+          "nameHi": "दतिया मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2368,
+          "name": "Sevda APMC",
+          "isFV": false,
+          "nameHi": "Sevda मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4440,
+          "name": "Bhander(F&V) APMC",
+          "isFV": true,
+          "nameHi": "भांडेर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4450,
+          "name": "Datia(F&V) APMC",
+          "isFV": true,
+          "nameHi": "दतिया मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Raisen": {
+      "districtId": 320,
+      "districtName": "Raisen",
+      "mandis": [
+        {
+          "id": 2093,
+          "name": "Bareli APMC",
+          "isFV": false,
+          "nameHi": "बरेली मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2106,
+          "name": "Begamganj APMC",
+          "isFV": false,
+          "nameHi": "Begamganj मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2098,
+          "name": "Gairatganj APMC",
+          "isFV": false,
+          "nameHi": "गैरतगंज मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1661,
+          "name": "Obedullaganj APMC",
+          "isFV": false,
+          "nameHi": "Obedullaganj मंडी (कृषि उपज)"
+        },
+        {
+          "id": 534,
+          "name": "Raisen APMC",
+          "isFV": false,
+          "nameHi": "रायसेन मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3771,
+          "name": "Silvani APMC",
+          "isFV": false,
+          "nameHi": "Silvani मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2091,
+          "name": "Udaipura APMC",
+          "isFV": false,
+          "nameHi": "उदयपुरा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4434,
+          "name": "Bareli(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बरेली मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4436,
+          "name": "Begamganj(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Begamganj मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4455,
+          "name": "Gairatganj(F&V) APMC",
+          "isFV": true,
+          "nameHi": "गैरतगंज मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4517,
+          "name": "Obedullaganj(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Obedullaganj मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4527,
+          "name": "Raisen(F&V) APMC",
+          "isFV": true,
+          "nameHi": "रायसेन मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Khargone": {
+      "districtId": 313,
+      "districtName": "Khargone",
+      "mandis": [
+        {
+          "id": 2095,
+          "name": "Badwaha APMC",
+          "isFV": false,
+          "nameHi": "बड़वाह मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3968,
+          "name": "Bedia APMC",
+          "isFV": false,
+          "nameHi": "Bedia मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2079,
+          "name": "Bhikangaon APMC",
+          "isFV": false,
+          "nameHi": "भीकनगांव मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2321,
+          "name": "Karhi APMC",
+          "isFV": false,
+          "nameHi": "Karhi मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2328,
+          "name": "Kasrawad APMC",
+          "isFV": false,
+          "nameHi": "कसरावद मंडी (कृषि उपज)"
+        },
+        {
+          "id": 524,
+          "name": "Khargone APMC",
+          "isFV": false,
+          "nameHi": "खरगोन मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1230,
+          "name": "Sanawad APMC",
+          "isFV": false,
+          "nameHi": "Sanawad मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2343,
+          "name": "Segaon APMC",
+          "isFV": false,
+          "nameHi": "Segaon मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4428,
+          "name": "Badwaha (F&V) APMC",
+          "isFV": true,
+          "nameHi": "बड़वाह मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4484,
+          "name": "Khargone(F&V) APMC",
+          "isFV": true,
+          "nameHi": "खरगोन मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4534,
+          "name": "Sanawad(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Sanawad मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Dhar": {
+      "districtId": 302,
+      "districtName": "Dhar",
+      "mandis": [
+        {
+          "id": 2076,
+          "name": "Badnawar APMC",
+          "isFV": false,
+          "nameHi": "बदनावर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1083,
+          "name": "Dhamnod APMC",
+          "isFV": false,
+          "nameHi": "Dhamnod मंडी (कृषि उपज)"
+        },
+        {
+          "id": 518,
+          "name": "Dhar APMC",
+          "isFV": false,
+          "nameHi": "धार मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2657,
+          "name": "Gandhwani APMC",
+          "isFV": false,
+          "nameHi": "Gandhwani मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1227,
+          "name": "Kukshi APMC",
+          "isFV": false,
+          "nameHi": "कुक्षी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2087,
+          "name": "Manawar APMC",
+          "isFV": false,
+          "nameHi": "मनावर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2318,
+          "name": "Rajgarh APMC",
+          "isFV": false,
+          "nameHi": "राजगढ़ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3048,
+          "name": "Badnawar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बदनावर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4452,
+          "name": "Dhamnod(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Dhamnod मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3047,
+          "name": "Dhar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "धार मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4491,
+          "name": "Kukshi(F&V) APMC",
+          "isFV": true,
+          "nameHi": "कुक्षी मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4503,
+          "name": "Manawar(F&V) APMC",
+          "isFV": true,
+          "nameHi": "मनावर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4528,
+          "name": "Rajgarh(F&V) APMC",
+          "isFV": true,
+          "nameHi": "राजगढ़ मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Betul": {
+      "districtId": 293,
+      "districtName": "Betul",
+      "mandis": [
+        {
+          "id": 531,
+          "name": "Betul APMC",
+          "isFV": false,
+          "nameHi": "बैतूल मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2665,
+          "name": "Bhensdehi APMC",
+          "isFV": false,
+          "nameHi": "Bhensdehi मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1226,
+          "name": "Multai APMC",
+          "isFV": false,
+          "nameHi": "मुलताई मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4438,
+          "name": "Betul(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बैतूल मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4439,
+          "name": "Bhensdehi (F&V) APMC",
+          "isFV": true,
+          "nameHi": "Bhensdehi मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4509,
+          "name": "Multai(F&V) APMC",
+          "isFV": true,
+          "nameHi": "मुलताई मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Harda": {
+      "districtId": 306,
+      "districtName": "Harda",
+      "mandis": [
+        {
+          "id": 1084,
+          "name": "Harda APMC",
+          "isFV": false,
+          "nameHi": "हरदा मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2080,
+          "name": "Khirkiya APMC",
+          "isFV": false,
+          "nameHi": "खिरकिया मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3770,
+          "name": "Sirali APMC",
+          "isFV": false,
+          "nameHi": "Sirali मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2078,
+          "name": "Timarni APMC",
+          "isFV": false,
+          "nameHi": "टिमरनी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3045,
+          "name": "Harda(F&V) APMC",
+          "isFV": true,
+          "nameHi": "हरदा मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4487,
+          "name": "Khirkiya(F&V) APMC",
+          "isFV": true,
+          "nameHi": "खिरकिया मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4546,
+          "name": "Sirali(F&V) APMC",
+          "isFV": true,
+          "nameHi": "Sirali मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4557,
+          "name": "Timarni(F&V) APMC",
+          "isFV": true,
+          "nameHi": "टिमरनी मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Guna": {
+      "districtId": 304,
+      "districtName": "Guna",
+      "mandis": [
+        {
+          "id": 2099,
+          "name": "Aron APMC",
+          "isFV": false,
+          "nameHi": "आरोन मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2330,
+          "name": "Binaganj APMC",
+          "isFV": false,
+          "nameHi": "बीना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 520,
+          "name": "Guna APMC",
+          "isFV": false,
+          "nameHi": "गुना मंडी (कृषि उपज)"
+        },
+        {
+          "id": 1237,
+          "name": "Kumbhraj APMC",
+          "isFV": false,
+          "nameHi": "कुंभराज मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2329,
+          "name": "Maksudangarh APMC",
+          "isFV": false,
+          "nameHi": "Maksudangarh मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2659,
+          "name": "Raghogarh APMC",
+          "isFV": false,
+          "nameHi": "राघोगढ़ मंडी (कृषि उपज)"
+        },
+        {
+          "id": 4415,
+          "name": "Aron (F&V) APMC",
+          "isFV": true,
+          "nameHi": "आरोन मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 3060,
+          "name": "Guna(F&V) APMC",
+          "isFV": true,
+          "nameHi": "गुना मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Alirajpur": {
+      "districtId": 288,
+      "districtName": "Alirajpur",
+      "mandis": [
+        {
+          "id": 1228,
+          "name": "Alirajpur APMC",
+          "isFV": false,
+          "nameHi": "अलीराजपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 2356,
+          "name": "Jobat APMC",
+          "isFV": false,
+          "nameHi": "जोबट मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3049,
+          "name": "Alirajpur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "अलीराजपुर मंडी (फल व सब्जी)"
+        },
+        {
+          "id": 4472,
+          "name": "Jobat(F&V) APMC",
+          "isFV": true,
+          "nameHi": "जोबट मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Bhopal": {
+      "districtId": 295,
+      "districtName": "Bhopal",
+      "mandis": [
+        {
+          "id": 1088,
+          "name": "Berasia APMC",
+          "isFV": false,
+          "nameHi": "बैरसिया मंडी (कृषि उपज)"
+        },
+        {
+          "id": 172,
+          "name": "Bhopal APMC",
+          "isFV": false,
+          "nameHi": "भोपाल मंडी (कृषि उपज)"
+        },
+        {
+          "id": 173,
+          "name": "Bhopal(F&V) APMC",
+          "isFV": true,
+          "nameHi": "भोपाल मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Burhanpur": {
+      "districtId": 296,
+      "districtName": "Burhanpur",
+      "mandis": [
+        {
+          "id": 811,
+          "name": "Burhanpur APMC",
+          "isFV": false,
+          "nameHi": "बुरहानपुर मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3052,
+          "name": "Burhanpur(F&V) APMC",
+          "isFV": true,
+          "nameHi": "बुरहानपुर मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Katni": {
+      "districtId": 311,
+      "districtName": "Katni",
+      "mandis": [
+        {
+          "id": 180,
+          "name": "Katni APMC",
+          "isFV": false,
+          "nameHi": "कटनी मंडी (कृषि उपज)"
+        },
+        {
+          "id": 3073,
+          "name": "Katni(F&V) APMC",
+          "isFV": true,
+          "nameHi": "कटनी मंडी (फल व सब्जी)"
+        }
+      ]
+    },
+    "Umariya": {
+      "districtId": 336,
+      "districtName": "Umariya",
+      "mandis": [
+        {
+          "id": 1248,
+          "name": "Umariya APMC",
+          "isFV": false,
+          "nameHi": "Umariya मंडी (कृषि उपज)"
+        }
+      ]
+    }
+  }
+}

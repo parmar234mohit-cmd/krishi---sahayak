@@ -1,0 +1,497 @@
+[
+  {
+    "id": "390",
+    "name": "ANUPPUR",
+    "nameHi": "अनूपपुर",
+    "lat": 23.1042,
+    "lon": 81.6917,
+    "tehsilCount": 4,
+    "villageCount": 602
+  },
+  {
+    "id": "639",
+    "name": "ALIRAJPUR",
+    "nameHi": "अलीराजपुर",
+    "lat": 22.3045,
+    "lon": 74.3547,
+    "tehsilCount": 5,
+    "villageCount": 544
+  },
+  {
+    "id": "391",
+    "name": "ASHOKNAGAR",
+    "nameHi": "अशोकनगर",
+    "lat": 24.5772,
+    "lon": 77.7275,
+    "tehsilCount": 8,
+    "villageCount": 908
+  },
+  {
+    "id": "667",
+    "name": "AGAR MALWA",
+    "nameHi": "आगर मालवा",
+    "lat": 23.7145,
+    "lon": 76.0125,
+    "tehsilCount": 4,
+    "villageCount": 500
+  },
+  {
+    "id": "410",
+    "name": "INDORE",
+    "nameHi": "इंदौर",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "tehsilCount": 10,
+    "villageCount": 655
+  },
+  {
+    "id": "435",
+    "name": "UJJAIN",
+    "nameHi": "उज्जैन",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "tehsilCount": 10,
+    "villageCount": 1111
+  },
+  {
+    "id": "436",
+    "name": "UMARIA",
+    "nameHi": "उमरिया",
+    "lat": 23.5245,
+    "lon": 80.8364,
+    "tehsilCount": 7,
+    "villageCount": 658
+  },
+  {
+    "id": "413",
+    "name": "KATNI",
+    "nameHi": "कटनी",
+    "lat": 23.8343,
+    "lon": 80.3957,
+    "tehsilCount": 9,
+    "villageCount": 950
+  },
+  {
+    "id": "405",
+    "name": "EAST NIMAR",
+    "nameHi": "खंडवा (पूर्वी निमाड़)",
+    "lat": 21.8314,
+    "lon": 76.3498,
+    "tehsilCount": 6,
+    "villageCount": 718
+  },
+  {
+    "id": "414",
+    "name": "KHARGONE",
+    "nameHi": "खरगोन (पश्चिमी निमाड़)",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "tehsilCount": 11,
+    "villageCount": 1432
+  },
+  {
+    "id": "406",
+    "name": "GUNA",
+    "nameHi": "गुना",
+    "lat": 24.6324,
+    "lon": 77.3094,
+    "tehsilCount": 8,
+    "villageCount": 1344
+  },
+  {
+    "id": "407",
+    "name": "GWALIOR",
+    "nameHi": "ग्वालियर",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "tehsilCount": 8,
+    "villageCount": 578
+  },
+  {
+    "id": "398",
+    "name": "CHHATARPUR",
+    "nameHi": "छतरपुर",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "tehsilCount": 12,
+    "villageCount": 1251
+  },
+  {
+    "id": "399",
+    "name": "CHHINDWARA",
+    "nameHi": "छिंदवाड़ा",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "tehsilCount": 12,
+    "villageCount": 1737
+  },
+  {
+    "id": "411",
+    "name": "JABALPUR",
+    "nameHi": "जबलपुर",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "tehsilCount": 10,
+    "villageCount": 1440
+  },
+  {
+    "id": "412",
+    "name": "JHABUA",
+    "nameHi": "झाबुआ",
+    "lat": 22.7699,
+    "lon": 74.5959,
+    "tehsilCount": 6,
+    "villageCount": 821
+  },
+  {
+    "id": "434",
+    "name": "TIKAMGARH",
+    "nameHi": "टीकमगढ़",
+    "lat": 24.7444,
+    "lon": 78.8311,
+    "tehsilCount": 8,
+    "villageCount": 682
+  },
+  {
+    "id": "404",
+    "name": "DINDORI",
+    "nameHi": "डिंडौरी",
+    "lat": 22.9463,
+    "lon": 81.0805,
+    "tehsilCount": 3,
+    "villageCount": 928
+  },
+  {
+    "id": "401",
+    "name": "DATIA",
+    "nameHi": "दतिया",
+    "lat": 25.6653,
+    "lon": 78.4609,
+    "tehsilCount": 6,
+    "villageCount": 665
+  },
+  {
+    "id": "400",
+    "name": "DAMOH",
+    "nameHi": "दमोह",
+    "lat": 23.8323,
+    "lon": 79.4422,
+    "tehsilCount": 8,
+    "villageCount": 1222
+  },
+  {
+    "id": "402",
+    "name": "DEWAS",
+    "nameHi": "देवास",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "tehsilCount": 10,
+    "villageCount": 1128
+  },
+  {
+    "id": "403",
+    "name": "DHAR",
+    "nameHi": "धार",
+    "lat": 22.5976,
+    "lon": 75.2974,
+    "tehsilCount": 9,
+    "villageCount": 1584
+  },
+  {
+    "id": "418",
+    "name": "NARSINGHPUR",
+    "nameHi": "नरसिंहपुर",
+    "lat": 22.9475,
+    "lon": 79.197,
+    "tehsilCount": 6,
+    "villageCount": 1069
+  },
+  {
+    "id": "409",
+    "name": "HOSHANGABAD",
+    "nameHi": "नर्मदापुरम (होशंगाबाद)",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "tehsilCount": 9,
+    "villageCount": 965
+  },
+  {
+    "id": "722",
+    "name": "Niwari",
+    "nameHi": "निवाड़ी",
+    "lat": 25.3622,
+    "lon": 78.6389,
+    "tehsilCount": 3,
+    "villageCount": 281
+  },
+  {
+    "id": "419",
+    "name": "NEEMUCH",
+    "nameHi": "नीमच",
+    "lat": 24.4716,
+    "lon": 74.8711,
+    "tehsilCount": 7,
+    "villageCount": 816
+  },
+  {
+    "id": "420",
+    "name": "PANNA",
+    "nameHi": "पन्ना",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "tehsilCount": 9,
+    "villageCount": 1058
+  },
+  {
+    "id": "749",
+    "name": "PANDHURNA",
+    "nameHi": "पांढुरना",
+    "lat": 21.5985,
+    "lon": 78.5284,
+    "tehsilCount": 2,
+    "villageCount": 313
+  },
+  {
+    "id": "393",
+    "name": "BARWANI",
+    "nameHi": "बड़वानी",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "tehsilCount": 9,
+    "villageCount": 729
+  },
+  {
+    "id": "392",
+    "name": "BALAGHAT",
+    "nameHi": "बालाघाट",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "tehsilCount": 11,
+    "villageCount": 1361
+  },
+  {
+    "id": "397",
+    "name": "BURHANPUR",
+    "nameHi": "बुरहानपुर",
+    "lat": 21.3142,
+    "lon": 76.2289,
+    "tehsilCount": 4,
+    "villageCount": 273
+  },
+  {
+    "id": "394",
+    "name": "BETUL",
+    "nameHi": "बैतूल",
+    "lat": 21.9014,
+    "lon": 77.9014,
+    "tehsilCount": 11,
+    "villageCount": 1464
+  },
+  {
+    "id": "395",
+    "name": "BHIND",
+    "nameHi": "भिंड",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "tehsilCount": 10,
+    "villageCount": 956
+  },
+  {
+    "id": "396",
+    "name": "BHOPAL",
+    "nameHi": "भोपाल",
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "tehsilCount": 3,
+    "villageCount": 537
+  },
+  {
+    "id": "748",
+    "name": "MAUGANJ",
+    "nameHi": "मऊगंज",
+    "lat": 24.6853,
+    "lon": 81.8687,
+    "tehsilCount": 3,
+    "villageCount": 1051
+  },
+  {
+    "id": "415",
+    "name": "MANDLA",
+    "nameHi": "मंडला",
+    "lat": 22.5986,
+    "lon": 80.3714,
+    "tehsilCount": 6,
+    "villageCount": 1269
+  },
+  {
+    "id": "416",
+    "name": "MANDSAUR",
+    "nameHi": "मंदसौर",
+    "lat": 24.0722,
+    "lon": 75.0683,
+    "tehsilCount": 9,
+    "villageCount": 955
+  },
+  {
+    "id": "417",
+    "name": "MORENA",
+    "nameHi": "मुरैना",
+    "lat": 26.4952,
+    "lon": 77.994,
+    "tehsilCount": 7,
+    "villageCount": 865
+  },
+  {
+    "id": "750",
+    "name": "MAIHAR",
+    "nameHi": "मैहर",
+    "lat": 24.2691,
+    "lon": 80.7583,
+    "tehsilCount": 3,
+    "villageCount": 634
+  },
+  {
+    "id": "423",
+    "name": "RATLAM",
+    "nameHi": "रतलाम",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "tehsilCount": 9,
+    "villageCount": 1088
+  },
+  {
+    "id": "422",
+    "name": "RAJGARH",
+    "nameHi": "राजगढ़",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "tehsilCount": 9,
+    "villageCount": 1733
+  },
+  {
+    "id": "421",
+    "name": "RAISEN",
+    "nameHi": "रायसेन",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "tehsilCount": 10,
+    "villageCount": 1502
+  },
+  {
+    "id": "424",
+    "name": "REWA",
+    "nameHi": "रीवा",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "tehsilCount": 9,
+    "villageCount": 1724
+  },
+  {
+    "id": "437",
+    "name": "VIDISHA",
+    "nameHi": "विदिशा",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "tehsilCount": 12,
+    "villageCount": 1650
+  },
+  {
+    "id": "429",
+    "name": "SHAHDOL",
+    "nameHi": "शहडोल",
+    "lat": 23.2947,
+    "lon": 81.3534,
+    "tehsilCount": 6,
+    "villageCount": 842
+  },
+  {
+    "id": "430",
+    "name": "SHAJAPUR",
+    "nameHi": "शाजापुर",
+    "lat": 23.4267,
+    "lon": 76.2777,
+    "tehsilCount": 7,
+    "villageCount": 628
+  },
+  {
+    "id": "432",
+    "name": "SHIVPURI",
+    "nameHi": "शिवपुरी",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "tehsilCount": 11,
+    "villageCount": 1396
+  },
+  {
+    "id": "431",
+    "name": "SHEOPUR",
+    "nameHi": "श्योपुर",
+    "lat": 25.6669,
+    "lon": 76.6974,
+    "tehsilCount": 5,
+    "villageCount": 626
+  },
+  {
+    "id": "426",
+    "name": "SATNA",
+    "nameHi": "सतना",
+    "lat": 24.5802,
+    "lon": 80.8253,
+    "tehsilCount": 8,
+    "villageCount": 1354
+  },
+  {
+    "id": "425",
+    "name": "SAGAR",
+    "nameHi": "सागर",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "tehsilCount": 13,
+    "villageCount": 2108
+  },
+  {
+    "id": "638",
+    "name": "SINGRAULI",
+    "nameHi": "सिंगरौली",
+    "lat": 24.1996,
+    "lon": 82.6645,
+    "tehsilCount": 6,
+    "villageCount": 750
+  },
+  {
+    "id": "428",
+    "name": "SEONI",
+    "nameHi": "सिवनी",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "tehsilCount": 9,
+    "villageCount": 1611
+  },
+  {
+    "id": "433",
+    "name": "SIDHI",
+    "nameHi": "सीधी",
+    "lat": 24.4104,
+    "lon": 81.8824,
+    "tehsilCount": 7,
+    "villageCount": 1055
+  },
+  {
+    "id": "427",
+    "name": "SEHORE",
+    "nameHi": "सीहोर",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "tehsilCount": 9,
+    "villageCount": 1085
+  },
+  {
+    "id": "408",
+    "name": "HARDA",
+    "nameHi": "हरदा",
+    "lat": 22.3444,
+    "lon": 77.095,
+    "tehsilCount": 6,
+    "villageCount": 571
+  }
+]

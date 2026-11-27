@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/mandi", "destination": "/api/mandi" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

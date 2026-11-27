@@ -1,0 +1,4222 @@
+[
+  {
+    "id": "3518",
+    "districtId": "667",
+    "name": "Agar",
+    "nameHi": "आगर",
+    "lat": 23.7145,
+    "lon": 76.0125,
+    "hasExactCoord": false,
+    "villageCount": 143
+  },
+  {
+    "id": "3435",
+    "districtId": "420",
+    "name": "Ajaigarh",
+    "nameHi": "अजयगढ़",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 127
+  },
+  {
+    "id": "3713",
+    "districtId": "639",
+    "name": "Alirajpur",
+    "nameHi": "अलीराजपुर",
+    "lat": 22.3045,
+    "lon": 74.3547,
+    "hasExactCoord": false,
+    "villageCount": 86
+  },
+  {
+    "id": "3502",
+    "districtId": "423",
+    "name": "Alot",
+    "nameHi": "आलोट",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "hasExactCoord": false,
+    "villageCount": 110
+  },
+  {
+    "id": "3439",
+    "districtId": "420",
+    "name": "Amanganj",
+    "nameHi": "अमानगंज",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 120
+  },
+  {
+    "id": "3468",
+    "districtId": "750",
+    "name": "Amarpatan",
+    "nameHi": "अमरपाटन",
+    "lat": 24.3167,
+    "lon": 80.9833,
+    "hasExactCoord": true,
+    "villageCount": 187
+  },
+  {
+    "id": "3648",
+    "districtId": "399",
+    "name": "Amarwara",
+    "nameHi": "अमरवाड़ा",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 159
+  },
+  {
+    "id": "3385",
+    "districtId": "417",
+    "name": "Ambah",
+    "nameHi": "अम्बाह",
+    "lat": 26.4952,
+    "lon": 77.994,
+    "hasExactCoord": false,
+    "villageCount": 78
+  },
+  {
+    "id": "3557",
+    "districtId": "393",
+    "name": "Anjad",
+    "nameHi": "अंजड़",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "hasExactCoord": false,
+    "villageCount": 46
+  },
+  {
+    "id": "3694",
+    "districtId": "390",
+    "name": "Anuppur",
+    "nameHi": "अनूपपुर",
+    "lat": 23.1042,
+    "lon": 81.6917,
+    "hasExactCoord": false,
+    "villageCount": 176
+  },
+  {
+    "id": "3682",
+    "districtId": "406",
+    "name": "Aron",
+    "nameHi": "आरोन",
+    "lat": 24.6324,
+    "lon": 77.3094,
+    "hasExactCoord": false,
+    "villageCount": 149
+  },
+  {
+    "id": "3686",
+    "districtId": "391",
+    "name": "Ashoknagar",
+    "nameHi": "अशोकनगर",
+    "lat": 24.5772,
+    "lon": 77.7275,
+    "hasExactCoord": false,
+    "villageCount": 187
+  },
+  {
+    "id": "3391",
+    "districtId": "395",
+    "name": "Ater",
+    "nameHi": "अटेर",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 108
+  },
+  {
+    "id": "3599",
+    "districtId": "394",
+    "name": "Athner",
+    "nameHi": "Athner",
+    "lat": 21.9014,
+    "lon": 77.9014,
+    "hasExactCoord": false,
+    "villageCount": 114
+  },
+  {
+    "id": "6510",
+    "districtId": "430",
+    "name": "Awantipur Badodiya",
+    "nameHi": "Awantipur Badodiya",
+    "lat": 23.4267,
+    "lon": 76.2777,
+    "hasExactCoord": false,
+    "villageCount": 25
+  },
+  {
+    "id": "3616",
+    "districtId": "409",
+    "name": "Babai",
+    "nameHi": "बाबई (माखननगर)",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "hasExactCoord": false,
+    "villageCount": 121
+  },
+  {
+    "id": "3431",
+    "districtId": "398",
+    "name": "Bada Malhera",
+    "nameHi": "Bada Malhera",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 113
+  },
+  {
+    "id": "6998",
+    "districtId": "434",
+    "name": "Badgaon Dhasan",
+    "nameHi": "Badgaon Dhasan",
+    "lat": 24.7444,
+    "lon": 78.8311,
+    "hasExactCoord": false,
+    "villageCount": 63
+  },
+  {
+    "id": "3595",
+    "districtId": "421",
+    "name": "Badi",
+    "nameHi": "Badi",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 88
+  },
+  {
+    "id": "3514",
+    "districtId": "435",
+    "name": "Badnagar",
+    "nameHi": "बड़नगर",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "hasExactCoord": false,
+    "villageCount": 193
+  },
+  {
+    "id": "3532",
+    "districtId": "403",
+    "name": "Badnawar",
+    "nameHi": "बदनावर",
+    "lat": 22.5976,
+    "lon": 75.2974,
+    "hasExactCoord": false,
+    "villageCount": 178
+  },
+  {
+    "id": "3517",
+    "districtId": "667",
+    "name": "Badod",
+    "nameHi": "Badod",
+    "lat": 23.7145,
+    "lon": 76.0125,
+    "hasExactCoord": false,
+    "villageCount": 141
+  },
+  {
+    "id": "3383",
+    "districtId": "431",
+    "name": "Badoda",
+    "nameHi": "Badoda",
+    "lat": 25.6669,
+    "lon": 76.6974,
+    "hasExactCoord": false,
+    "villageCount": 98
+  },
+  {
+    "id": "3623",
+    "districtId": "413",
+    "name": "Badwara",
+    "nameHi": "Badwara",
+    "lat": 23.8343,
+    "lon": 80.3957,
+    "hasExactCoord": false,
+    "villageCount": 111
+  },
+  {
+    "id": "3529",
+    "districtId": "402",
+    "name": "Bagli",
+    "nameHi": "बागली",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 118
+  },
+  {
+    "id": "6978",
+    "districtId": "391",
+    "name": "Bahadurpur",
+    "nameHi": "Bahadurpur",
+    "lat": 24.5772,
+    "lon": 77.7275,
+    "hasExactCoord": false,
+    "villageCount": 90
+  },
+  {
+    "id": "6072",
+    "districtId": "433",
+    "name": "Bahari",
+    "nameHi": "Bahari",
+    "lat": 24.4104,
+    "lon": 81.8824,
+    "hasExactCoord": false,
+    "villageCount": 160
+  },
+  {
+    "id": "3625",
+    "districtId": "413",
+    "name": "Bahoriband",
+    "nameHi": "बहोरीबंद",
+    "lat": 23.8343,
+    "lon": 80.3957,
+    "hasExactCoord": false,
+    "villageCount": 144
+  },
+  {
+    "id": "3674",
+    "districtId": "392",
+    "name": "Baihar",
+    "nameHi": "बैहर",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 148
+  },
+  {
+    "id": "6534",
+    "districtId": "432",
+    "name": "Bairad",
+    "nameHi": "Bairad",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "hasExactCoord": false,
+    "villageCount": 114
+  },
+  {
+    "id": "6071",
+    "districtId": "404",
+    "name": "BAJAG",
+    "nameHi": "BAJAG",
+    "lat": 22.9463,
+    "lon": 81.0805,
+    "hasExactCoord": false,
+    "villageCount": 187
+  },
+  {
+    "id": "3505",
+    "districtId": "423",
+    "name": "Bajna",
+    "nameHi": "Bajna",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "hasExactCoord": false,
+    "villageCount": 128
+  },
+  {
+    "id": "3672",
+    "districtId": "392",
+    "name": "Balaghat",
+    "nameHi": "बालाघाट",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 167
+  },
+  {
+    "id": "3421",
+    "districtId": "434",
+    "name": "Baldeogarh",
+    "nameHi": "बलदेवगढ़",
+    "lat": 24.7444,
+    "lon": 78.8311,
+    "hasExactCoord": false,
+    "villageCount": 96
+  },
+  {
+    "id": "7112",
+    "districtId": "417",
+    "name": "Bamor",
+    "nameHi": "Bamor",
+    "lat": 26.4952,
+    "lon": 77.994,
+    "hasExactCoord": false,
+    "villageCount": 77
+  },
+  {
+    "id": "3678",
+    "districtId": "406",
+    "name": "Bamori",
+    "nameHi": "Bamori",
+    "lat": 24.6324,
+    "lon": 77.3094,
+    "hasExactCoord": false,
+    "villageCount": 254
+  },
+  {
+    "id": "3446",
+    "districtId": "425",
+    "name": "Banda",
+    "nameHi": "Banda",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 187
+  },
+  {
+    "id": "3482",
+    "districtId": "436",
+    "name": "Bandhogarh",
+    "nameHi": "Bandhogarh",
+    "lat": 23.5245,
+    "lon": 80.8364,
+    "hasExactCoord": false,
+    "villageCount": 68
+  },
+  {
+    "id": "3619",
+    "districtId": "409",
+    "name": "Bankhedi",
+    "nameHi": "बनखेड़ी",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "hasExactCoord": false,
+    "villageCount": 127
+  },
+  {
+    "id": "3594",
+    "districtId": "421",
+    "name": "Baraily",
+    "nameHi": "Baraily",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 115
+  },
+  {
+    "id": "3665",
+    "districtId": "428",
+    "name": "Barghat",
+    "nameHi": "बरघाट",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "hasExactCoord": false,
+    "villageCount": 144
+  },
+  {
+    "id": "3622",
+    "districtId": "413",
+    "name": "Barhi",
+    "nameHi": "बरही",
+    "lat": 23.8343,
+    "lon": 80.3957,
+    "hasExactCoord": false,
+    "villageCount": 50
+  },
+  {
+    "id": "3545",
+    "districtId": "414",
+    "name": "Barwaha",
+    "nameHi": "बड़वाह",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 203
+  },
+  {
+    "id": "3554",
+    "districtId": "393",
+    "name": "Barwani",
+    "nameHi": "बड़वानी",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "hasExactCoord": false,
+    "villageCount": 99
+  },
+  {
+    "id": "3573",
+    "districtId": "437",
+    "name": "Basoda",
+    "nameHi": "गंजबासौदा",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 184
+  },
+  {
+    "id": "3456",
+    "districtId": "400",
+    "name": "Batiyagarh",
+    "nameHi": "बटियागढ़",
+    "lat": 23.8323,
+    "lon": 79.4422,
+    "hasExactCoord": false,
+    "villageCount": 150
+  },
+  {
+    "id": "3381",
+    "districtId": "431",
+    "name": "Beerpur",
+    "nameHi": "Beerpur",
+    "lat": 25.6669,
+    "lon": 76.6974,
+    "hasExactCoord": false,
+    "villageCount": 95
+  },
+  {
+    "id": "3592",
+    "districtId": "421",
+    "name": "Begamganj",
+    "nameHi": "Begamganj",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 231
+  },
+  {
+    "id": "3689",
+    "districtId": "429",
+    "name": "Beohari",
+    "nameHi": "Beohari",
+    "lat": 23.2947,
+    "lon": 81.3534,
+    "hasExactCoord": false,
+    "villageCount": 148
+  },
+  {
+    "id": "3600",
+    "districtId": "394",
+    "name": "Betul",
+    "nameHi": "Betul",
+    "lat": 21.9014,
+    "lon": 77.9014,
+    "hasExactCoord": false,
+    "villageCount": 188
+  },
+  {
+    "id": "6989",
+    "districtId": "394",
+    "name": "Betul Nagar",
+    "nameHi": "Betul Nagar",
+    "lat": 21.9014,
+    "lon": 77.9014,
+    "hasExactCoord": false,
+    "villageCount": 4
+  },
+  {
+    "id": "3552",
+    "districtId": "414",
+    "name": "Bhagwanpura",
+    "nameHi": "Bhagwanpura",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 115
+  },
+  {
+    "id": "3598",
+    "districtId": "394",
+    "name": "Bhainsdehi",
+    "nameHi": "भैंसदेही",
+    "lat": 21.9014,
+    "lon": 77.9014,
+    "hasExactCoord": false,
+    "villageCount": 208
+  },
+  {
+    "id": "3406",
+    "districtId": "401",
+    "name": "Bhander",
+    "nameHi": "Bhander",
+    "lat": 25.6653,
+    "lon": 78.4609,
+    "hasExactCoord": false,
+    "villageCount": 156
+  },
+  {
+    "id": "3492",
+    "districtId": "416",
+    "name": "Bhanpura",
+    "nameHi": "भानपुरा",
+    "lat": 24.0722,
+    "lon": 75.0683,
+    "hasExactCoord": false,
+    "villageCount": 105
+  },
+  {
+    "id": "3711",
+    "districtId": "639",
+    "name": "Bhavra",
+    "nameHi": "Bhavra",
+    "lat": 22.3045,
+    "lon": 74.3547,
+    "hasExactCoord": false,
+    "villageCount": 50
+  },
+  {
+    "id": "7013",
+    "districtId": "410",
+    "name": "BhicholiHapsi",
+    "nameHi": "बिचोली हप्सी",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": false,
+    "villageCount": 25
+  },
+  {
+    "id": "3549",
+    "districtId": "414",
+    "name": "Bhikangaon",
+    "nameHi": "भीकनगांव",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 155
+  },
+  {
+    "id": "3392",
+    "districtId": "395",
+    "name": "Bhind",
+    "nameHi": "भिंड",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 156
+  },
+  {
+    "id": "6994",
+    "districtId": "395",
+    "name": "Bhind Nagar",
+    "nameHi": "Bhind Nagar",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 24
+  },
+  {
+    "id": "3401",
+    "districtId": "407",
+    "name": "Bhitarwar",
+    "nameHi": "Bhitarwar",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "hasExactCoord": false,
+    "villageCount": 82
+  },
+  {
+    "id": "3566",
+    "districtId": "422",
+    "name": "Biaora",
+    "nameHi": "ब्यावरा",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "hasExactCoord": false,
+    "villageCount": 163
+  },
+  {
+    "id": "3645",
+    "districtId": "415",
+    "name": "Bichhiya",
+    "nameHi": "Bichhiya",
+    "lat": 22.5986,
+    "lon": 80.3714,
+    "hasExactCoord": false,
+    "villageCount": 349
+  },
+  {
+    "id": "3657",
+    "districtId": "399",
+    "name": "Bichhua",
+    "nameHi": "बिछुआ",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 149
+  },
+  {
+    "id": "3433",
+    "districtId": "398",
+    "name": "Bijawar",
+    "nameHi": "बिजावर",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 170
+  },
+  {
+    "id": "6974",
+    "districtId": "436",
+    "name": "Bilaspur",
+    "nameHi": "Bilaspur",
+    "lat": 23.5245,
+    "lon": 80.8364,
+    "hasExactCoord": false,
+    "villageCount": 76
+  },
+  {
+    "id": "3443",
+    "districtId": "425",
+    "name": "Bina",
+    "nameHi": "Bina",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 178
+  },
+  {
+    "id": "7033",
+    "districtId": "392",
+    "name": "Birsa",
+    "nameHi": "बिरसा",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 151
+  },
+  {
+    "id": "3463",
+    "districtId": "426",
+    "name": "Birsinghpur",
+    "nameHi": "बिरसिंहपुर",
+    "lat": 24.5802,
+    "lon": 80.8253,
+    "hasExactCoord": false,
+    "villageCount": 172
+  },
+  {
+    "id": "6988",
+    "districtId": "429",
+    "name": "Budar",
+    "nameHi": "Budar",
+    "lat": 23.2947,
+    "lon": 81.3534,
+    "hasExactCoord": false,
+    "villageCount": 68
+  },
+  {
+    "id": "3588",
+    "districtId": "427",
+    "name": "Budni",
+    "nameHi": "बुधनी",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "hasExactCoord": false,
+    "villageCount": 86
+  },
+  {
+    "id": "3719",
+    "districtId": "397",
+    "name": "Burhanpur",
+    "nameHi": "बुरहानपुर",
+    "lat": 21.3142,
+    "lon": 76.2289,
+    "hasExactCoord": false,
+    "villageCount": 75
+  },
+  {
+    "id": "6972",
+    "districtId": "397",
+    "name": "Burhanpur nagar",
+    "nameHi": "Burhanpur nagar",
+    "lat": 21.3142,
+    "lon": 76.2289,
+    "hasExactCoord": false,
+    "villageCount": 29
+  },
+  {
+    "id": "3434",
+    "districtId": "398",
+    "name": "Buxwaha",
+    "nameHi": "Buxwaha",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 137
+  },
+  {
+    "id": "3683",
+    "districtId": "406",
+    "name": "Chachaura",
+    "nameHi": "चाचौड़ा",
+    "lat": 24.6324,
+    "lon": 77.3094,
+    "hasExactCoord": false,
+    "villageCount": 150
+  },
+  {
+    "id": "6996",
+    "districtId": "399",
+    "name": "Chand",
+    "nameHi": "चांद",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 103
+  },
+  {
+    "id": "3685",
+    "districtId": "391",
+    "name": "Chanderi",
+    "nameHi": "चंदेरी",
+    "lat": 24.5772,
+    "lon": 77.7275,
+    "hasExactCoord": false,
+    "villageCount": 114
+  },
+  {
+    "id": "3483",
+    "districtId": "436",
+    "name": "Chandia",
+    "nameHi": "Chandia",
+    "lat": 23.5245,
+    "lon": 80.8364,
+    "hasExactCoord": false,
+    "villageCount": 77
+  },
+  {
+    "id": "3426",
+    "districtId": "398",
+    "name": "Chandla",
+    "nameHi": "Chandla",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 88
+  },
+  {
+    "id": "3650",
+    "districtId": "399",
+    "name": "Chaurai",
+    "nameHi": "चौरई",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 90
+  },
+  {
+    "id": "3660",
+    "districtId": "428",
+    "name": "Chhapara",
+    "nameHi": "Chhapara",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "hasExactCoord": false,
+    "villageCount": 158
+  },
+  {
+    "id": "3429",
+    "districtId": "398",
+    "name": "Chhatarpur",
+    "nameHi": "छतरपुर",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 103
+  },
+  {
+    "id": "3654",
+    "districtId": "399",
+    "name": "Chhindwara",
+    "nameHi": "छिंदवाड़ा",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 115
+  },
+  {
+    "id": "7020",
+    "districtId": "399",
+    "name": "Chhindwara Nagar",
+    "nameHi": "Chhindwara Nagar",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 17
+  },
+  {
+    "id": "3601",
+    "districtId": "394",
+    "name": "Chicholi",
+    "nameHi": "Chicholi",
+    "lat": 21.9014,
+    "lon": 77.9014,
+    "hasExactCoord": false,
+    "villageCount": 90
+  },
+  {
+    "id": "3402",
+    "districtId": "407",
+    "name": "Chinour",
+    "nameHi": "Chinour",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "hasExactCoord": false,
+    "villageCount": 81
+  },
+  {
+    "id": "3703",
+    "districtId": "638",
+    "name": "Chitrangi",
+    "nameHi": "चितरंगी",
+    "lat": 24.1996,
+    "lon": 82.6645,
+    "hasExactCoord": false,
+    "villageCount": 312
+  },
+  {
+    "id": "3698",
+    "districtId": "433",
+    "name": "Churhat",
+    "nameHi": "Churhat",
+    "lat": 24.4104,
+    "lon": 81.8824,
+    "hasExactCoord": false,
+    "villageCount": 133
+  },
+  {
+    "id": "7039",
+    "districtId": "407",
+    "name": "City center",
+    "nameHi": "City center",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "hasExactCoord": false,
+    "villageCount": 20
+  },
+  {
+    "id": "3497",
+    "districtId": "416",
+    "name": "Daloda",
+    "nameHi": "Daloda",
+    "lat": 24.0722,
+    "lon": 75.0683,
+    "hasExactCoord": false,
+    "villageCount": 60
+  },
+  {
+    "id": "3458",
+    "districtId": "400",
+    "name": "Damoh",
+    "nameHi": "दमोह",
+    "lat": 23.8323,
+    "lon": 79.4422,
+    "hasExactCoord": false,
+    "villageCount": 219
+  },
+  {
+    "id": "6999",
+    "districtId": "400",
+    "name": "Danyantinagar",
+    "nameHi": "Danyantinagar",
+    "lat": 23.8323,
+    "lon": 79.4422,
+    "hasExactCoord": false,
+    "villageCount": 29
+  },
+  {
+    "id": "3405",
+    "districtId": "401",
+    "name": "Datia",
+    "nameHi": "दतिया",
+    "lat": 25.6653,
+    "lon": 78.4609,
+    "hasExactCoord": false,
+    "villageCount": 183
+  },
+  {
+    "id": "6991",
+    "districtId": "401",
+    "name": "Datia Nagar",
+    "nameHi": "Datia Nagar",
+    "lat": 25.6653,
+    "lon": 78.4609,
+    "hasExactCoord": false,
+    "villageCount": 26
+  },
+  {
+    "id": "7010",
+    "districtId": "421",
+    "name": "Deori",
+    "nameHi": "देवरी",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 72
+  },
+  {
+    "id": "3453",
+    "districtId": "425",
+    "name": "Deori",
+    "nameHi": "देवरी",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 256
+  },
+  {
+    "id": "3704",
+    "districtId": "638",
+    "name": "Deosar",
+    "nameHi": "Deosar",
+    "lat": 24.1996,
+    "lon": 82.6645,
+    "hasExactCoord": false,
+    "villageCount": 139
+  },
+  {
+    "id": "3437",
+    "districtId": "420",
+    "name": "Devendranagar",
+    "nameHi": "Devendranagar",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 75
+  },
+  {
+    "id": "3526",
+    "districtId": "402",
+    "name": "Dewas",
+    "nameHi": "देवास",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 214
+  },
+  {
+    "id": "7031",
+    "districtId": "402",
+    "name": "Dewas Nagar",
+    "nameHi": "Dewas Nagar",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 11
+  },
+  {
+    "id": "3662",
+    "districtId": "428",
+    "name": "Dhanora",
+    "nameHi": "Dhanora",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "hasExactCoord": false,
+    "villageCount": 114
+  },
+  {
+    "id": "3534",
+    "districtId": "403",
+    "name": "Dhar",
+    "nameHi": "धार",
+    "lat": 22.5976,
+    "lon": 75.2974,
+    "hasExactCoord": false,
+    "villageCount": 257
+  },
+  {
+    "id": "3626",
+    "districtId": "413",
+    "name": "Dhimarkheda",
+    "nameHi": "Dhimarkheda",
+    "lat": 23.8343,
+    "lon": 80.3957,
+    "hasExactCoord": false,
+    "villageCount": 191
+  },
+  {
+    "id": "3640",
+    "districtId": "404",
+    "name": "Dindori",
+    "nameHi": "डिंडौरी",
+    "lat": 22.9463,
+    "lon": 81.0805,
+    "hasExactCoord": false,
+    "villageCount": 424
+  },
+  {
+    "id": "3615",
+    "districtId": "409",
+    "name": "Dolariya",
+    "nameHi": "Dolariya",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "hasExactCoord": false,
+    "villageCount": 54
+  },
+  {
+    "id": "3635",
+    "districtId": "418",
+    "name": "Gadarwara",
+    "nameHi": "गाडरवारा",
+    "lat": 22.9475,
+    "lon": 79.197,
+    "hasExactCoord": false,
+    "villageCount": 268
+  },
+  {
+    "id": "3591",
+    "districtId": "421",
+    "name": "Gairatganj",
+    "nameHi": "गैरतगंज",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 169
+  },
+  {
+    "id": "3535",
+    "districtId": "403",
+    "name": "Gandhwani",
+    "nameHi": "Gandhwani",
+    "lat": 22.5976,
+    "lon": 75.2974,
+    "hasExactCoord": false,
+    "villageCount": 150
+  },
+  {
+    "id": "3450",
+    "districtId": "425",
+    "name": "Garhakota",
+    "nameHi": "Garhakota",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 110
+  },
+  {
+    "id": "3494",
+    "districtId": "416",
+    "name": "Garoth",
+    "nameHi": "गरोठ",
+    "lat": 24.0722,
+    "lon": 75.0683,
+    "hasExactCoord": false,
+    "villageCount": 107
+  },
+  {
+    "id": "3424",
+    "districtId": "398",
+    "name": "Gaurihar",
+    "nameHi": "Gaurihar",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 162
+  },
+  {
+    "id": "3661",
+    "districtId": "428",
+    "name": "Ghansaur",
+    "nameHi": "Ghansaur",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "hasExactCoord": false,
+    "villageCount": 233
+  },
+  {
+    "id": "3511",
+    "districtId": "435",
+    "name": "Ghatiya",
+    "nameHi": "Ghatiya",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "hasExactCoord": false,
+    "villageCount": 128
+  },
+  {
+    "id": "3602",
+    "districtId": "394",
+    "name": "Ghoda Dongri",
+    "nameHi": "Ghoda Dongri",
+    "lat": 21.9014,
+    "lon": 77.9014,
+    "hasExactCoord": false,
+    "villageCount": 174
+  },
+  {
+    "id": "3644",
+    "districtId": "415",
+    "name": "Ghughari",
+    "nameHi": "Ghughari",
+    "lat": 22.5986,
+    "lon": 80.3714,
+    "hasExactCoord": false,
+    "villageCount": 185
+  },
+  {
+    "id": "3432",
+    "districtId": "398",
+    "name": "Ghuwara",
+    "nameHi": "Ghuwara",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 61
+  },
+  {
+    "id": "3399",
+    "districtId": "407",
+    "name": "Gird",
+    "nameHi": "Gird",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "hasExactCoord": false,
+    "villageCount": 32
+  },
+  {
+    "id": "3551",
+    "districtId": "414",
+    "name": "Gogaon",
+    "nameHi": "गोगावां",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 105
+  },
+  {
+    "id": "3395",
+    "districtId": "395",
+    "name": "Gohad",
+    "nameHi": "गोहद",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 130
+  },
+  {
+    "id": "3593",
+    "districtId": "421",
+    "name": "Goharganj",
+    "nameHi": "गौहरगंज",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 196
+  },
+  {
+    "id": "6979",
+    "districtId": "429",
+    "name": "Gohparu",
+    "nameHi": "Gohparu",
+    "lat": 23.2947,
+    "lon": 81.3534,
+    "hasExactCoord": false,
+    "villageCount": 129
+  },
+  {
+    "id": "3699",
+    "districtId": "433",
+    "name": "Gopadbanas",
+    "nameHi": "Gopadbanas",
+    "lat": 24.4104,
+    "lon": 81.8824,
+    "hasExactCoord": false,
+    "villageCount": 202
+  },
+  {
+    "id": "3394",
+    "districtId": "395",
+    "name": "Gormi",
+    "nameHi": "Gormi",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 62
+  },
+  {
+    "id": "3634",
+    "districtId": "418",
+    "name": "Gotegaon",
+    "nameHi": "गोटेगांव",
+    "lat": 22.9475,
+    "lon": 79.197,
+    "hasExactCoord": false,
+    "villageCount": 250
+  },
+  {
+    "id": "3578",
+    "districtId": "437",
+    "name": "Gulabganj",
+    "nameHi": "Gulabganj",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 76
+  },
+  {
+    "id": "3520",
+    "districtId": "430",
+    "name": "Gulana",
+    "nameHi": "Gulana",
+    "lat": 23.4267,
+    "lon": 76.2777,
+    "hasExactCoord": false,
+    "villageCount": 81
+  },
+  {
+    "id": "3677",
+    "districtId": "406",
+    "name": "Guna",
+    "nameHi": "गुना",
+    "lat": 24.6324,
+    "lon": 77.3094,
+    "hasExactCoord": false,
+    "villageCount": 285
+  },
+  {
+    "id": "6609",
+    "districtId": "406",
+    "name": "Guna Nagar",
+    "nameHi": "Guna Nagar",
+    "lat": 24.6324,
+    "lon": 77.3094,
+    "hasExactCoord": false,
+    "villageCount": 13
+  },
+  {
+    "id": "3438",
+    "districtId": "420",
+    "name": "Gunnor",
+    "nameHi": "Gunnor",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 161
+  },
+  {
+    "id": "3481",
+    "districtId": "424",
+    "name": "Gurh",
+    "nameHi": "Gurh",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "hasExactCoord": false,
+    "villageCount": 136
+  },
+  {
+    "id": "3577",
+    "districtId": "437",
+    "name": "Gyaraspur",
+    "nameHi": "ग्यारसपुर",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 129
+  },
+  {
+    "id": "3609",
+    "districtId": "408",
+    "name": "Handiya",
+    "nameHi": "Handiya",
+    "lat": 22.3444,
+    "lon": 77.095,
+    "hasExactCoord": false,
+    "villageCount": 110
+  },
+  {
+    "id": "3476",
+    "districtId": "748",
+    "name": "Hanumana",
+    "nameHi": "हनुमना",
+    "lat": 24.7731,
+    "lon": 82.0898,
+    "hasExactCoord": true,
+    "villageCount": 333
+  },
+  {
+    "id": "3608",
+    "districtId": "408",
+    "name": "Harda",
+    "nameHi": "हरदा",
+    "lat": 22.3444,
+    "lon": 77.095,
+    "hasExactCoord": false,
+    "villageCount": 87
+  },
+  {
+    "id": "3649",
+    "districtId": "399",
+    "name": "Harrai",
+    "nameHi": "हर्रई",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 226
+  },
+  {
+    "id": "3714",
+    "districtId": "405",
+    "name": "Harsud",
+    "nameHi": "हरसूद",
+    "lat": 21.8314,
+    "lon": 76.3498,
+    "hasExactCoord": false,
+    "villageCount": 93
+  },
+  {
+    "id": "3530",
+    "districtId": "402",
+    "name": "Hatpiplya",
+    "nameHi": "Hatpiplya",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 100
+  },
+  {
+    "id": "3454",
+    "districtId": "400",
+    "name": "Hatta",
+    "nameHi": "हटा",
+    "lat": 23.8323,
+    "lon": 79.4422,
+    "hasExactCoord": false,
+    "villageCount": 158
+  },
+  {
+    "id": "3614",
+    "districtId": "409",
+    "name": "Hoshangabad",
+    "nameHi": "नर्मदापुरम",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "hasExactCoord": false,
+    "villageCount": 43
+  },
+  {
+    "id": "7045",
+    "districtId": "409",
+    "name": "Hoshangabad nagar",
+    "nameHi": "Hoshangabad nagar",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "hasExactCoord": false,
+    "villageCount": 1
+  },
+  {
+    "id": "7041",
+    "districtId": "424",
+    "name": "Huzur nagar",
+    "nameHi": "हुजूर नगर",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "hasExactCoord": false,
+    "villageCount": 56
+  },
+  {
+    "id": "3404",
+    "districtId": "401",
+    "name": "Indergarh",
+    "nameHi": "इंदरगढ़",
+    "lat": 25.6653,
+    "lon": 78.4609,
+    "hasExactCoord": false,
+    "villageCount": 116
+  },
+  {
+    "id": "3684",
+    "districtId": "391",
+    "name": "Isagarh",
+    "nameHi": "ईसागढ़",
+    "lat": 24.5772,
+    "lon": 77.7275,
+    "hasExactCoord": false,
+    "villageCount": 140
+  },
+  {
+    "id": "3613",
+    "districtId": "409",
+    "name": "Itarsi",
+    "nameHi": "इटारसी",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "hasExactCoord": false,
+    "villageCount": 142
+  },
+  {
+    "id": "3459",
+    "districtId": "400",
+    "name": "Jabera",
+    "nameHi": "जबेरा",
+    "lat": 23.8323,
+    "lon": 79.4422,
+    "hasExactCoord": false,
+    "villageCount": 191
+  },
+  {
+    "id": "6984",
+    "districtId": "425",
+    "name": "Jaisinagar",
+    "nameHi": "Jaisinagar",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 149
+  },
+  {
+    "id": "3690",
+    "districtId": "429",
+    "name": "Jaisinghnagar",
+    "nameHi": "जयसिंहनगर",
+    "lat": 23.2947,
+    "lon": 81.3534,
+    "hasExactCoord": false,
+    "villageCount": 204
+  },
+  {
+    "id": "3695",
+    "districtId": "390",
+    "name": "Jaithari",
+    "nameHi": "जैतहरी",
+    "lat": 23.1042,
+    "lon": 81.6917,
+    "hasExactCoord": false,
+    "villageCount": 68
+  },
+  {
+    "id": "3692",
+    "districtId": "429",
+    "name": "Jaitpur",
+    "nameHi": "Jaitpur",
+    "lat": 23.2947,
+    "lon": 81.3534,
+    "hasExactCoord": false,
+    "villageCount": 171
+  },
+  {
+    "id": "3651",
+    "districtId": "399",
+    "name": "Jamai",
+    "nameHi": "जुन्नारदेव (जामई)",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 273
+  },
+  {
+    "id": "3501",
+    "districtId": "423",
+    "name": "Jaora",
+    "nameHi": "जावरा",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "hasExactCoord": false,
+    "villageCount": 149
+  },
+  {
+    "id": "3418",
+    "districtId": "434",
+    "name": "Jatara",
+    "nameHi": "जतारा",
+    "lat": 24.7444,
+    "lon": 78.8311,
+    "hasExactCoord": false,
+    "villageCount": 73
+  },
+  {
+    "id": "3472",
+    "districtId": "424",
+    "name": "Jawa",
+    "nameHi": "Jawa",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "hasExactCoord": false,
+    "villageCount": 265
+  },
+  {
+    "id": "3709",
+    "districtId": "412",
+    "name": "Jhabua",
+    "nameHi": "झाबुआ",
+    "lat": 22.7699,
+    "lon": 74.5959,
+    "hasExactCoord": false,
+    "villageCount": 133
+  },
+  {
+    "id": "6983",
+    "districtId": "435",
+    "name": "Jharda",
+    "nameHi": "Jharda",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "hasExactCoord": false,
+    "villageCount": 113
+  },
+  {
+    "id": "3553",
+    "districtId": "414",
+    "name": "Jhiranya",
+    "nameHi": "Jhiranya",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 132
+  },
+  {
+    "id": "3490",
+    "districtId": "419",
+    "name": "Jiran",
+    "nameHi": "Jiran",
+    "lat": 24.4716,
+    "lon": 74.8711,
+    "hasExactCoord": false,
+    "villageCount": 88
+  },
+  {
+    "id": "3563",
+    "districtId": "422",
+    "name": "Jirapur",
+    "nameHi": "Jirapur",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "hasExactCoord": false,
+    "villageCount": 220
+  },
+  {
+    "id": "3712",
+    "districtId": "639",
+    "name": "Jobat",
+    "nameHi": "जोबट",
+    "lat": 22.3045,
+    "lon": 74.3547,
+    "hasExactCoord": false,
+    "villageCount": 149
+  },
+  {
+    "id": "3388",
+    "districtId": "417",
+    "name": "Joura",
+    "nameHi": "Joura",
+    "lat": 26.4952,
+    "lon": 77.994,
+    "hasExactCoord": false,
+    "villageCount": 257
+  },
+  {
+    "id": "3389",
+    "districtId": "417",
+    "name": "Kailaras",
+    "nameHi": "कैलारस",
+    "lat": 26.4952,
+    "lon": 77.994,
+    "hasExactCoord": false,
+    "villageCount": 106
+  },
+  {
+    "id": "3523",
+    "districtId": "430",
+    "name": "Kalapipal",
+    "nameHi": "कालापीपल",
+    "lat": 23.4267,
+    "lon": 76.2777,
+    "hasExactCoord": false,
+    "villageCount": 126
+  },
+  {
+    "id": "7012",
+    "districtId": "410",
+    "name": "Kanadiya",
+    "nameHi": "Kanadiya",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": false,
+    "villageCount": 29
+  },
+  {
+    "id": "3527",
+    "districtId": "402",
+    "name": "Kannod",
+    "nameHi": "कन्नौद",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 67
+  },
+  {
+    "id": "3384",
+    "districtId": "431",
+    "name": "Karahal",
+    "nameHi": "कराहल",
+    "lat": 25.6669,
+    "lon": 76.6974,
+    "hasExactCoord": false,
+    "villageCount": 122
+  },
+  {
+    "id": "3637",
+    "districtId": "418",
+    "name": "Kareli",
+    "nameHi": "करेली",
+    "lat": 22.9475,
+    "lon": 79.197,
+    "hasExactCoord": false,
+    "villageCount": 148
+  },
+  {
+    "id": "3410",
+    "districtId": "432",
+    "name": "Karera",
+    "nameHi": "करैरा",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "hasExactCoord": false,
+    "villageCount": 104
+  },
+  {
+    "id": "6533",
+    "districtId": "436",
+    "name": "Karkeli",
+    "nameHi": "Karkeli",
+    "lat": 23.5245,
+    "lon": 80.8364,
+    "hasExactCoord": false,
+    "villageCount": 42
+  },
+  {
+    "id": "3547",
+    "districtId": "414",
+    "name": "Kasrawad",
+    "nameHi": "कसरावद",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 227
+  },
+  {
+    "id": "3667",
+    "districtId": "392",
+    "name": "Katangi",
+    "nameHi": "कटंगी",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 62
+  },
+  {
+    "id": "6980",
+    "districtId": "639",
+    "name": "Kathiwara",
+    "nameHi": "Kathiwara",
+    "lat": 22.3045,
+    "lon": 74.3547,
+    "hasExactCoord": false,
+    "villageCount": 125
+  },
+  {
+    "id": "3663",
+    "districtId": "428",
+    "name": "Keolari",
+    "nameHi": "केवलारी",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "hasExactCoord": false,
+    "villageCount": 188
+  },
+  {
+    "id": "3452",
+    "districtId": "425",
+    "name": "Kesli",
+    "nameHi": "Kesli",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 191
+  },
+  {
+    "id": "3508",
+    "districtId": "435",
+    "name": "Khacharod",
+    "nameHi": "Khacharod",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "hasExactCoord": false,
+    "villageCount": 109
+  },
+  {
+    "id": "3670",
+    "districtId": "392",
+    "name": "Khairlanji",
+    "nameHi": "Khairlanji",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 85
+  },
+  {
+    "id": "3720",
+    "districtId": "397",
+    "name": "Khaknar",
+    "nameHi": "खकनार",
+    "lat": 21.3142,
+    "lon": 76.2289,
+    "hasExactCoord": false,
+    "villageCount": 81
+  },
+  {
+    "id": "3715",
+    "districtId": "405",
+    "name": "Khalwa",
+    "nameHi": "खालवा",
+    "lat": 21.8314,
+    "lon": 76.3498,
+    "hasExactCoord": false,
+    "villageCount": 154
+  },
+  {
+    "id": "3716",
+    "districtId": "405",
+    "name": "Khandwa",
+    "nameHi": "खंडवा",
+    "lat": 21.8314,
+    "lon": 76.3498,
+    "hasExactCoord": false,
+    "villageCount": 215
+  },
+  {
+    "id": "7019",
+    "districtId": "405",
+    "name": "Khandwa Nagar",
+    "nameHi": "Khandwa Nagar",
+    "lat": 21.8314,
+    "lon": 76.3498,
+    "hasExactCoord": false,
+    "villageCount": 7
+  },
+  {
+    "id": "3414",
+    "districtId": "432",
+    "name": "Khaniyadhana",
+    "nameHi": "Khaniyadhana",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "hasExactCoord": false,
+    "villageCount": 144
+  },
+  {
+    "id": "3422",
+    "districtId": "434",
+    "name": "Khargapur",
+    "nameHi": "Khargapur",
+    "lat": 24.7444,
+    "lon": 78.8311,
+    "hasExactCoord": false,
+    "villageCount": 66
+  },
+  {
+    "id": "3550",
+    "districtId": "414",
+    "name": "Khargone",
+    "nameHi": "खरगोन",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 95
+  },
+  {
+    "id": "7029",
+    "districtId": "414",
+    "name": "Khargone Nagar",
+    "nameHi": "Khargone Nagar",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 20
+  },
+  {
+    "id": "3531",
+    "districtId": "402",
+    "name": "Khategaon",
+    "nameHi": "खातेगांव",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 168
+  },
+  {
+    "id": "3564",
+    "districtId": "422",
+    "name": "Khilchipur",
+    "nameHi": "खिलचीपुर",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "hasExactCoord": false,
+    "villageCount": 335
+  },
+  {
+    "id": "6993",
+    "districtId": "422",
+    "name": "Khujner",
+    "nameHi": "Khujner",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "hasExactCoord": false,
+    "villageCount": 95
+  },
+  {
+    "id": "3444",
+    "districtId": "425",
+    "name": "Khurai",
+    "nameHi": "Khurai",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 187
+  },
+  {
+    "id": "3673",
+    "districtId": "392",
+    "name": "Kirnapur",
+    "nameHi": "Kirnapur",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 150
+  },
+  {
+    "id": "3411",
+    "districtId": "432",
+    "name": "Kolaras",
+    "nameHi": "कोलारस",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "hasExactCoord": false,
+    "villageCount": 215
+  },
+  {
+    "id": "3467",
+    "districtId": "426",
+    "name": "Kotar",
+    "nameHi": "कोटर",
+    "lat": 24.5802,
+    "lon": 80.8253,
+    "hasExactCoord": false,
+    "villageCount": 87
+  },
+  {
+    "id": "3461",
+    "districtId": "426",
+    "name": "Kothi",
+    "nameHi": "कोठी",
+    "lat": 24.5802,
+    "lon": 80.8253,
+    "hasExactCoord": false,
+    "villageCount": 156
+  },
+  {
+    "id": "3693",
+    "districtId": "390",
+    "name": "Kotma",
+    "nameHi": "कोटमा",
+    "lat": 23.1042,
+    "lon": 81.6917,
+    "hasExactCoord": false,
+    "villageCount": 83
+  },
+  {
+    "id": "3536",
+    "districtId": "403",
+    "name": "Kukshi",
+    "nameHi": "कुक्षी",
+    "lat": 22.5976,
+    "lon": 75.2974,
+    "hasExactCoord": false,
+    "villageCount": 207
+  },
+  {
+    "id": "3681",
+    "districtId": "406",
+    "name": "Kumbhraj",
+    "nameHi": "कुंभराज",
+    "lat": 24.6324,
+    "lon": 77.3094,
+    "hasExactCoord": false,
+    "villageCount": 150
+  },
+  {
+    "id": "3666",
+    "districtId": "428",
+    "name": "Kurai",
+    "nameHi": "Kurai",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "hasExactCoord": false,
+    "villageCount": 186
+  },
+  {
+    "id": "3572",
+    "districtId": "437",
+    "name": "Kurwai",
+    "nameHi": "कुरवाई",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 159
+  },
+  {
+    "id": "3702",
+    "districtId": "433",
+    "name": "Kusmi",
+    "nameHi": "कुसमी",
+    "lat": 24.4104,
+    "lon": 81.8824,
+    "hasExactCoord": false,
+    "villageCount": 138
+  },
+  {
+    "id": "3398",
+    "districtId": "395",
+    "name": "Lahar",
+    "nameHi": "लहार",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 147
+  },
+  {
+    "id": "3659",
+    "districtId": "428",
+    "name": "Lakhnadon",
+    "nameHi": "लखनादौन",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "hasExactCoord": false,
+    "villageCount": 288
+  },
+  {
+    "id": "3671",
+    "districtId": "392",
+    "name": "Lalbarra",
+    "nameHi": "लालबर्रा",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 112
+  },
+  {
+    "id": "3676",
+    "districtId": "392",
+    "name": "Lanji",
+    "nameHi": "Lanji",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 163
+  },
+  {
+    "id": "3570",
+    "districtId": "437",
+    "name": "Lateri",
+    "nameHi": "लटेरी",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 206
+  },
+  {
+    "id": "3425",
+    "districtId": "398",
+    "name": "Laundi",
+    "nameHi": "लौंडी",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 70
+  },
+  {
+    "id": "6536",
+    "districtId": "434",
+    "name": "Lidhora",
+    "nameHi": "Lidhora",
+    "lat": 24.7444,
+    "lon": 78.8311,
+    "hasExactCoord": false,
+    "villageCount": 84
+  },
+  {
+    "id": "6987",
+    "districtId": "638",
+    "name": "Mada",
+    "nameHi": "Mada",
+    "lat": 24.1996,
+    "lon": 82.6645,
+    "hasExactCoord": false,
+    "villageCount": 86
+  },
+  {
+    "id": "3428",
+    "districtId": "398",
+    "name": "Maharajpur",
+    "nameHi": "Maharajpur",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 53
+  },
+  {
+    "id": "3546",
+    "districtId": "414",
+    "name": "Maheshwar",
+    "nameHi": "Maheshwar",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 207
+  },
+  {
+    "id": "3510",
+    "districtId": "435",
+    "name": "Mahidpur",
+    "nameHi": "Mahidpur",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "hasExactCoord": false,
+    "villageCount": 113
+  },
+  {
+    "id": "3470",
+    "districtId": "750",
+    "name": "Maihar",
+    "nameHi": "मैहर",
+    "lat": 24.2691,
+    "lon": 80.7583,
+    "hasExactCoord": true,
+    "villageCount": 253
+  },
+  {
+    "id": "3701",
+    "districtId": "433",
+    "name": "Majhauli",
+    "nameHi": "Majhauli",
+    "lat": 24.4104,
+    "lon": 81.8824,
+    "hasExactCoord": false,
+    "villageCount": 127
+  },
+  {
+    "id": "3462",
+    "districtId": "426",
+    "name": "Majhgawan",
+    "nameHi": "मझगवां",
+    "lat": 24.5802,
+    "lon": 80.8253,
+    "hasExactCoord": false,
+    "villageCount": 194
+  },
+  {
+    "id": "6995",
+    "districtId": "435",
+    "name": "Makdon",
+    "nameHi": "Makdon",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "hasExactCoord": false,
+    "villageCount": 98
+  },
+  {
+    "id": "3680",
+    "districtId": "406",
+    "name": "Maksoodangarh",
+    "nameHi": "Maksoodangarh",
+    "lat": 24.6324,
+    "lon": 77.3094,
+    "hasExactCoord": false,
+    "villageCount": 183
+  },
+  {
+    "id": "7014",
+    "districtId": "410",
+    "name": "Malharganj",
+    "nameHi": "Malharganj",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": false,
+    "villageCount": 16
+  },
+  {
+    "id": "3493",
+    "districtId": "416",
+    "name": "Malhargarh",
+    "nameHi": "मल्हारगढ़",
+    "lat": 24.0722,
+    "lon": 75.0683,
+    "hasExactCoord": false,
+    "villageCount": 170
+  },
+  {
+    "id": "3445",
+    "districtId": "425",
+    "name": "Malthon",
+    "nameHi": "Malthon",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 196
+  },
+  {
+    "id": "3491",
+    "districtId": "419",
+    "name": "Manasa",
+    "nameHi": "मनासा",
+    "lat": 24.4716,
+    "lon": 74.8711,
+    "hasExactCoord": false,
+    "villageCount": 193
+  },
+  {
+    "id": "3643",
+    "districtId": "415",
+    "name": "Mandla",
+    "nameHi": "मंडला",
+    "lat": 22.5986,
+    "lon": 80.3714,
+    "hasExactCoord": false,
+    "villageCount": 182
+  },
+  {
+    "id": "3496",
+    "districtId": "416",
+    "name": "Mandsaur",
+    "nameHi": "मंदसौर",
+    "lat": 24.0722,
+    "lon": 75.0683,
+    "hasExactCoord": false,
+    "villageCount": 120
+  },
+  {
+    "id": "3474",
+    "districtId": "424",
+    "name": "Mangawan",
+    "nameHi": "मनगवां",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "hasExactCoord": false,
+    "villageCount": 299
+  },
+  {
+    "id": "7000",
+    "districtId": "395",
+    "name": "Mau",
+    "nameHi": "Mau",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 82
+  },
+  {
+    "id": "3477",
+    "districtId": "748",
+    "name": "Mauganj",
+    "nameHi": "मऊगंज",
+    "lat": 24.6853,
+    "lon": 81.8687,
+    "hasExactCoord": true,
+    "villageCount": 339
+  },
+  {
+    "id": "3708",
+    "districtId": "412",
+    "name": "Meghnagar",
+    "nameHi": "मेघनगर",
+    "lat": 22.7699,
+    "lon": 74.5959,
+    "hasExactCoord": false,
+    "villageCount": 114
+  },
+  {
+    "id": "3393",
+    "districtId": "395",
+    "name": "Mehgaon",
+    "nameHi": "मेहगांव",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 145
+  },
+  {
+    "id": "3397",
+    "districtId": "395",
+    "name": "Mihona",
+    "nameHi": "मिहोना",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 52
+  },
+  {
+    "id": "3419",
+    "districtId": "434",
+    "name": "Mohangarh",
+    "nameHi": "Mohangarh",
+    "lat": 24.7444,
+    "lon": 78.8311,
+    "hasExactCoord": false,
+    "villageCount": 88
+  },
+  {
+    "id": "3655",
+    "districtId": "399",
+    "name": "Mohkhed",
+    "nameHi": "मोहखेड़",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 187
+  },
+  {
+    "id": "3521",
+    "districtId": "430",
+    "name": "Moman Badodiya",
+    "nameHi": "Moman Badodiya",
+    "lat": 23.4267,
+    "lon": 76.2777,
+    "hasExactCoord": false,
+    "villageCount": 108
+  },
+  {
+    "id": "3387",
+    "districtId": "417",
+    "name": "Morena",
+    "nameHi": "मुरैना",
+    "lat": 26.4952,
+    "lon": 77.994,
+    "hasExactCoord": false,
+    "villageCount": 104
+  },
+  {
+    "id": "3688",
+    "districtId": "391",
+    "name": "Mungaoli",
+    "nameHi": "मुंगावली",
+    "lat": 24.5772,
+    "lon": 77.7275,
+    "hasExactCoord": false,
+    "villageCount": 111
+  },
+  {
+    "id": "7038",
+    "districtId": "407",
+    "name": "Murar",
+    "nameHi": "Murar",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "hasExactCoord": false,
+    "villageCount": 51
+  },
+  {
+    "id": "3620",
+    "districtId": "413",
+    "name": "Murwara or Katni",
+    "nameHi": "Murwara or Katni",
+    "lat": 23.8343,
+    "lon": 80.3957,
+    "hasExactCoord": false,
+    "villageCount": 58
+  },
+  {
+    "id": "3509",
+    "districtId": "435",
+    "name": "Nagda",
+    "nameHi": "नागदा",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "hasExactCoord": false,
+    "villageCount": 110
+  },
+  {
+    "id": "3464",
+    "districtId": "426",
+    "name": "Nagod",
+    "nameHi": "नागौद",
+    "lat": 24.5802,
+    "lon": 80.8253,
+    "hasExactCoord": false,
+    "villageCount": 262
+  },
+  {
+    "id": "6973",
+    "districtId": "391",
+    "name": "Nai Sarai",
+    "nameHi": "Nai Sarai",
+    "lat": 24.5772,
+    "lon": 77.7275,
+    "hasExactCoord": false,
+    "villageCount": 67
+  },
+  {
+    "id": "3478",
+    "districtId": "748",
+    "name": "Naigarhi",
+    "nameHi": "नईगढ़ी",
+    "lat": 24.8167,
+    "lon": 81.65,
+    "hasExactCoord": true,
+    "villageCount": 379
+  },
+  {
+    "id": "3646",
+    "districtId": "415",
+    "name": "Nainpur",
+    "nameHi": "नैनपुर",
+    "lat": 22.5986,
+    "lon": 80.3714,
+    "hasExactCoord": false,
+    "villageCount": 173
+  },
+  {
+    "id": "3516",
+    "districtId": "667",
+    "name": "Nalkheda",
+    "nameHi": "Nalkheda",
+    "lat": 23.7145,
+    "lon": 76.0125,
+    "hasExactCoord": false,
+    "villageCount": 96
+  },
+  {
+    "id": "3642",
+    "districtId": "415",
+    "name": "Narayanganj",
+    "nameHi": "Narayanganj",
+    "lat": 22.5986,
+    "lon": 80.3714,
+    "hasExactCoord": false,
+    "villageCount": 193
+  },
+  {
+    "id": "3636",
+    "districtId": "418",
+    "name": "Narsimhapur",
+    "nameHi": "Narsimhapur",
+    "lat": 22.9475,
+    "lon": 79.197,
+    "hasExactCoord": false,
+    "villageCount": 203
+  },
+  {
+    "id": "3568",
+    "districtId": "422",
+    "name": "Narsinghgarh",
+    "nameHi": "नरसिंहगढ़",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "hasExactCoord": false,
+    "villageCount": 239
+  },
+  {
+    "id": "3409",
+    "districtId": "432",
+    "name": "Narwar",
+    "nameHi": "नरवर",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "hasExactCoord": false,
+    "villageCount": 128
+  },
+  {
+    "id": "3575",
+    "districtId": "437",
+    "name": "Nateran",
+    "nameHi": "नटेरन",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 86
+  },
+  {
+    "id": "3489",
+    "districtId": "419",
+    "name": "Neemuch",
+    "nameHi": "नीमच",
+    "lat": 24.4716,
+    "lon": 74.8711,
+    "hasExactCoord": false,
+    "villageCount": 99
+  },
+  {
+    "id": "7035",
+    "districtId": "419",
+    "name": "Neemuch Nagar",
+    "nameHi": "Neemuch Nagar",
+    "lat": 24.4716,
+    "lon": 74.8711,
+    "hasExactCoord": false,
+    "villageCount": 19
+  },
+  {
+    "id": "3721",
+    "districtId": "397",
+    "name": "Nepanagar",
+    "nameHi": "नेपानगर",
+    "lat": 21.3142,
+    "lon": 76.2289,
+    "hasExactCoord": false,
+    "villageCount": 88
+  },
+  {
+    "id": "3560",
+    "districtId": "393",
+    "name": "Niwali",
+    "nameHi": "निवाली",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "hasExactCoord": false,
+    "villageCount": 79
+  },
+  {
+    "id": "3415",
+    "districtId": "722",
+    "name": "Niwari",
+    "nameHi": "निवाड़ी",
+    "lat": 25.3622,
+    "lon": 78.6389,
+    "hasExactCoord": false,
+    "villageCount": 105
+  },
+  {
+    "id": "3641",
+    "districtId": "415",
+    "name": "Niwas",
+    "nameHi": "Niwas",
+    "lat": 22.5986,
+    "lon": 80.3714,
+    "hasExactCoord": false,
+    "villageCount": 187
+  },
+  {
+    "id": "3427",
+    "districtId": "398",
+    "name": "Nowgong",
+    "nameHi": "नौगांव",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 85
+  },
+  {
+    "id": "3416",
+    "districtId": "722",
+    "name": "Orchha",
+    "nameHi": "Orchha",
+    "lat": 25.3622,
+    "lon": 78.6389,
+    "hasExactCoord": false,
+    "villageCount": 34
+  },
+  {
+    "id": "3569",
+    "districtId": "422",
+    "name": "Pachore",
+    "nameHi": "पचोर",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "hasExactCoord": false,
+    "villageCount": 122
+  },
+  {
+    "id": "3420",
+    "districtId": "434",
+    "name": "Palera",
+    "nameHi": "पलेरा",
+    "lat": 24.7444,
+    "lon": 78.8311,
+    "hasExactCoord": false,
+    "villageCount": 101
+  },
+  {
+    "id": "3718",
+    "districtId": "405",
+    "name": "Pandhana",
+    "nameHi": "Pandhana",
+    "lat": 21.8314,
+    "lon": 76.3498,
+    "hasExactCoord": false,
+    "villageCount": 86
+  },
+  {
+    "id": "3658",
+    "districtId": "749",
+    "name": "Pandhurna",
+    "nameHi": "पांढुरना",
+    "lat": 21.5985,
+    "lon": 78.5284,
+    "hasExactCoord": true,
+    "villageCount": 169
+  },
+  {
+    "id": "3436",
+    "districtId": "420",
+    "name": "Panna",
+    "nameHi": "पन्ना",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 158
+  },
+  {
+    "id": "3559",
+    "districtId": "393",
+    "name": "Pansemal",
+    "nameHi": "पानसेमल",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "hasExactCoord": false,
+    "villageCount": 103
+  },
+  {
+    "id": "3652",
+    "districtId": "399",
+    "name": "Parasia",
+    "nameHi": "परासिया",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 107
+  },
+  {
+    "id": "3675",
+    "districtId": "392",
+    "name": "Paraswada",
+    "nameHi": "Paraswada",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 171
+  },
+  {
+    "id": "3455",
+    "districtId": "400",
+    "name": "Patera",
+    "nameHi": "Patera",
+    "lat": 23.8323,
+    "lon": 79.4422,
+    "hasExactCoord": false,
+    "villageCount": 159
+  },
+  {
+    "id": "6971",
+    "districtId": "437",
+    "name": "Pathari",
+    "nameHi": "Pathari",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 67
+  },
+  {
+    "id": "3457",
+    "districtId": "400",
+    "name": "Patharia",
+    "nameHi": "Patharia",
+    "lat": 23.8323,
+    "lon": 79.4422,
+    "hasExactCoord": false,
+    "villageCount": 132
+  },
+  {
+    "id": "3555",
+    "districtId": "393",
+    "name": "Pati",
+    "nameHi": "Pati",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "hasExactCoord": false,
+    "villageCount": 110
+  },
+  {
+    "id": "3440",
+    "districtId": "420",
+    "name": "Pawai",
+    "nameHi": "पवई",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 120
+  },
+  {
+    "id": "3707",
+    "districtId": "412",
+    "name": "Petlawad",
+    "nameHi": "पेटलावद",
+    "lat": 22.7699,
+    "lon": 74.5959,
+    "hasExactCoord": false,
+    "villageCount": 242
+  },
+  {
+    "id": "3400",
+    "districtId": "407",
+    "name": "Pichhore Or Dabra",
+    "nameHi": "Pichhore Or Dabra",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "hasExactCoord": false,
+    "villageCount": 152
+  },
+  {
+    "id": "3618",
+    "districtId": "409",
+    "name": "Pipariya",
+    "nameHi": "पिपरिया",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "hasExactCoord": false,
+    "villageCount": 133
+  },
+  {
+    "id": "3500",
+    "districtId": "423",
+    "name": "Piploda",
+    "nameHi": "Piploda",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "hasExactCoord": false,
+    "villageCount": 99
+  },
+  {
+    "id": "7036",
+    "districtId": "391",
+    "name": "Piprai",
+    "nameHi": "Piprai",
+    "lat": 24.5772,
+    "lon": 77.7275,
+    "hasExactCoord": false,
+    "villageCount": 106
+  },
+  {
+    "id": "7042",
+    "districtId": "403",
+    "name": "Pithampur",
+    "nameHi": "पीथमपुर",
+    "lat": 22.5976,
+    "lon": 75.2974,
+    "hasExactCoord": false,
+    "villageCount": 190
+  },
+  {
+    "id": "3407",
+    "districtId": "432",
+    "name": "Pohri",
+    "nameHi": "Pohri",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "hasExactCoord": false,
+    "villageCount": 144
+  },
+  {
+    "id": "6511",
+    "districtId": "430",
+    "name": "Polaykala",
+    "nameHi": "Polaykala",
+    "lat": 23.4267,
+    "lon": 76.2777,
+    "hasExactCoord": false,
+    "villageCount": 42
+  },
+  {
+    "id": "3386",
+    "districtId": "417",
+    "name": "Porsa",
+    "nameHi": "पोरसा",
+    "lat": 26.4952,
+    "lon": 77.994,
+    "hasExactCoord": false,
+    "villageCount": 100
+  },
+  {
+    "id": "3417",
+    "districtId": "722",
+    "name": "Prithvipur",
+    "nameHi": "पृथ्वीपुर",
+    "lat": 25.3622,
+    "lon": 78.6389,
+    "hasExactCoord": false,
+    "villageCount": 142
+  },
+  {
+    "id": "3717",
+    "districtId": "405",
+    "name": "Punasa",
+    "nameHi": "पुनासा",
+    "lat": 21.8314,
+    "lon": 76.3498,
+    "hasExactCoord": false,
+    "villageCount": 163
+  },
+  {
+    "id": "3696",
+    "districtId": "390",
+    "name": "Pushparajgarh",
+    "nameHi": "Pushparajgarh",
+    "lat": 23.1042,
+    "lon": 81.6917,
+    "hasExactCoord": false,
+    "villageCount": 275
+  },
+  {
+    "id": "3679",
+    "districtId": "406",
+    "name": "Raghogarh",
+    "nameHi": "राघौगढ़",
+    "lat": 24.6324,
+    "lon": 77.3094,
+    "hasExactCoord": false,
+    "villageCount": 160
+  },
+  {
+    "id": "7111",
+    "districtId": "426",
+    "name": "Raghurajnagar Nagareey",
+    "nameHi": "Raghurajnagar Nagareey",
+    "lat": 24.5802,
+    "lon": 80.8253,
+    "hasExactCoord": false,
+    "villageCount": 110
+  },
+  {
+    "id": "3448",
+    "districtId": "425",
+    "name": "Rahatgarh",
+    "nameHi": "राहतगढ़",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 145
+  },
+  {
+    "id": "3480",
+    "districtId": "424",
+    "name": "Raipur - Karchuliyan",
+    "nameHi": "Raipur - Karchuliyan",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "hasExactCoord": false,
+    "villageCount": 113
+  },
+  {
+    "id": "3442",
+    "districtId": "420",
+    "name": "Raipura",
+    "nameHi": "Raipura",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 109
+  },
+  {
+    "id": "3590",
+    "districtId": "421",
+    "name": "Raisen",
+    "nameHi": "रायसेन",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 226
+  },
+  {
+    "id": "3565",
+    "districtId": "422",
+    "name": "Rajgarh",
+    "nameHi": "राजगढ़",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "hasExactCoord": false,
+    "villageCount": 293
+  },
+  {
+    "id": "3430",
+    "districtId": "398",
+    "name": "Rajnagar",
+    "nameHi": "राजनगर",
+    "lat": 24.9164,
+    "lon": 79.5811,
+    "hasExactCoord": false,
+    "villageCount": 152
+  },
+  {
+    "id": "3558",
+    "districtId": "393",
+    "name": "Rajpur",
+    "nameHi": "राजपुर",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "hasExactCoord": false,
+    "villageCount": 98
+  },
+  {
+    "id": "3469",
+    "districtId": "750",
+    "name": "Ramnagar",
+    "nameHi": "रामनगर",
+    "lat": 24.2,
+    "lon": 81.1667,
+    "hasExactCoord": true,
+    "villageCount": 194
+  },
+  {
+    "id": "3466",
+    "districtId": "426",
+    "name": "Rampur Baghelan",
+    "nameHi": "रामपुर बघेलान",
+    "lat": 24.5802,
+    "lon": 80.8253,
+    "hasExactCoord": false,
+    "villageCount": 138
+  },
+  {
+    "id": "3697",
+    "districtId": "433",
+    "name": "Rampur Naikin",
+    "nameHi": "रामपुर नैकिन",
+    "lat": 24.4104,
+    "lon": 81.8824,
+    "hasExactCoord": false,
+    "villageCount": 142
+  },
+  {
+    "id": "7032",
+    "districtId": "419",
+    "name": "Rampura",
+    "nameHi": "Rampura",
+    "lat": 24.4716,
+    "lon": 74.8711,
+    "hasExactCoord": false,
+    "villageCount": 90
+  },
+  {
+    "id": "3710",
+    "districtId": "412",
+    "name": "Ranapur",
+    "nameHi": "रानापुर",
+    "lat": 22.7699,
+    "lon": 74.5959,
+    "hasExactCoord": false,
+    "villageCount": 95
+  },
+  {
+    "id": "6976",
+    "districtId": "432",
+    "name": "Rannod",
+    "nameHi": "Rannod",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "hasExactCoord": false,
+    "villageCount": 63
+  },
+  {
+    "id": "3507",
+    "districtId": "423",
+    "name": "Ratlam",
+    "nameHi": "रतलाम",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "hasExactCoord": false,
+    "villageCount": 116
+  },
+  {
+    "id": "3506",
+    "districtId": "423",
+    "name": "Rawti",
+    "nameHi": "Rawti",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "hasExactCoord": false,
+    "villageCount": 93
+  },
+  {
+    "id": "3611",
+    "districtId": "408",
+    "name": "Rehatgaon",
+    "nameHi": "Rehatgaon",
+    "lat": 22.3444,
+    "lon": 77.095,
+    "hasExactCoord": false,
+    "villageCount": 118
+  },
+  {
+    "id": "3451",
+    "districtId": "425",
+    "name": "Rehli",
+    "nameHi": "Rehli",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 137
+  },
+  {
+    "id": "3621",
+    "districtId": "413",
+    "name": "Rithi",
+    "nameHi": "रीठी",
+    "lat": 23.8343,
+    "lon": 80.3957,
+    "hasExactCoord": false,
+    "villageCount": 116
+  },
+  {
+    "id": "3396",
+    "districtId": "395",
+    "name": "Ron",
+    "nameHi": "Ron",
+    "lat": 26.5645,
+    "lon": 78.7845,
+    "hasExactCoord": false,
+    "villageCount": 50
+  },
+  {
+    "id": "3390",
+    "districtId": "417",
+    "name": "Sabalgarh",
+    "nameHi": "सबलगढ़",
+    "lat": 26.4952,
+    "lon": 77.994,
+    "hasExactCoord": false,
+    "villageCount": 143
+  },
+  {
+    "id": "3449",
+    "districtId": "425",
+    "name": "Sagar",
+    "nameHi": "सागर",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 216
+  },
+  {
+    "id": "7030",
+    "districtId": "425",
+    "name": "Sagar Nagar",
+    "nameHi": "Sagar Nagar",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 27
+  },
+  {
+    "id": "3504",
+    "districtId": "423",
+    "name": "Sailana",
+    "nameHi": "सैलाना",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "hasExactCoord": false,
+    "villageCount": 249
+  },
+  {
+    "id": "6997",
+    "districtId": "414",
+    "name": "Sanawad",
+    "nameHi": "Sanawad",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 120
+  },
+  {
+    "id": "6986",
+    "districtId": "638",
+    "name": "Sarai",
+    "nameHi": "Sarai",
+    "lat": 24.1996,
+    "lon": 82.6645,
+    "hasExactCoord": false,
+    "villageCount": 123
+  },
+  {
+    "id": "3567",
+    "districtId": "422",
+    "name": "Sarangpur",
+    "nameHi": "सारंगपुर",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "hasExactCoord": false,
+    "villageCount": 138
+  },
+  {
+    "id": "3533",
+    "districtId": "403",
+    "name": "Sardarpur",
+    "nameHi": "सरदारपुर",
+    "lat": 22.5976,
+    "lon": 75.2974,
+    "hasExactCoord": false,
+    "villageCount": 217
+  },
+  {
+    "id": "3528",
+    "districtId": "402",
+    "name": "Satwas",
+    "nameHi": "Satwas",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 114
+  },
+  {
+    "id": "3656",
+    "districtId": "749",
+    "name": "Sausar",
+    "nameHi": "सौंसर",
+    "lat": 21.65,
+    "lon": 78.7833,
+    "hasExactCoord": true,
+    "villageCount": 144
+  },
+  {
+    "id": "3542",
+    "districtId": "410",
+    "name": "Sawer",
+    "nameHi": "Sawer",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": false,
+    "villageCount": 119
+  },
+  {
+    "id": "3548",
+    "districtId": "414",
+    "name": "Segaon",
+    "nameHi": "Segaon",
+    "lat": 21.8257,
+    "lon": 75.6122,
+    "hasExactCoord": false,
+    "villageCount": 53
+  },
+  {
+    "id": "3475",
+    "districtId": "424",
+    "name": "Semaria",
+    "nameHi": "Semaria",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "hasExactCoord": false,
+    "villageCount": 189
+  },
+  {
+    "id": "3561",
+    "districtId": "393",
+    "name": "Sendhwa",
+    "nameHi": "सेंधवा",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "hasExactCoord": false,
+    "villageCount": 90
+  },
+  {
+    "id": "3403",
+    "districtId": "401",
+    "name": "Seondha",
+    "nameHi": "सेवढ़ा",
+    "lat": 25.6653,
+    "lon": 78.4609,
+    "hasExactCoord": false,
+    "villageCount": 111
+  },
+  {
+    "id": "3664",
+    "districtId": "428",
+    "name": "Seoni",
+    "nameHi": "सिवनी",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "hasExactCoord": false,
+    "villageCount": 236
+  },
+  {
+    "id": "7018",
+    "districtId": "428",
+    "name": "Seoni Nagar",
+    "nameHi": "Seoni Nagar",
+    "lat": 22.0869,
+    "lon": 79.5435,
+    "hasExactCoord": false,
+    "villageCount": 64
+  },
+  {
+    "id": "3612",
+    "districtId": "409",
+    "name": "Seoni-Malwa",
+    "nameHi": "Seoni-Malwa",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "hasExactCoord": false,
+    "villageCount": 186
+  },
+  {
+    "id": "3687",
+    "districtId": "391",
+    "name": "Shadhora",
+    "nameHi": "Shadhora",
+    "lat": 24.5772,
+    "lon": 77.7275,
+    "hasExactCoord": false,
+    "villageCount": 93
+  },
+  {
+    "id": "3447",
+    "districtId": "425",
+    "name": "Shahgarh",
+    "nameHi": "शाहगढ़",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "hasExactCoord": false,
+    "villageCount": 129
+  },
+  {
+    "id": "3441",
+    "districtId": "420",
+    "name": "Shahnagar",
+    "nameHi": "Shahnagar",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 124
+  },
+  {
+    "id": "3519",
+    "districtId": "430",
+    "name": "Shajapur",
+    "nameHi": "शाजापुर",
+    "lat": 23.4267,
+    "lon": 76.2777,
+    "hasExactCoord": false,
+    "villageCount": 155
+  },
+  {
+    "id": "3495",
+    "districtId": "416",
+    "name": "Shamgarh",
+    "nameHi": "शामगढ़",
+    "lat": 24.0722,
+    "lon": 75.0683,
+    "hasExactCoord": false,
+    "villageCount": 98
+  },
+  {
+    "id": "3576",
+    "districtId": "437",
+    "name": "Shamshabad",
+    "nameHi": "Shamshabad",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 100
+  },
+  {
+    "id": "3382",
+    "districtId": "431",
+    "name": "Sheopur",
+    "nameHi": "श्योपुर",
+    "lat": 25.6669,
+    "lon": 76.6974,
+    "hasExactCoord": false,
+    "villageCount": 193
+  },
+  {
+    "id": "3408",
+    "districtId": "432",
+    "name": "Shivpuri",
+    "nameHi": "शिवपुरी",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "hasExactCoord": false,
+    "villageCount": 215
+  },
+  {
+    "id": "7044",
+    "districtId": "432",
+    "name": "Shivpuri nagar",
+    "nameHi": "Shivpuri nagar",
+    "lat": 25.432,
+    "lon": 77.6653,
+    "hasExactCoord": false,
+    "villageCount": 1
+  },
+  {
+    "id": "3522",
+    "districtId": "430",
+    "name": "Shujalpur",
+    "nameHi": "शुजालपुर",
+    "lat": 23.4267,
+    "lon": 76.2777,
+    "hasExactCoord": false,
+    "villageCount": 91
+  },
+  {
+    "id": "3700",
+    "districtId": "433",
+    "name": "Sihawal",
+    "nameHi": "Sihawal",
+    "lat": 24.4104,
+    "lon": 81.8824,
+    "hasExactCoord": false,
+    "villageCount": 153
+  },
+  {
+    "id": "3596",
+    "districtId": "421",
+    "name": "Silwani",
+    "nameHi": "सिलवानी",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 253
+  },
+  {
+    "id": "6975",
+    "districtId": "420",
+    "name": "Simariya",
+    "nameHi": "Simariya",
+    "lat": 24.7208,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 64
+  },
+  {
+    "id": "3705",
+    "districtId": "638",
+    "name": "Singrauli",
+    "nameHi": "सिंगरौली",
+    "lat": 24.1996,
+    "lon": 82.6645,
+    "hasExactCoord": false,
+    "villageCount": 83
+  },
+  {
+    "id": "7040",
+    "districtId": "638",
+    "name": "Singrauli Nagar",
+    "nameHi": "Singrauli Nagar",
+    "lat": 24.1996,
+    "lon": 82.6645,
+    "hasExactCoord": false,
+    "villageCount": 7
+  },
+  {
+    "id": "3607",
+    "districtId": "408",
+    "name": "Sirali",
+    "nameHi": "Sirali",
+    "lat": 22.3444,
+    "lon": 77.095,
+    "hasExactCoord": false,
+    "villageCount": 107
+  },
+  {
+    "id": "3473",
+    "districtId": "424",
+    "name": "Sirmour",
+    "nameHi": "सिरमौर",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "hasExactCoord": false,
+    "villageCount": 188
+  },
+  {
+    "id": "3571",
+    "districtId": "437",
+    "name": "Sironj",
+    "nameHi": "सिरोंज",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 301
+  },
+  {
+    "id": "3498",
+    "districtId": "416",
+    "name": "Sitamau",
+    "nameHi": "सीतामऊ",
+    "lat": 24.0722,
+    "lon": 75.0683,
+    "hasExactCoord": false,
+    "villageCount": 172
+  },
+  {
+    "id": "6977",
+    "districtId": "413",
+    "name": "Sleemnbad",
+    "nameHi": "Sleemnbad",
+    "lat": 23.8343,
+    "lon": 80.3957,
+    "hasExactCoord": false,
+    "villageCount": 81
+  },
+  {
+    "id": "3617",
+    "districtId": "409",
+    "name": "Sohagpur",
+    "nameHi": "सोहागपुर",
+    "lat": 22.7519,
+    "lon": 77.7289,
+    "hasExactCoord": false,
+    "villageCount": 158
+  },
+  {
+    "id": "3691",
+    "districtId": "429",
+    "name": "Sohagpur",
+    "nameHi": "सोहागपुर",
+    "lat": 23.2947,
+    "lon": 81.3534,
+    "hasExactCoord": false,
+    "villageCount": 122
+  },
+  {
+    "id": "6981",
+    "districtId": "639",
+    "name": "Sondawa",
+    "nameHi": "Sondawa",
+    "lat": 22.3045,
+    "lon": 74.3547,
+    "hasExactCoord": false,
+    "villageCount": 134
+  },
+  {
+    "id": "3525",
+    "districtId": "402",
+    "name": "Sonkatch",
+    "nameHi": "Sonkatch",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 132
+  },
+  {
+    "id": "6532",
+    "districtId": "421",
+    "name": "Sultanpur",
+    "nameHi": "Sultanpur",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 67
+  },
+  {
+    "id": "3515",
+    "districtId": "667",
+    "name": "Susner",
+    "nameHi": "सुसनेर",
+    "lat": 23.7145,
+    "lon": 76.0125,
+    "hasExactCoord": false,
+    "villageCount": 120
+  },
+  {
+    "id": "6992",
+    "districtId": "422",
+    "name": "Suthaliya",
+    "nameHi": "Suthaliya",
+    "lat": 24.0084,
+    "lon": 76.7314,
+    "hasExactCoord": false,
+    "villageCount": 128
+  },
+  {
+    "id": "3499",
+    "districtId": "416",
+    "name": "Suwasara",
+    "nameHi": "Suwasara",
+    "lat": 24.0722,
+    "lon": 75.0683,
+    "hasExactCoord": false,
+    "villageCount": 77
+  },
+  {
+    "id": "3503",
+    "districtId": "423",
+    "name": "Tal",
+    "nameHi": "Tal",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "hasExactCoord": false,
+    "villageCount": 87
+  },
+  {
+    "id": "3647",
+    "districtId": "399",
+    "name": "Tamia",
+    "nameHi": "तामिया",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 210
+  },
+  {
+    "id": "7037",
+    "districtId": "407",
+    "name": "Tansen",
+    "nameHi": "Tansen",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "hasExactCoord": false,
+    "villageCount": 71
+  },
+  {
+    "id": "3512",
+    "districtId": "435",
+    "name": "Tarana",
+    "nameHi": "तराना",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "hasExactCoord": false,
+    "villageCount": 116
+  },
+  {
+    "id": "3460",
+    "districtId": "400",
+    "name": "Tendukheda",
+    "nameHi": "तेंदूखेड़ा",
+    "lat": 23.8323,
+    "lon": 79.4422,
+    "hasExactCoord": false,
+    "villageCount": 184
+  },
+  {
+    "id": "3638",
+    "districtId": "418",
+    "name": "Tendukheda",
+    "nameHi": "तेंदूखेड़ा",
+    "lat": 22.9475,
+    "lon": 79.197,
+    "hasExactCoord": false,
+    "villageCount": 113
+  },
+  {
+    "id": "3471",
+    "districtId": "424",
+    "name": "Teonthar",
+    "nameHi": "त्योंथर",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "hasExactCoord": false,
+    "villageCount": 301
+  },
+  {
+    "id": "3706",
+    "districtId": "412",
+    "name": "Thandla",
+    "nameHi": "थांदला",
+    "lat": 22.7699,
+    "lon": 74.5959,
+    "hasExactCoord": false,
+    "villageCount": 112
+  },
+  {
+    "id": "3556",
+    "districtId": "393",
+    "name": "Thikri",
+    "nameHi": "Thikri",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "hasExactCoord": false,
+    "villageCount": 57
+  },
+  {
+    "id": "3423",
+    "districtId": "434",
+    "name": "Tikamgarh",
+    "nameHi": "टीकमगढ़",
+    "lat": 24.7444,
+    "lon": 78.8311,
+    "hasExactCoord": false,
+    "villageCount": 111
+  },
+  {
+    "id": "3610",
+    "districtId": "408",
+    "name": "Timarni",
+    "nameHi": "टिमरनी",
+    "lat": 22.3444,
+    "lon": 77.095,
+    "hasExactCoord": false,
+    "villageCount": 61
+  },
+  {
+    "id": "3668",
+    "districtId": "392",
+    "name": "Tirodi",
+    "nameHi": "तिरोड़ी",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 73
+  },
+  {
+    "id": "3524",
+    "districtId": "402",
+    "name": "Tonk Khurd",
+    "nameHi": "Tonk Khurd",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 111
+  },
+  {
+    "id": "3574",
+    "districtId": "437",
+    "name": "Tyonda",
+    "nameHi": "Tyonda",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 104
+  },
+  {
+    "id": "6535",
+    "districtId": "402",
+    "name": "Udainagar",
+    "nameHi": "Udainagar",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "hasExactCoord": false,
+    "villageCount": 93
+  },
+  {
+    "id": "3597",
+    "districtId": "421",
+    "name": "Udaipura",
+    "nameHi": "उदयपुरा",
+    "lat": 23.3315,
+    "lon": 77.7811,
+    "hasExactCoord": false,
+    "villageCount": 85
+  },
+  {
+    "id": "3513",
+    "districtId": "435",
+    "name": "Ujjain",
+    "nameHi": "उज्जैन",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "hasExactCoord": false,
+    "villageCount": 124
+  },
+  {
+    "id": "3653",
+    "districtId": "399",
+    "name": "Umreth",
+    "nameHi": "उमरेठ",
+    "lat": 22.0574,
+    "lon": 78.9382,
+    "hasExactCoord": false,
+    "villageCount": 101
+  },
+  {
+    "id": "3465",
+    "districtId": "426",
+    "name": "Unchahara",
+    "nameHi": "उचेहरा",
+    "lat": 24.5802,
+    "lon": 80.8253,
+    "hasExactCoord": false,
+    "villageCount": 235
+  },
+  {
+    "id": "3562",
+    "districtId": "393",
+    "name": "Varla",
+    "nameHi": "Varla",
+    "lat": 22.0366,
+    "lon": 74.903,
+    "hasExactCoord": false,
+    "villageCount": 47
+  },
+  {
+    "id": "3579",
+    "districtId": "437",
+    "name": "Vidisha",
+    "nameHi": "विदिशा",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 195
+  },
+  {
+    "id": "7017",
+    "districtId": "437",
+    "name": "Vidisha Nagar",
+    "nameHi": "Vidisha Nagar",
+    "lat": 23.5251,
+    "lon": 77.8081,
+    "hasExactCoord": false,
+    "villageCount": 43
+  },
+  {
+    "id": "3380",
+    "districtId": "431",
+    "name": "Vijaypur",
+    "nameHi": "विजयपुर",
+    "lat": 25.6669,
+    "lon": 76.6974,
+    "hasExactCoord": false,
+    "villageCount": 118
+  },
+  {
+    "id": "3624",
+    "districtId": "413",
+    "name": "Vijayraghavgarh",
+    "nameHi": "विजयराघवगढ़",
+    "lat": 23.8343,
+    "lon": 80.3957,
+    "hasExactCoord": false,
+    "villageCount": 133
+  },
+  {
+    "id": "3669",
+    "districtId": "392",
+    "name": "Waraseoni",
+    "nameHi": "वारासिवनी",
+    "lat": 21.8129,
+    "lon": 80.1837,
+    "hasExactCoord": false,
+    "villageCount": 79
+  },
+  {
+    "id": "7024",
+    "districtId": "411",
+    "name": "Adhartal",
+    "nameHi": "अधारताल",
+    "lat": 23.2083,
+    "lon": 79.9532,
+    "hasExactCoord": true,
+    "villageCount": 7
+  },
+  {
+    "id": "3584",
+    "districtId": "427",
+    "name": "Ashta",
+    "nameHi": "आष्टा",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "hasExactCoord": false,
+    "villageCount": 196
+  },
+  {
+    "id": "3485",
+    "districtId": "436",
+    "name": "Pali",
+    "nameHi": "आष्टा",
+    "lat": 23.0232,
+    "lon": 76.7214,
+    "hasExactCoord": true,
+    "villageCount": 105
+  },
+  {
+    "id": "3586",
+    "districtId": "427",
+    "name": "Ichhawar",
+    "nameHi": "इछावर",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "hasExactCoord": false,
+    "villageCount": 159
+  },
+  {
+    "id": "3486",
+    "districtId": "436",
+    "name": "Nowrozabad",
+    "nameHi": "इछावर",
+    "lat": 23.0333,
+    "lon": 77.0167,
+    "hasExactCoord": true,
+    "villageCount": 61
+  },
+  {
+    "id": "3539",
+    "districtId": "403",
+    "name": "Dharampuri",
+    "nameHi": "धरमपुरी",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": true,
+    "villageCount": 112
+  },
+  {
+    "id": "3543",
+    "districtId": "410",
+    "name": "Indore",
+    "nameHi": "इंदौर",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": false,
+    "villageCount": 23
+  },
+  {
+    "id": "7007",
+    "districtId": "435",
+    "name": "Kothi Mahal",
+    "nameHi": "कनाड़िया",
+    "lat": 22.72,
+    "lon": 75.94,
+    "hasExactCoord": true,
+    "villageCount": 7
+  },
+  {
+    "id": "3606",
+    "districtId": "408",
+    "name": "Khirkiya",
+    "nameHi": "खिरकिया",
+    "lat": 23.1714,
+    "lon": 80.3752,
+    "hasExactCoord": true,
+    "villageCount": 88
+  },
+  {
+    "id": "3633",
+    "districtId": "411",
+    "name": "Kundam",
+    "nameHi": "कुंडम",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "hasExactCoord": false,
+    "villageCount": 199
+  },
+  {
+    "id": "7022",
+    "districtId": "394",
+    "name": "PrabhatPattan",
+    "nameHi": "कोलार",
+    "lat": 23.1783,
+    "lon": 77.4241,
+    "hasExactCoord": true,
+    "villageCount": 121
+  },
+  {
+    "id": "7034",
+    "districtId": "396",
+    "name": "Kolar",
+    "nameHi": "कोलार",
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "hasExactCoord": false,
+    "villageCount": 33
+  },
+  {
+    "id": "7015",
+    "districtId": "410",
+    "name": "Khudel",
+    "nameHi": "खुड़ैल",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": false,
+    "villageCount": 48
+  },
+  {
+    "id": "7008",
+    "districtId": "427",
+    "name": "Sehore Nagar",
+    "nameHi": "खुड़ैल",
+    "lat": 22.65,
+    "lon": 75.98,
+    "hasExactCoord": true,
+    "villageCount": 3
+  },
+  {
+    "id": "7011",
+    "districtId": "411",
+    "name": "Gorakhpur",
+    "nameHi": "गोरखपुर",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "hasExactCoord": false,
+    "villageCount": 12
+  },
+  {
+    "id": "7025",
+    "districtId": "411",
+    "name": "Ranjhi",
+    "nameHi": "गोरखपुर",
+    "lat": 23.155,
+    "lon": 79.92,
+    "hasExactCoord": true,
+    "villageCount": 6
+  },
+  {
+    "id": "3605",
+    "districtId": "394",
+    "name": "Amla",
+    "nameHi": "जबलपुर",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "hasExactCoord": true,
+    "villageCount": 176
+  },
+  {
+    "id": "3631",
+    "districtId": "411",
+    "name": "Jabalpur",
+    "nameHi": "जबलपुर",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "hasExactCoord": false,
+    "villageCount": 175
+  },
+  {
+    "id": "7001",
+    "districtId": "401",
+    "name": "Badoni",
+    "nameHi": "जावर",
+    "lat": 23.0452,
+    "lon": 76.4921,
+    "hasExactCoord": true,
+    "villageCount": 73
+  },
+  {
+    "id": "3585",
+    "districtId": "427",
+    "name": "Jawar",
+    "nameHi": "जावर",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "hasExactCoord": false,
+    "villageCount": 99
+  },
+  {
+    "id": "7009",
+    "districtId": "423",
+    "name": "Ratlam Nagar",
+    "nameHi": "जूनी इंदौर",
+    "lat": 22.705,
+    "lon": 75.85,
+    "hasExactCoord": true,
+    "villageCount": 57
+  },
+  {
+    "id": "3537",
+    "districtId": "403",
+    "name": "Dahi",
+    "nameHi": "देपालपुर",
+    "lat": 22.8465,
+    "lon": 75.5451,
+    "hasExactCoord": true,
+    "villageCount": 62
+  },
+  {
+    "id": "3488",
+    "districtId": "419",
+    "name": "Singoli",
+    "nameHi": "सिंगोली",
+    "lat": 22.7333,
+    "lon": 77.2833,
+    "hasExactCoord": true,
+    "villageCount": 194
+  },
+  {
+    "id": "3587",
+    "districtId": "427",
+    "name": "Nasrullaganj",
+    "nameHi": "नसरुल्लागंज (भैरूंदा)",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "hasExactCoord": false,
+    "villageCount": 138
+  },
+  {
+    "id": "7026",
+    "districtId": "407",
+    "name": "Ghatigaon",
+    "nameHi": "घाटीगांव",
+    "lat": 23.2954,
+    "lon": 80.0032,
+    "hasExactCoord": true,
+    "villageCount": 89
+  },
+  {
+    "id": "3632",
+    "districtId": "411",
+    "name": "Panagar",
+    "nameHi": "पनागर",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "hasExactCoord": false,
+    "villageCount": 186
+  },
+  {
+    "id": "3604",
+    "districtId": "394",
+    "name": "Multai",
+    "nameHi": "मुलताई",
+    "lat": 23.2842,
+    "lon": 79.6975,
+    "hasExactCoord": true,
+    "villageCount": 150
+  },
+  {
+    "id": "3629",
+    "districtId": "411",
+    "name": "Patan",
+    "nameHi": "पाटन",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "hasExactCoord": false,
+    "villageCount": 246
+  },
+  {
+    "id": "7006",
+    "districtId": "398",
+    "name": "Chhatarpur Nagar",
+    "nameHi": "बिचोली हप्सी",
+    "lat": 22.695,
+    "lon": 75.925,
+    "hasExactCoord": true,
+    "villageCount": 57
+  },
+  {
+    "id": "3487",
+    "districtId": "419",
+    "name": "Jawad",
+    "nameHi": "जावद",
+    "lat": 22.7833,
+    "lon": 77.6833,
+    "hasExactCoord": true,
+    "villageCount": 133
+  },
+  {
+    "id": "3580",
+    "districtId": "396",
+    "name": "Berasia",
+    "nameHi": "बैरसिया",
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "hasExactCoord": false,
+    "villageCount": 308
+  },
+  {
+    "id": "3412",
+    "districtId": "432",
+    "name": "Badarwas",
+    "nameHi": "बदरवास",
+    "lat": 23.6346,
+    "lon": 77.4332,
+    "hasExactCoord": true,
+    "villageCount": 81
+  },
+  {
+    "id": "3628",
+    "districtId": "411",
+    "name": "Majholi",
+    "nameHi": "मझौली",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "hasExactCoord": false,
+    "villageCount": 224
+  },
+  {
+    "id": "3540",
+    "districtId": "410",
+    "name": "Depalpur",
+    "nameHi": "देपालपुर",
+    "lat": 22.5544,
+    "lon": 75.7592,
+    "hasExactCoord": true,
+    "villageCount": 144
+  },
+  {
+    "id": "3544",
+    "districtId": "410",
+    "name": "Mhow",
+    "nameHi": "महू (डॉ. अम्बेडकर नगर)",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": false,
+    "villageCount": 171
+  },
+  {
+    "id": "7016",
+    "districtId": "410",
+    "name": "Rau",
+    "nameHi": "राऊ",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": false,
+    "villageCount": 24
+  },
+  {
+    "id": "7005",
+    "districtId": "416",
+    "name": "Mandsaur Nagar",
+    "nameHi": "राऊ",
+    "lat": 22.63,
+    "lon": 75.8,
+    "hasExactCoord": true,
+    "villageCount": 46
+  },
+  {
+    "id": "7027",
+    "districtId": "394",
+    "name": "Bhimpur",
+    "nameHi": "रांझी",
+    "lat": 23.185,
+    "lon": 80.005,
+    "hasExactCoord": true,
+    "villageCount": 107
+  },
+  {
+    "id": "3589",
+    "districtId": "427",
+    "name": "Rehti",
+    "nameHi": "रेहटी",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "hasExactCoord": false,
+    "villageCount": 103
+  },
+  {
+    "id": "3639",
+    "districtId": "404",
+    "name": "Shahpura",
+    "nameHi": "शाहपुरा",
+    "lat": 22.9463,
+    "lon": 81.0805,
+    "hasExactCoord": false,
+    "villageCount": 317
+  },
+  {
+    "id": "3630",
+    "districtId": "411",
+    "name": "Shahpura",
+    "nameHi": "शाहपुरा",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "hasExactCoord": false,
+    "villageCount": 228
+  },
+  {
+    "id": "7028",
+    "districtId": "413",
+    "name": "Katni Nagar",
+    "nameHi": "शाहपुरा",
+    "lat": 23.1432,
+    "lon": 79.6641,
+    "hasExactCoord": true,
+    "villageCount": 66
+  },
+  {
+    "id": "7003",
+    "districtId": "418",
+    "name": "Saikheda",
+    "nameHi": "श्यामपुर",
+    "lat": 23.3986,
+    "lon": 77.0894,
+    "hasExactCoord": true,
+    "villageCount": 87
+  },
+  {
+    "id": "3583",
+    "districtId": "427",
+    "name": "Shyampur",
+    "nameHi": "श्यामपुर",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "hasExactCoord": false,
+    "villageCount": 146
+  },
+  {
+    "id": "3538",
+    "districtId": "403",
+    "name": "Manawar",
+    "nameHi": "मनावर",
+    "lat": 22.9754,
+    "lon": 75.8284,
+    "hasExactCoord": true,
+    "villageCount": 211
+  },
+  {
+    "id": "3603",
+    "districtId": "394",
+    "name": "Shahpur",
+    "nameHi": "सिहोरा",
+    "lat": 23.4912,
+    "lon": 80.1132,
+    "hasExactCoord": true,
+    "villageCount": 132
+  },
+  {
+    "id": "3627",
+    "districtId": "411",
+    "name": "Sihora",
+    "nameHi": "सिहोरा",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "hasExactCoord": false,
+    "villageCount": 157
+  },
+  {
+    "id": "3582",
+    "districtId": "427",
+    "name": "Sehore",
+    "nameHi": "सीहोर",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "hasExactCoord": false,
+    "villageCount": 155
+  },
+  {
+    "id": "3484",
+    "districtId": "436",
+    "name": "Manpur",
+    "nameHi": "मानपुर",
+    "lat": 23.2049,
+    "lon": 77.0846,
+    "hasExactCoord": true,
+    "villageCount": 229
+  },
+  {
+    "id": "3541",
+    "districtId": "410",
+    "name": "Hatod",
+    "nameHi": "हातोद",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "hasExactCoord": false,
+    "villageCount": 56
+  },
+  {
+    "id": "7004",
+    "districtId": "412",
+    "name": "Rama",
+    "nameHi": "हातोद",
+    "lat": 22.7981,
+    "lon": 75.7275,
+    "hasExactCoord": true,
+    "villageCount": 125
+  },
+  {
+    "id": "3581",
+    "districtId": "396",
+    "name": "Huzur",
+    "nameHi": "हुजूर",
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "hasExactCoord": false,
+    "villageCount": 196
+  },
+  {
+    "id": "3479",
+    "districtId": "424",
+    "name": "Huzur",
+    "nameHi": "हुजूर",
+    "lat": 24.5373,
+    "lon": 81.3042,
+    "hasExactCoord": false,
+    "villageCount": 177
+  },
+  {
+    "id": "3413",
+    "districtId": "432",
+    "name": "Pichhore",
+    "nameHi": "पिछोर",
+    "lat": 23.2547,
+    "lon": 77.4029,
+    "hasExactCoord": true,
+    "villageCount": 187
+  }
+]

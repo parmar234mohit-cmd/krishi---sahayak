@@ -1,0 +1,9 @@
+{
+  "source": "Local Government Directory (LGD), Ministry of Panchayati Raj, Government of India",
+  "datasetUrl": "https://lgdirectory.gov.in/",
+  "state": "Madhya Pradesh (State Code: 23)",
+  "totalDistricts": 55,
+  "totalTehsils": 422,
+  "totalVillages": 55777,
+  "lastAuditedAndEnriched": "2026-11-21T15:46:41.305Z"
+}

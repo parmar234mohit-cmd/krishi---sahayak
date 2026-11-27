@@ -1,0 +1,10424 @@
+[
+  {
+    "id": "493925",
+    "tehsilId": "3648",
+    "name": "Aklama",
+    "nameHi": "Aklama"
+  },
+  {
+    "id": "930407",
+    "tehsilId": "3648",
+    "name": "Amakol",
+    "nameHi": "आमाकोल"
+  },
+  {
+    "id": "493908",
+    "tehsilId": "3648",
+    "name": "Babai",
+    "nameHi": "Babai"
+  },
+  {
+    "id": "930402",
+    "tehsilId": "3648",
+    "name": "Babutola",
+    "nameHi": "बाबुटोला"
+  },
+  {
+    "id": "493907",
+    "tehsilId": "3648",
+    "name": "Badegaon",
+    "nameHi": "Badegaon"
+  },
+  {
+    "id": "493998",
+    "tehsilId": "3648",
+    "name": "Badela",
+    "nameHi": "Badela"
+  },
+  {
+    "id": "493889",
+    "tehsilId": "3648",
+    "name": "Baheriya",
+    "nameHi": "Baheriya"
+  },
+  {
+    "id": "493878",
+    "tehsilId": "3648",
+    "name": "Bahmanwada",
+    "nameHi": "Bahmanwada"
+  },
+  {
+    "id": "493863",
+    "tehsilId": "3648",
+    "name": "Bamhori",
+    "nameHi": "Bamhori"
+  },
+  {
+    "id": "493957",
+    "tehsilId": "3648",
+    "name": "Bandhani",
+    "nameHi": "Bandhani"
+  },
+  {
+    "id": "493874",
+    "tehsilId": "3648",
+    "name": "Bandhi",
+    "nameHi": "Bandhi"
+  },
+  {
+    "id": "493928",
+    "tehsilId": "3648",
+    "name": "Bandra",
+    "nameHi": "Bandra"
+  },
+  {
+    "id": "930408",
+    "tehsilId": "3648",
+    "name": "Bandradhana",
+    "nameHi": "बांद्राढाना"
+  },
+  {
+    "id": "493922",
+    "tehsilId": "3648",
+    "name": "Bangla Mal.",
+    "nameHi": "Bangla Mal."
+  },
+  {
+    "id": "493923",
+    "tehsilId": "3648",
+    "name": "Bangla Ryt.",
+    "nameHi": "Bangla Ryt."
+  },
+  {
+    "id": "493911",
+    "tehsilId": "3648",
+    "name": "Banka Mukasa",
+    "nameHi": "Banka Mukasa"
+  },
+  {
+    "id": "493890",
+    "tehsilId": "3648",
+    "name": "Banki",
+    "nameHi": "Banki"
+  },
+  {
+    "id": "930404",
+    "tehsilId": "3648",
+    "name": "Barahdhana",
+    "nameHi": "बारहढाना"
+  },
+  {
+    "id": "493960",
+    "tehsilId": "3648",
+    "name": "Barah Hira",
+    "nameHi": "Barah Hira"
+  },
+  {
+    "id": "493961",
+    "tehsilId": "3648",
+    "name": "Barah Hira Ryt.",
+    "nameHi": "Barah Hira Ryt."
+  },
+  {
+    "id": "493933",
+    "tehsilId": "3648",
+    "name": "Bardhiya",
+    "nameHi": "Bardhiya"
+  },
+  {
+    "id": "493962",
+    "tehsilId": "3648",
+    "name": "Bhaji Pani",
+    "nameHi": "Bhaji Pani"
+  },
+  {
+    "id": "493912",
+    "tehsilId": "3648",
+    "name": "Bhajiya",
+    "nameHi": "Bhajiya"
+  },
+  {
+    "id": "930406",
+    "tehsilId": "3648",
+    "name": "Bhudkumdhana",
+    "nameHi": "भूडकुमढाना"
+  },
+  {
+    "id": "494003",
+    "tehsilId": "3648",
+    "name": "Bicchhua",
+    "nameHi": "Bicchhua"
+  },
+  {
+    "id": "493999",
+    "tehsilId": "3648",
+    "name": "Bilhera",
+    "nameHi": "Bilhera"
+  },
+  {
+    "id": "493987",
+    "tehsilId": "3648",
+    "name": "Bineki",
+    "nameHi": "Bineki"
+  },
+  {
+    "id": "930403",
+    "tehsilId": "3648",
+    "name": "Binekidhana",
+    "nameHi": "बिनेकीढाना"
+  },
+  {
+    "id": "493952",
+    "tehsilId": "3648",
+    "name": "Borimal",
+    "nameHi": "Borimal"
+  },
+  {
+    "id": "493953",
+    "tehsilId": "3648",
+    "name": "Bori Raiyatwari",
+    "nameHi": "Bori Raiyatwari"
+  },
+  {
+    "id": "493974",
+    "tehsilId": "3648",
+    "name": "Chandangaon",
+    "nameHi": "Chandangaon"
+  },
+  {
+    "id": "494006",
+    "tehsilId": "3648",
+    "name": "Chandgaon",
+    "nameHi": "Chandgaon"
+  },
+  {
+    "id": "493936",
+    "tehsilId": "3648",
+    "name": "Chaneri",
+    "nameHi": "Chaneri"
+  },
+  {
+    "id": "493887",
+    "tehsilId": "3648",
+    "name": "Charan Khapa",
+    "nameHi": "Charan Khapa"
+  },
+  {
+    "id": "493958",
+    "tehsilId": "3648",
+    "name": "Chargaon",
+    "nameHi": "Chargaon"
+  },
+  {
+    "id": "493997",
+    "tehsilId": "3648",
+    "name": "Chargaon",
+    "nameHi": "Chargaon"
+  },
+  {
+    "id": "493949",
+    "tehsilId": "3648",
+    "name": "Charna",
+    "nameHi": "Charna"
+  },
+  {
+    "id": "493977",
+    "tehsilId": "3648",
+    "name": "Chhui",
+    "nameHi": "Chhui"
+  },
+  {
+    "id": "493978",
+    "tehsilId": "3648",
+    "name": "Chhuwadei",
+    "nameHi": "Chhuwadei"
+  },
+  {
+    "id": "493975",
+    "tehsilId": "3648",
+    "name": "Chikhli Kalan",
+    "nameHi": "Chikhli Kalan"
+  },
+  {
+    "id": "493937",
+    "tehsilId": "3648",
+    "name": "Chikhli Mukasa",
+    "nameHi": "Chikhli Mukasa"
+  },
+  {
+    "id": "493895",
+    "tehsilId": "3648",
+    "name": "Chimauwa",
+    "nameHi": "Chimauwa"
+  },
+  {
+    "id": "493954",
+    "tehsilId": "3648",
+    "name": "Churka",
+    "nameHi": "Churka"
+  },
+  {
+    "id": "493963",
+    "tehsilId": "3648",
+    "name": "Deori Gangaram",
+    "nameHi": "Deori Gangaram"
+  },
+  {
+    "id": "493898",
+    "tehsilId": "3648",
+    "name": "Dhabai",
+    "nameHi": "Dhabai"
+  },
+  {
+    "id": "493900",
+    "tehsilId": "3648",
+    "name": "Dhadara",
+    "nameHi": "Dhadara"
+  },
+  {
+    "id": "493951",
+    "tehsilId": "3648",
+    "name": "Dhanda",
+    "nameHi": "Dhanda"
+  },
+  {
+    "id": "493964",
+    "tehsilId": "3648",
+    "name": "Dhasanwada",
+    "nameHi": "Dhasanwada"
+  },
+  {
+    "id": "493986",
+    "tehsilId": "3648",
+    "name": "Dhaturiya",
+    "nameHi": "Dhaturiya"
+  },
+  {
+    "id": "493883",
+    "tehsilId": "3648",
+    "name": "Dhoda Kuhi",
+    "nameHi": "Dhoda Kuhi"
+  },
+  {
+    "id": "493884",
+    "tehsilId": "3648",
+    "name": "Dighawani",
+    "nameHi": "Dighawani"
+  },
+  {
+    "id": "494007",
+    "tehsilId": "3648",
+    "name": "Diwangaon",
+    "nameHi": "Diwangaon"
+  },
+  {
+    "id": "493950",
+    "tehsilId": "3648",
+    "name": "Dulara",
+    "nameHi": "Dulara"
+  },
+  {
+    "id": "493973",
+    "tehsilId": "3648",
+    "name": "Dungariya Raiyatwari",
+    "nameHi": "Dungariya Raiyatwari"
+  },
+  {
+    "id": "494001",
+    "tehsilId": "3648",
+    "name": "Gadarwada",
+    "nameHi": "Gadarwada"
+  },
+  {
+    "id": "493905",
+    "tehsilId": "3648",
+    "name": "Gadha Chhota",
+    "nameHi": "Gadha Chhota"
+  },
+  {
+    "id": "494000",
+    "tehsilId": "3648",
+    "name": "Gadha Daryaw",
+    "nameHi": "Gadha Daryaw"
+  },
+  {
+    "id": "493931",
+    "tehsilId": "3648",
+    "name": "Gagori",
+    "nameHi": "Gagori"
+  },
+  {
+    "id": "493894",
+    "tehsilId": "3648",
+    "name": "Ghat Pipariya",
+    "nameHi": "Ghat Pipariya"
+  },
+  {
+    "id": "493867",
+    "tehsilId": "3648",
+    "name": "Ghoghri",
+    "nameHi": "Ghoghri"
+  },
+  {
+    "id": "493969",
+    "tehsilId": "3648",
+    "name": "Ghugharla Kalan",
+    "nameHi": "Ghugharla Kalan"
+  },
+  {
+    "id": "493970",
+    "tehsilId": "3648",
+    "name": "Ghugharla Khurd",
+    "nameHi": "Ghugharla Khurd"
+  },
+  {
+    "id": "493918",
+    "tehsilId": "3648",
+    "name": "Guraiya",
+    "nameHi": "Guraiya"
+  },
+  {
+    "id": "493948",
+    "tehsilId": "3648",
+    "name": "Haran Bhata",
+    "nameHi": "Haran Bhata"
+  },
+  {
+    "id": "493934",
+    "tehsilId": "3648",
+    "name": "Hatoda",
+    "nameHi": "Hatoda"
+  },
+  {
+    "id": "493979",
+    "tehsilId": "3648",
+    "name": "Hingpani",
+    "nameHi": "Hingpani"
+  },
+  {
+    "id": "494005",
+    "tehsilId": "3648",
+    "name": "Hirri",
+    "nameHi": "Hirri"
+  },
+  {
+    "id": "493985",
+    "tehsilId": "3648",
+    "name": "Hirri Mukasa",
+    "nameHi": "Hirri Mukasa"
+  },
+  {
+    "id": "493939",
+    "tehsilId": "3648",
+    "name": "Hiwara Sani",
+    "nameHi": "Hiwara Sani"
+  },
+  {
+    "id": "493862",
+    "tehsilId": "3648",
+    "name": "Jamuniya Bhura",
+    "nameHi": "Jamuniya Bhura"
+  },
+  {
+    "id": "494010",
+    "tehsilId": "3648",
+    "name": "Janglikheda",
+    "nameHi": "Janglikheda"
+  },
+  {
+    "id": "494009",
+    "tehsilId": "3648",
+    "name": "Jawahargaon",
+    "nameHi": "Jawahargaon"
+  },
+  {
+    "id": "493932",
+    "tehsilId": "3648",
+    "name": "Jhagdaboh",
+    "nameHi": "Jhagdaboh"
+  },
+  {
+    "id": "493989",
+    "tehsilId": "3648",
+    "name": "Jhilmili",
+    "nameHi": "Jhilmili"
+  },
+  {
+    "id": "493888",
+    "tehsilId": "3648",
+    "name": "Jhirpani",
+    "nameHi": "Jhirpani"
+  },
+  {
+    "id": "493955",
+    "tehsilId": "3648",
+    "name": "Jungawada",
+    "nameHi": "Jungawada"
+  },
+  {
+    "id": "494002",
+    "tehsilId": "3648",
+    "name": "Jungawani",
+    "nameHi": "Jungawani"
+  },
+  {
+    "id": "493882",
+    "tehsilId": "3648",
+    "name": "Kahua",
+    "nameHi": "Kahua"
+  },
+  {
+    "id": "493944",
+    "tehsilId": "3648",
+    "name": "Karbdol",
+    "nameHi": "Karbdol"
+  },
+  {
+    "id": "493993",
+    "tehsilId": "3648",
+    "name": "Kekda",
+    "nameHi": "Kekda"
+  },
+  {
+    "id": "493968",
+    "tehsilId": "3648",
+    "name": "Keolari Jagannath",
+    "nameHi": "Keolari Jagannath"
+  },
+  {
+    "id": "493861",
+    "tehsilId": "3648",
+    "name": "Khairi Hamira",
+    "nameHi": "Khairi Hamira"
+  },
+  {
+    "id": "493917",
+    "tehsilId": "3648",
+    "name": "Khakra Chourai",
+    "nameHi": "Khakra Chourai"
+  },
+  {
+    "id": "493983",
+    "tehsilId": "3648",
+    "name": "Khami",
+    "nameHi": "Khami"
+  },
+  {
+    "id": "493921",
+    "tehsilId": "3648",
+    "name": "Khami Hira",
+    "nameHi": "Khami Hira"
+  },
+  {
+    "id": "493866",
+    "tehsilId": "3648",
+    "name": "Khamra Adku",
+    "nameHi": "Khamra Adku"
+  },
+  {
+    "id": "493940",
+    "tehsilId": "3648",
+    "name": "Khamra Rajaram",
+    "nameHi": "Khamra Rajaram"
+  },
+  {
+    "id": "493996",
+    "tehsilId": "3648",
+    "name": "Khireti",
+    "nameHi": "Khireti"
+  },
+  {
+    "id": "493910",
+    "tehsilId": "3648",
+    "name": "Kolhiya",
+    "nameHi": "Kolhiya"
+  },
+  {
+    "id": "493945",
+    "tehsilId": "3648",
+    "name": "Kondra",
+    "nameHi": "Kondra"
+  },
+  {
+    "id": "493935",
+    "tehsilId": "3648",
+    "name": "Kopakhada",
+    "nameHi": "Kopakhada"
+  },
+  {
+    "id": "493930",
+    "tehsilId": "3648",
+    "name": "Kosmi",
+    "nameHi": "Kosmi"
+  },
+  {
+    "id": "493893",
+    "tehsilId": "3648",
+    "name": "Kubdi",
+    "nameHi": "Kubdi"
+  },
+  {
+    "id": "493929",
+    "tehsilId": "3648",
+    "name": "Kudwari",
+    "nameHi": "Kudwari"
+  },
+  {
+    "id": "493926",
+    "tehsilId": "3648",
+    "name": "Kursipar",
+    "nameHi": "Kursipar"
+  },
+  {
+    "id": "493903",
+    "tehsilId": "3648",
+    "name": "Lachhua",
+    "nameHi": "Lachhua"
+  },
+  {
+    "id": "493875",
+    "tehsilId": "3648",
+    "name": "Lahagadua",
+    "nameHi": "Lahagadua"
+  },
+  {
+    "id": "493966",
+    "tehsilId": "3648",
+    "name": "Lahgaduwa",
+    "nameHi": "Lahgaduwa"
+  },
+  {
+    "id": "493965",
+    "tehsilId": "3648",
+    "name": "Lakhanwada",
+    "nameHi": "Lakhanwada"
+  },
+  {
+    "id": "493891",
+    "tehsilId": "3648",
+    "name": "Latgaon",
+    "nameHi": "Latgaon"
+  },
+  {
+    "id": "493994",
+    "tehsilId": "3648",
+    "name": "Lingpani",
+    "nameHi": "Lingpani"
+  },
+  {
+    "id": "493913",
+    "tehsilId": "3648",
+    "name": "Mandangarh",
+    "nameHi": "Mandangarh"
+  },
+  {
+    "id": "493924",
+    "tehsilId": "3648",
+    "name": "Manegaon",
+    "nameHi": "Manegaon"
+  },
+  {
+    "id": "493991",
+    "tehsilId": "3648",
+    "name": "Markawada",
+    "nameHi": "Markawada"
+  },
+  {
+    "id": "493920",
+    "tehsilId": "3648",
+    "name": "Mehandwada",
+    "nameHi": "Mehandwada"
+  },
+  {
+    "id": "493868",
+    "tehsilId": "3648",
+    "name": "Mehlon",
+    "nameHi": "Mehlon"
+  },
+  {
+    "id": "493901",
+    "tehsilId": "3648",
+    "name": "Mohali",
+    "nameHi": "Mohali"
+  },
+  {
+    "id": "493864",
+    "tehsilId": "3648",
+    "name": "Mohli Bharat",
+    "nameHi": "Mohli Bharat"
+  },
+  {
+    "id": "493876",
+    "tehsilId": "3648",
+    "name": "Nandanwadi",
+    "nameHi": "Nandanwadi"
+  },
+  {
+    "id": "938034",
+    "tehsilId": "3648",
+    "name": "Nandiya",
+    "nameHi": "नांदिया"
+  },
+  {
+    "id": "493899",
+    "tehsilId": "3648",
+    "name": "Nandori",
+    "nameHi": "Nandori"
+  },
+  {
+    "id": "493914",
+    "tehsilId": "3648",
+    "name": "Nandoura",
+    "nameHi": "Nandoura"
+  },
+  {
+    "id": "930405",
+    "tehsilId": "3648",
+    "name": "Neemdhana",
+    "nameHi": "नीमढाना"
+  },
+  {
+    "id": "493872",
+    "tehsilId": "3648",
+    "name": "Pathar Kuti",
+    "nameHi": "Pathar Kuti"
+  },
+  {
+    "id": "493906",
+    "tehsilId": "3648",
+    "name": "Patniya",
+    "nameHi": "Patniya"
+  },
+  {
+    "id": "493976",
+    "tehsilId": "3648",
+    "name": "Paunar",
+    "nameHi": "Paunar"
+  },
+  {
+    "id": "493956",
+    "tehsilId": "3648",
+    "name": "Petdeori",
+    "nameHi": "Petdeori"
+  },
+  {
+    "id": "493919",
+    "tehsilId": "3648",
+    "name": "Pindarai Dabir",
+    "nameHi": "Pindarai Dabir"
+  },
+  {
+    "id": "493877",
+    "tehsilId": "3648",
+    "name": "Pipardhana",
+    "nameHi": "Pipardhana"
+  },
+  {
+    "id": "493946",
+    "tehsilId": "3648",
+    "name": "Pipariya Bharti",
+    "nameHi": "Pipariya Bharti"
+  },
+  {
+    "id": "493990",
+    "tehsilId": "3648",
+    "name": "Pipariya Birsa",
+    "nameHi": "Pipariya Birsa"
+  },
+  {
+    "id": "493927",
+    "tehsilId": "3648",
+    "name": "Pipariya Gumani",
+    "nameHi": "Pipariya Gumani"
+  },
+  {
+    "id": "493971",
+    "tehsilId": "3648",
+    "name": "Pipariya Manu",
+    "nameHi": "Pipariya Manu"
+  },
+  {
+    "id": "493941",
+    "tehsilId": "3648",
+    "name": "Pipariya Rajguru",
+    "nameHi": "Pipariya Rajguru"
+  },
+  {
+    "id": "493938",
+    "tehsilId": "3648",
+    "name": "Ponari",
+    "nameHi": "Ponari"
+  },
+  {
+    "id": "493873",
+    "tehsilId": "3648",
+    "name": "Purtala",
+    "nameHi": "Purtala"
+  },
+  {
+    "id": "493972",
+    "tehsilId": "3648",
+    "name": "Putarra",
+    "nameHi": "Putarra"
+  },
+  {
+    "id": "493902",
+    "tehsilId": "3648",
+    "name": "Rahiwada",
+    "nameHi": "Rahiwada"
+  },
+  {
+    "id": "938033",
+    "tehsilId": "3648",
+    "name": "Rajan gaon",
+    "nameHi": "राजन गाँव"
+  },
+  {
+    "id": "493915",
+    "tehsilId": "3648",
+    "name": "Rajoula",
+    "nameHi": "Rajoula"
+  },
+  {
+    "id": "493879",
+    "tehsilId": "3648",
+    "name": "Rangpur",
+    "nameHi": "Rangpur"
+  },
+  {
+    "id": "493981",
+    "tehsilId": "3648",
+    "name": "Ranikamat",
+    "nameHi": "Ranikamat"
+  },
+  {
+    "id": "493869",
+    "tehsilId": "3648",
+    "name": "Rapha",
+    "nameHi": "Rapha"
+  },
+  {
+    "id": "493865",
+    "tehsilId": "3648",
+    "name": "Richheda",
+    "nameHi": "Richheda"
+  },
+  {
+    "id": "493909",
+    "tehsilId": "3648",
+    "name": "Sagonia",
+    "nameHi": "Sagonia"
+  },
+  {
+    "id": "493988",
+    "tehsilId": "3648",
+    "name": "Sahkari",
+    "nameHi": "Sahkari"
+  },
+  {
+    "id": "493885",
+    "tehsilId": "3648",
+    "name": "Sajwa",
+    "nameHi": "Sajwa"
+  },
+  {
+    "id": "493982",
+    "tehsilId": "3648",
+    "name": "Sakarwada",
+    "nameHi": "Sakarwada"
+  },
+  {
+    "id": "493992",
+    "tehsilId": "3648",
+    "name": "Saliwada Ghat",
+    "nameHi": "Saliwada Ghat"
+  },
+  {
+    "id": "493904",
+    "tehsilId": "3648",
+    "name": "Saliwada Sani",
+    "nameHi": "Saliwada Sani"
+  },
+  {
+    "id": "493984",
+    "tehsilId": "3648",
+    "name": "Saliwada Sharda",
+    "nameHi": "Saliwada Sharda"
+  },
+  {
+    "id": "493870",
+    "tehsilId": "3648",
+    "name": "Sarasdol Mal",
+    "nameHi": "Sarasdol Mal"
+  },
+  {
+    "id": "493871",
+    "tehsilId": "3648",
+    "name": "Sarasdol Ryt.",
+    "nameHi": "Sarasdol Ryt."
+  },
+  {
+    "id": "493892",
+    "tehsilId": "3648",
+    "name": "Sariyapani",
+    "nameHi": "Sariyapani"
+  },
+  {
+    "id": "493947",
+    "tehsilId": "3648",
+    "name": "Seja",
+    "nameHi": "Seja"
+  },
+  {
+    "id": "493880",
+    "tehsilId": "3648",
+    "name": "Sejawada Khurd",
+    "nameHi": "Sejawada Khurd"
+  },
+  {
+    "id": "493967",
+    "tehsilId": "3648",
+    "name": "Simariya",
+    "nameHi": "Simariya"
+  },
+  {
+    "id": "494004",
+    "tehsilId": "3648",
+    "name": "Simariya Multani",
+    "nameHi": "Simariya Multani"
+  },
+  {
+    "id": "493916",
+    "tehsilId": "3648",
+    "name": "Singodi",
+    "nameHi": "Singodi"
+  },
+  {
+    "id": "493881",
+    "tehsilId": "3648",
+    "name": "Sonpur",
+    "nameHi": "Sonpur"
+  },
+  {
+    "id": "493942",
+    "tehsilId": "3648",
+    "name": "Sukhari Kalan",
+    "nameHi": "Sukhari Kalan"
+  },
+  {
+    "id": "493943",
+    "tehsilId": "3648",
+    "name": "Sukhari Khurd",
+    "nameHi": "Sukhari Khurd"
+  },
+  {
+    "id": "493896",
+    "tehsilId": "3648",
+    "name": "Tendni Mal.",
+    "nameHi": "Tendni Mal."
+  },
+  {
+    "id": "493897",
+    "tehsilId": "3648",
+    "name": "Tendni Ryt.",
+    "nameHi": "Tendni Ryt."
+  },
+  {
+    "id": "493959",
+    "tehsilId": "3648",
+    "name": "Thavri Khurd",
+    "nameHi": "Thavri Khurd"
+  },
+  {
+    "id": "493980",
+    "tehsilId": "3648",
+    "name": "Thawri Kalan",
+    "nameHi": "Thawri Kalan"
+  },
+  {
+    "id": "493886",
+    "tehsilId": "3648",
+    "name": "Umariya",
+    "nameHi": "Umariya"
+  },
+  {
+    "id": "493995",
+    "tehsilId": "3648",
+    "name": "Umariya",
+    "nameHi": "Umariya"
+  },
+  {
+    "id": "494008",
+    "tehsilId": "3648",
+    "name": "Vervan",
+    "nameHi": "Vervan"
+  },
+  {
+    "id": "495451",
+    "tehsilId": "3657",
+    "name": "Agrapur",
+    "nameHi": "Agrapur"
+  },
+  {
+    "id": "495373",
+    "tehsilId": "3657",
+    "name": "Aklma",
+    "nameHi": "Aklma"
+  },
+  {
+    "id": "495458",
+    "tehsilId": "3657",
+    "name": "Amati",
+    "nameHi": "Amati"
+  },
+  {
+    "id": "495357",
+    "tehsilId": "3657",
+    "name": "Ambakuhi",
+    "nameHi": "Ambakuhi"
+  },
+  {
+    "id": "495422",
+    "tehsilId": "3657",
+    "name": "Ambari",
+    "nameHi": "Ambari"
+  },
+  {
+    "id": "495462",
+    "tehsilId": "3657",
+    "name": "Ambaziri Kala",
+    "nameHi": "Ambaziri Kala"
+  },
+  {
+    "id": "495437",
+    "tehsilId": "3657",
+    "name": "Ambaziri Khurd",
+    "nameHi": "Ambaziri Khurd"
+  },
+  {
+    "id": "495421",
+    "tehsilId": "3657",
+    "name": "Antara",
+    "nameHi": "Antara"
+  },
+  {
+    "id": "495385",
+    "tehsilId": "3657",
+    "name": "Bachchakuhi",
+    "nameHi": "Bachchakuhi"
+  },
+  {
+    "id": "495387",
+    "tehsilId": "3657",
+    "name": "Bachchakuhi Raitwari",
+    "nameHi": "Bachchakuhi Raitwari"
+  },
+  {
+    "id": "495335",
+    "tehsilId": "3657",
+    "name": "Badosa",
+    "nameHi": "Badosa"
+  },
+  {
+    "id": "495400",
+    "tehsilId": "3657",
+    "name": "Bandhamal",
+    "nameHi": "Bandhamal"
+  },
+  {
+    "id": "495401",
+    "tehsilId": "3657",
+    "name": "Bandha Raitwari",
+    "nameHi": "Bandha Raitwari"
+  },
+  {
+    "id": "495474",
+    "tehsilId": "3657",
+    "name": "Baregaon",
+    "nameHi": "Baregaon"
+  },
+  {
+    "id": "495463",
+    "tehsilId": "3657",
+    "name": "Barkuhi",
+    "nameHi": "Barkuhi"
+  },
+  {
+    "id": "495472",
+    "tehsilId": "3657",
+    "name": "Barraghati",
+    "nameHi": "Barraghati"
+  },
+  {
+    "id": "495352",
+    "tehsilId": "3657",
+    "name": "Bhimal Gondi",
+    "nameHi": "Bhimal Gondi"
+  },
+  {
+    "id": "495337",
+    "tehsilId": "3657",
+    "name": "Bhutan Sawangi",
+    "nameHi": "Bhutan Sawangi"
+  },
+  {
+    "id": "495434",
+    "tehsilId": "3657",
+    "name": "Bichhawi",
+    "nameHi": "Bichhawi"
+  },
+  {
+    "id": "495364",
+    "tehsilId": "3657",
+    "name": "Bichhua",
+    "nameHi": "Bichhua"
+  },
+  {
+    "id": "495447",
+    "tehsilId": "3657",
+    "name": "Bisanpur",
+    "nameHi": "Bisanpur"
+  },
+  {
+    "id": "495427",
+    "tehsilId": "3657",
+    "name": "Boradi",
+    "nameHi": "Boradi"
+  },
+  {
+    "id": "495480",
+    "tehsilId": "3657",
+    "name": "Boriya",
+    "nameHi": "Boriya"
+  },
+  {
+    "id": "495467",
+    "tehsilId": "3657",
+    "name": "Chakara",
+    "nameHi": "Chakara"
+  },
+  {
+    "id": "495457",
+    "tehsilId": "3657",
+    "name": "Chandkapur",
+    "nameHi": "Chandkapur"
+  },
+  {
+    "id": "495409",
+    "tehsilId": "3657",
+    "name": "Chargaon",
+    "nameHi": "Chargaon"
+  },
+  {
+    "id": "495446",
+    "tehsilId": "3657",
+    "name": "Cherrewani",
+    "nameHi": "Cherrewani"
+  },
+  {
+    "id": "930410",
+    "tehsilId": "3657",
+    "name": "Chhediyatola",
+    "nameHi": "छेडियाटोला"
+  },
+  {
+    "id": "908717",
+    "tehsilId": "3657",
+    "name": "Chhindewani",
+    "nameHi": "Chhindewani"
+  },
+  {
+    "id": "495464",
+    "tehsilId": "3657",
+    "name": "Chichgaon",
+    "nameHi": "Chichgaon"
+  },
+  {
+    "id": "495473",
+    "tehsilId": "3657",
+    "name": "Chicholi",
+    "nameHi": "Chicholi"
+  },
+  {
+    "id": "495341",
+    "tehsilId": "3657",
+    "name": "Chiwri",
+    "nameHi": "Chiwri"
+  },
+  {
+    "id": "495469",
+    "tehsilId": "3657",
+    "name": "Choure Pathar",
+    "nameHi": "Choure Pathar"
+  },
+  {
+    "id": "495456",
+    "tehsilId": "3657",
+    "name": "Dahoda",
+    "nameHi": "Dahoda"
+  },
+  {
+    "id": "495380",
+    "tehsilId": "3657",
+    "name": "Datla",
+    "nameHi": "Datla"
+  },
+  {
+    "id": "495412",
+    "tehsilId": "3657",
+    "name": "Deni",
+    "nameHi": "Deni"
+  },
+  {
+    "id": "495441",
+    "tehsilId": "3657",
+    "name": "Devari",
+    "nameHi": "Devari"
+  },
+  {
+    "id": "495338",
+    "tehsilId": "3657",
+    "name": "Devnadi",
+    "nameHi": "Devnadi"
+  },
+  {
+    "id": "495386",
+    "tehsilId": "3657",
+    "name": "Dhamniya",
+    "nameHi": "Dhamniya"
+  },
+  {
+    "id": "495466",
+    "tehsilId": "3657",
+    "name": "Dhanegaon",
+    "nameHi": "Dhanegaon"
+  },
+  {
+    "id": "495431",
+    "tehsilId": "3657",
+    "name": "Dhodakhapa",
+    "nameHi": "Dhodakhapa"
+  },
+  {
+    "id": "495440",
+    "tehsilId": "3657",
+    "name": "Dholpur",
+    "nameHi": "Dholpur"
+  },
+  {
+    "id": "495372",
+    "tehsilId": "3657",
+    "name": "Doklikalan",
+    "nameHi": "Doklikalan"
+  },
+  {
+    "id": "495375",
+    "tehsilId": "3657",
+    "name": "Dokli Khurd",
+    "nameHi": "Dokli Khurd"
+  },
+  {
+    "id": "495424",
+    "tehsilId": "3657",
+    "name": "Dongargaon Kala",
+    "nameHi": "Dongargaon Kala"
+  },
+  {
+    "id": "495382",
+    "tehsilId": "3657",
+    "name": "Dongargaon Khurd",
+    "nameHi": "Dongargaon Khurd"
+  },
+  {
+    "id": "495442",
+    "tehsilId": "3657",
+    "name": "Dudhgaon",
+    "nameHi": "Dudhgaon"
+  },
+  {
+    "id": "495450",
+    "tehsilId": "3657",
+    "name": "Dunda Seoni",
+    "nameHi": "Dunda Seoni"
+  },
+  {
+    "id": "495346",
+    "tehsilId": "3657",
+    "name": "Dungariya",
+    "nameHi": "Dungariya"
+  },
+  {
+    "id": "495413",
+    "tehsilId": "3657",
+    "name": "Gadhewani",
+    "nameHi": "Gadhewani"
+  },
+  {
+    "id": "495433",
+    "tehsilId": "3657",
+    "name": "Garhia",
+    "nameHi": "Garhia"
+  },
+  {
+    "id": "495390",
+    "tehsilId": "3657",
+    "name": "Gawari Mal.",
+    "nameHi": "Gawari Mal."
+  },
+  {
+    "id": "495393",
+    "tehsilId": "3657",
+    "name": "Gawari Raitwari",
+    "nameHi": "Gawari Raitwari"
+  },
+  {
+    "id": "495439",
+    "tehsilId": "3657",
+    "name": "Ghat Kamth",
+    "nameHi": "Ghat Kamth"
+  },
+  {
+    "id": "495454",
+    "tehsilId": "3657",
+    "name": "Ghorad",
+    "nameHi": "Ghorad"
+  },
+  {
+    "id": "495345",
+    "tehsilId": "3657",
+    "name": "Ghotni",
+    "nameHi": "Ghotni"
+  },
+  {
+    "id": "495363",
+    "tehsilId": "3657",
+    "name": "Gonawadi",
+    "nameHi": "Gonawadi"
+  },
+  {
+    "id": "495362",
+    "tehsilId": "3657",
+    "name": "Goni",
+    "nameHi": "Goni"
+  },
+  {
+    "id": "495349",
+    "tehsilId": "3657",
+    "name": "Gulsi",
+    "nameHi": "Gulsi"
+  },
+  {
+    "id": "495403",
+    "tehsilId": "3657",
+    "name": "Gumatara",
+    "nameHi": "Gumatara"
+  },
+  {
+    "id": "495379",
+    "tehsilId": "3657",
+    "name": "Gummach Khamariya",
+    "nameHi": "Gummach Khamariya"
+  },
+  {
+    "id": "495342",
+    "tehsilId": "3657",
+    "name": "Gungi Dawami",
+    "nameHi": "Gungi Dawami"
+  },
+  {
+    "id": "495475",
+    "tehsilId": "3657",
+    "name": "Jaitpur",
+    "nameHi": "Jaitpur"
+  },
+  {
+    "id": "495477",
+    "tehsilId": "3657",
+    "name": "Jamalapani (Viran)",
+    "nameHi": "Jamalapani (Viran)"
+  },
+  {
+    "id": "495354",
+    "tehsilId": "3657",
+    "name": "Jamalpani",
+    "nameHi": "Jamalpani"
+  },
+  {
+    "id": "495366",
+    "tehsilId": "3657",
+    "name": "Jamuniya Kalan",
+    "nameHi": "Jamuniya Kalan"
+  },
+  {
+    "id": "495460",
+    "tehsilId": "3657",
+    "name": "Jamuniya Khurd",
+    "nameHi": "Jamuniya Khurd"
+  },
+  {
+    "id": "495391",
+    "tehsilId": "3657",
+    "name": "Jungawani",
+    "nameHi": "Jungawani"
+  },
+  {
+    "id": "495416",
+    "tehsilId": "3657",
+    "name": "Kadaiya No.2",
+    "nameHi": "Kadaiya No.2"
+  },
+  {
+    "id": "495438",
+    "tehsilId": "3657",
+    "name": "Kanhargaon",
+    "nameHi": "Kanhargaon"
+  },
+  {
+    "id": "495395",
+    "tehsilId": "3657",
+    "name": "Kanhasagar",
+    "nameHi": "Kanhasagar"
+  },
+  {
+    "id": "495435",
+    "tehsilId": "3657",
+    "name": "Kapurkheda",
+    "nameHi": "Kapurkheda"
+  },
+  {
+    "id": "495369",
+    "tehsilId": "3657",
+    "name": "Karel",
+    "nameHi": "Karel"
+  },
+  {
+    "id": "495389",
+    "tehsilId": "3657",
+    "name": "Kekada",
+    "nameHi": "Kekada"
+  },
+  {
+    "id": "495351",
+    "tehsilId": "3657",
+    "name": "Khadabeli",
+    "nameHi": "Khadabeli"
+  },
+  {
+    "id": "495481",
+    "tehsilId": "3657",
+    "name": "Khairaji",
+    "nameHi": "Khairaji"
+  },
+  {
+    "id": "495374",
+    "tehsilId": "3657",
+    "name": "Khairimali",
+    "nameHi": "Khairimali"
+  },
+  {
+    "id": "495453",
+    "tehsilId": "3657",
+    "name": "Khairri Khurd",
+    "nameHi": "Khairri Khurd"
+  },
+  {
+    "id": "495381",
+    "tehsilId": "3657",
+    "name": "Khamara",
+    "nameHi": "Khamara"
+  },
+  {
+    "id": "495406",
+    "tehsilId": "3657",
+    "name": "Khamariya Mal.",
+    "nameHi": "Khamariya Mal."
+  },
+  {
+    "id": "495410",
+    "tehsilId": "3657",
+    "name": "Khamariya Raitwari",
+    "nameHi": "Khamariya Raitwari"
+  },
+  {
+    "id": "495414",
+    "tehsilId": "3657",
+    "name": "Khamarpani",
+    "nameHi": "Khamarpani"
+  },
+  {
+    "id": "495384",
+    "tehsilId": "3657",
+    "name": "Kisanpur",
+    "nameHi": "Kisanpur"
+  },
+  {
+    "id": "495430",
+    "tehsilId": "3657",
+    "name": "Kokiwara",
+    "nameHi": "Kokiwara"
+  },
+  {
+    "id": "495448",
+    "tehsilId": "3657",
+    "name": "Kundai",
+    "nameHi": "Kundai"
+  },
+  {
+    "id": "495350",
+    "tehsilId": "3657",
+    "name": "Kunda Raitwari",
+    "nameHi": "Kunda Raitwari"
+  },
+  {
+    "id": "495377",
+    "tehsilId": "3657",
+    "name": "Kurai",
+    "nameHi": "Kurai"
+  },
+  {
+    "id": "495479",
+    "tehsilId": "3657",
+    "name": "Kursipar",
+    "nameHi": "Kursipar"
+  },
+  {
+    "id": "495339",
+    "tehsilId": "3657",
+    "name": "Lohangi",
+    "nameHi": "Lohangi"
+  },
+  {
+    "id": "495365",
+    "tehsilId": "3657",
+    "name": "Loharbatri",
+    "nameHi": "Loharbatri"
+  },
+  {
+    "id": "495471",
+    "tehsilId": "3657",
+    "name": "Madkasur",
+    "nameHi": "Madkasur"
+  },
+  {
+    "id": "495356",
+    "tehsilId": "3657",
+    "name": "Majiyapar",
+    "nameHi": "Majiyapar"
+  },
+  {
+    "id": "495370",
+    "tehsilId": "3657",
+    "name": "Malhanwada",
+    "nameHi": "Malhanwada"
+  },
+  {
+    "id": "495415",
+    "tehsilId": "3657",
+    "name": "Marajatpur",
+    "nameHi": "Marajatpur"
+  },
+  {
+    "id": "495444",
+    "tehsilId": "3657",
+    "name": "Mohagaon Khurd",
+    "nameHi": "Mohagaon Khurd"
+  },
+  {
+    "id": "495407",
+    "tehsilId": "3657",
+    "name": "Mohgaon Kala",
+    "nameHi": "Mohgaon Kala"
+  },
+  {
+    "id": "495340",
+    "tehsilId": "3657",
+    "name": "Mohgoan Khurd",
+    "nameHi": "Mohgoan Khurd"
+  },
+  {
+    "id": "495348",
+    "tehsilId": "3657",
+    "name": "Mohpani Bisala",
+    "nameHi": "Mohpani Bisala"
+  },
+  {
+    "id": "495347",
+    "tehsilId": "3657",
+    "name": "Mohpani Mal.",
+    "nameHi": "Mohpani Mal."
+  },
+  {
+    "id": "495404",
+    "tehsilId": "3657",
+    "name": "Moya",
+    "nameHi": "Moya"
+  },
+  {
+    "id": "495470",
+    "tehsilId": "3657",
+    "name": "Munganpar Raitwari",
+    "nameHi": "Munganpar Raitwari"
+  },
+  {
+    "id": "495368",
+    "tehsilId": "3657",
+    "name": "Murra",
+    "nameHi": "Murra"
+  },
+  {
+    "id": "495398",
+    "tehsilId": "3657",
+    "name": "Naharjhir",
+    "nameHi": "Naharjhir"
+  },
+  {
+    "id": "495461",
+    "tehsilId": "3657",
+    "name": "Niwari",
+    "nameHi": "Niwari"
+  },
+  {
+    "id": "495452",
+    "tehsilId": "3657",
+    "name": "Palaspani Kala",
+    "nameHi": "Palaspani Kala"
+  },
+  {
+    "id": "495418",
+    "tehsilId": "3657",
+    "name": "Palaspani Khurd",
+    "nameHi": "Palaspani Khurd"
+  },
+  {
+    "id": "495355",
+    "tehsilId": "3657",
+    "name": "Palatara",
+    "nameHi": "Palatara"
+  },
+  {
+    "id": "495436",
+    "tehsilId": "3657",
+    "name": "Palora",
+    "nameHi": "Palora"
+  },
+  {
+    "id": "495360",
+    "tehsilId": "3657",
+    "name": "Panathawari Mal.",
+    "nameHi": "Panathawari Mal."
+  },
+  {
+    "id": "495361",
+    "tehsilId": "3657",
+    "name": "Panathawari Raiytwari",
+    "nameHi": "Panathawari Raiytwari"
+  },
+  {
+    "id": "495353",
+    "tehsilId": "3657",
+    "name": "Paniyari",
+    "nameHi": "Paniyari"
+  },
+  {
+    "id": "495394",
+    "tehsilId": "3657",
+    "name": "Panjara Dola",
+    "nameHi": "Panjara Dola"
+  },
+  {
+    "id": "495402",
+    "tehsilId": "3657",
+    "name": "Pathara Khurd",
+    "nameHi": "Pathara Khurd"
+  },
+  {
+    "id": "495399",
+    "tehsilId": "3657",
+    "name": "Pathari",
+    "nameHi": "Pathari"
+  },
+  {
+    "id": "495429",
+    "tehsilId": "3657",
+    "name": "Pathar Kala",
+    "nameHi": "Pathar Kala"
+  },
+  {
+    "id": "495455",
+    "tehsilId": "3657",
+    "name": "Pilkapur",
+    "nameHi": "Pilkapur"
+  },
+  {
+    "id": "495388",
+    "tehsilId": "3657",
+    "name": "Pipariya Kalan",
+    "nameHi": "Pipariya Kalan"
+  },
+  {
+    "id": "495383",
+    "tehsilId": "3657",
+    "name": "Pipariya Khurd",
+    "nameHi": "Pipariya Khurd"
+  },
+  {
+    "id": "495417",
+    "tehsilId": "3657",
+    "name": "Pulpuldoh",
+    "nameHi": "Pulpuldoh"
+  },
+  {
+    "id": "495378",
+    "tehsilId": "3657",
+    "name": "Puntra",
+    "nameHi": "Puntra"
+  },
+  {
+    "id": "495343",
+    "tehsilId": "3657",
+    "name": "Radhadevi Bisa",
+    "nameHi": "Radhadevi Bisa"
+  },
+  {
+    "id": "495344",
+    "tehsilId": "3657",
+    "name": "Radhadevi Dawami",
+    "nameHi": "Radhadevi Dawami"
+  },
+  {
+    "id": "495392",
+    "tehsilId": "3657",
+    "name": "Sagar",
+    "nameHi": "Sagar"
+  },
+  {
+    "id": "495336",
+    "tehsilId": "3657",
+    "name": "Sahanwari",
+    "nameHi": "Sahanwari"
+  },
+  {
+    "id": "495423",
+    "tehsilId": "3657",
+    "name": "Saliwara Mal.",
+    "nameHi": "Saliwara Mal."
+  },
+  {
+    "id": "495420",
+    "tehsilId": "3657",
+    "name": "Saliwara Raitwari",
+    "nameHi": "Saliwara Raitwari"
+  },
+  {
+    "id": "495359",
+    "tehsilId": "3657",
+    "name": "Samarboh",
+    "nameHi": "Samarboh"
+  },
+  {
+    "id": "495443",
+    "tehsilId": "3657",
+    "name": "Sanwari No.2",
+    "nameHi": "Sanwari No.2"
+  },
+  {
+    "id": "495449",
+    "tehsilId": "3657",
+    "name": "Sawajpani",
+    "nameHi": "Sawajpani"
+  },
+  {
+    "id": "495371",
+    "tehsilId": "3657",
+    "name": "Sherpapada",
+    "nameHi": "Sherpapada"
+  },
+  {
+    "id": "495408",
+    "tehsilId": "3657",
+    "name": "Silota Kala",
+    "nameHi": "Silota Kala"
+  },
+  {
+    "id": "495426",
+    "tehsilId": "3657",
+    "name": "Silota Khurd",
+    "nameHi": "Silota Khurd"
+  },
+  {
+    "id": "495425",
+    "tehsilId": "3657",
+    "name": "Silota Raitwari",
+    "nameHi": "Silota Raitwari"
+  },
+  {
+    "id": "495411",
+    "tehsilId": "3657",
+    "name": "Singardip",
+    "nameHi": "Singardip"
+  },
+  {
+    "id": "495459",
+    "tehsilId": "3657",
+    "name": "Sirepani",
+    "nameHi": "Sirepani"
+  },
+  {
+    "id": "495465",
+    "tehsilId": "3657",
+    "name": "Sonakhari",
+    "nameHi": "Sonakhari"
+  },
+  {
+    "id": "495476",
+    "tehsilId": "3657",
+    "name": "Sonpur",
+    "nameHi": "Sonpur"
+  },
+  {
+    "id": "495376",
+    "tehsilId": "3657",
+    "name": "Surangi",
+    "nameHi": "Surangi"
+  },
+  {
+    "id": "495428",
+    "tehsilId": "3657",
+    "name": "Surrewani",
+    "nameHi": "Surrewani"
+  },
+  {
+    "id": "495478",
+    "tehsilId": "3657",
+    "name": "Tekapar",
+    "nameHi": "Tekapar"
+  },
+  {
+    "id": "495396",
+    "tehsilId": "3657",
+    "name": "Thota Mal",
+    "nameHi": "Thota Mal"
+  },
+  {
+    "id": "495397",
+    "tehsilId": "3657",
+    "name": "Thota Raitwari",
+    "nameHi": "Thota Raitwari"
+  },
+  {
+    "id": "495445",
+    "tehsilId": "3657",
+    "name": "Thuepani",
+    "nameHi": "Thuepani"
+  },
+  {
+    "id": "495468",
+    "tehsilId": "3657",
+    "name": "Torani",
+    "nameHi": "Torani"
+  },
+  {
+    "id": "495432",
+    "tehsilId": "3657",
+    "name": "Tumadagadi",
+    "nameHi": "Tumadagadi"
+  },
+  {
+    "id": "495367",
+    "tehsilId": "3657",
+    "name": "Ulhawadi",
+    "nameHi": "Ulhawadi"
+  },
+  {
+    "id": "495419",
+    "tehsilId": "3657",
+    "name": "Umarighat",
+    "nameHi": "Umarighat"
+  },
+  {
+    "id": "495405",
+    "tehsilId": "3657",
+    "name": "Umariya",
+    "nameHi": "Umariya"
+  },
+  {
+    "id": "495358",
+    "tehsilId": "3657",
+    "name": "Zamata",
+    "nameHi": "Zamata"
+  },
+  {
+    "id": "494330",
+    "tehsilId": "6996",
+    "name": "Amajhiri",
+    "nameHi": "Amajhiri"
+  },
+  {
+    "id": "494402",
+    "tehsilId": "6996",
+    "name": "Amgaon",
+    "nameHi": "Amgaon"
+  },
+  {
+    "id": "494328",
+    "tehsilId": "6996",
+    "name": "Auriya",
+    "nameHi": "Auriya"
+  },
+  {
+    "id": "494377",
+    "tehsilId": "6996",
+    "name": "Badgaon",
+    "nameHi": "Badgaon"
+  },
+  {
+    "id": "494348",
+    "tehsilId": "6996",
+    "name": "Badiwara",
+    "nameHi": "Badiwara"
+  },
+  {
+    "id": "494386",
+    "tehsilId": "6996",
+    "name": "Bamhni Lala",
+    "nameHi": "Bamhni Lala"
+  },
+  {
+    "id": "494358",
+    "tehsilId": "6996",
+    "name": "Bamhnitora Mohgaon",
+    "nameHi": "Bamhnitora Mohgaon"
+  },
+  {
+    "id": "494314",
+    "tehsilId": "6996",
+    "name": "Banka Nanganpur",
+    "nameHi": "Banka Nanganpur"
+  },
+  {
+    "id": "494416",
+    "tehsilId": "6996",
+    "name": "Banskheda",
+    "nameHi": "Banskheda"
+  },
+  {
+    "id": "494321",
+    "tehsilId": "6996",
+    "name": "Barelipar Mal.",
+    "nameHi": "Barelipar Mal."
+  },
+  {
+    "id": "494320",
+    "tehsilId": "6996",
+    "name": "Barelipar Ryt.",
+    "nameHi": "Barelipar Ryt."
+  },
+  {
+    "id": "494407",
+    "tehsilId": "6996",
+    "name": "Bari",
+    "nameHi": "Bari"
+  },
+  {
+    "id": "494370",
+    "tehsilId": "6996",
+    "name": "Batri",
+    "nameHi": "Batri"
+  },
+  {
+    "id": "494385",
+    "tehsilId": "6996",
+    "name": "Belgaon",
+    "nameHi": "Belgaon"
+  },
+  {
+    "id": "494381",
+    "tehsilId": "6996",
+    "name": "Bhand Pipariya",
+    "nameHi": "Bhand Pipariya"
+  },
+  {
+    "id": "494350",
+    "tehsilId": "6996",
+    "name": "Chand",
+    "nameHi": "Chand"
+  },
+  {
+    "id": "494376",
+    "tehsilId": "6996",
+    "name": "Chandan Gaon",
+    "nameHi": "Chandan Gaon"
+  },
+  {
+    "id": "494347",
+    "tehsilId": "6996",
+    "name": "Chikhli Khurd",
+    "nameHi": "Chikhli Khurd"
+  },
+  {
+    "id": "494366",
+    "tehsilId": "6996",
+    "name": "Chorbatri",
+    "nameHi": "Chorbatri"
+  },
+  {
+    "id": "494412",
+    "tehsilId": "6996",
+    "name": "Dawajhir",
+    "nameHi": "Dawajhir"
+  },
+  {
+    "id": "494331",
+    "tehsilId": "6996",
+    "name": "Deori Mal.",
+    "nameHi": "Deori Mal."
+  },
+  {
+    "id": "494332",
+    "tehsilId": "6996",
+    "name": "Deori Ryt.",
+    "nameHi": "Deori Ryt."
+  },
+  {
+    "id": "494391",
+    "tehsilId": "6996",
+    "name": "Dhamniya Bissala",
+    "nameHi": "Dhamniya Bissala"
+  },
+  {
+    "id": "494390",
+    "tehsilId": "6996",
+    "name": "Dhamniya Mal.",
+    "nameHi": "Dhamniya Mal."
+  },
+  {
+    "id": "494389",
+    "tehsilId": "6996",
+    "name": "Dhamniya Ryt.",
+    "nameHi": "Dhamniya Ryt."
+  },
+  {
+    "id": "494415",
+    "tehsilId": "6996",
+    "name": "Dhaulpur",
+    "nameHi": "Dhaulpur"
+  },
+  {
+    "id": "494349",
+    "tehsilId": "6996",
+    "name": "Dhimarmeta",
+    "nameHi": "Dhimarmeta"
+  },
+  {
+    "id": "494334",
+    "tehsilId": "6996",
+    "name": "Dhutmur Ryt.",
+    "nameHi": "Dhutmur Ryt."
+  },
+  {
+    "id": "494369",
+    "tehsilId": "6996",
+    "name": "Dilawar Mohgaon",
+    "nameHi": "Dilawar Mohgaon"
+  },
+  {
+    "id": "494333",
+    "tehsilId": "6996",
+    "name": "Dutmur Mal.",
+    "nameHi": "Dutmur Mal."
+  },
+  {
+    "id": "494355",
+    "tehsilId": "6996",
+    "name": "Ghoghri Harhar",
+    "nameHi": "Ghoghri Harhar"
+  },
+  {
+    "id": "494326",
+    "tehsilId": "6996",
+    "name": "Giratiya Bisala",
+    "nameHi": "Giratiya Bisala"
+  },
+  {
+    "id": "494327",
+    "tehsilId": "6996",
+    "name": "Giratiya Damani",
+    "nameHi": "Giratiya Damani"
+  },
+  {
+    "id": "494351",
+    "tehsilId": "6996",
+    "name": "Gohargaon",
+    "nameHi": "Gohargaon"
+  },
+  {
+    "id": "494353",
+    "tehsilId": "6996",
+    "name": "Gumgaon Damaghir",
+    "nameHi": "Gumgaon Damaghir"
+  },
+  {
+    "id": "494398",
+    "tehsilId": "6996",
+    "name": "Halal Kalan",
+    "nameHi": "Halal Kalan"
+  },
+  {
+    "id": "494399",
+    "tehsilId": "6996",
+    "name": "Halal Khurd",
+    "nameHi": "Halal Khurd"
+  },
+  {
+    "id": "494400",
+    "tehsilId": "6996",
+    "name": "Halal Ryt.",
+    "nameHi": "Halal Ryt."
+  },
+  {
+    "id": "494380",
+    "tehsilId": "6996",
+    "name": "Harna Khedi",
+    "nameHi": "Harna Khedi"
+  },
+  {
+    "id": "494329",
+    "tehsilId": "6996",
+    "name": "Hirri",
+    "nameHi": "Hirri"
+  },
+  {
+    "id": "494406",
+    "tehsilId": "6996",
+    "name": "Hiwra Jaisingh",
+    "nameHi": "Hiwra Jaisingh"
+  },
+  {
+    "id": "494417",
+    "tehsilId": "6996",
+    "name": "Jamtra",
+    "nameHi": "Jamtra"
+  },
+  {
+    "id": "494408",
+    "tehsilId": "6996",
+    "name": "Jamuniya",
+    "nameHi": "Jamuniya"
+  },
+  {
+    "id": "494345",
+    "tehsilId": "6996",
+    "name": "Jhiriya",
+    "nameHi": "Jhiriya"
+  },
+  {
+    "id": "494372",
+    "tehsilId": "6996",
+    "name": "Kanhar Pipariya",
+    "nameHi": "Kanhar Pipariya"
+  },
+  {
+    "id": "494335",
+    "tehsilId": "6996",
+    "name": "Karlai",
+    "nameHi": "Karlai"
+  },
+  {
+    "id": "494384",
+    "tehsilId": "6996",
+    "name": "Kauwa Kheda",
+    "nameHi": "Kauwa Kheda"
+  },
+  {
+    "id": "494336",
+    "tehsilId": "6996",
+    "name": "Keriya",
+    "nameHi": "Keriya"
+  },
+  {
+    "id": "494404",
+    "tehsilId": "6996",
+    "name": "Khairghat",
+    "nameHi": "Khairghat"
+  },
+  {
+    "id": "494374",
+    "tehsilId": "6996",
+    "name": "Khairimata",
+    "nameHi": "Khairimata"
+  },
+  {
+    "id": "494383",
+    "tehsilId": "6996",
+    "name": "Khairi Rani",
+    "nameHi": "Khairi Rani"
+  },
+  {
+    "id": "494354",
+    "tehsilId": "6996",
+    "name": "Khapa Bihari",
+    "nameHi": "Khapa Bihari"
+  },
+  {
+    "id": "494338",
+    "tehsilId": "6996",
+    "name": "Khutiya",
+    "nameHi": "Khutiya"
+  },
+  {
+    "id": "494319",
+    "tehsilId": "6996",
+    "name": "Khut Pipariya",
+    "nameHi": "Khut Pipariya"
+  },
+  {
+    "id": "494356",
+    "tehsilId": "6996",
+    "name": "Kodhar Khapa",
+    "nameHi": "Kodhar Khapa"
+  },
+  {
+    "id": "494414",
+    "tehsilId": "6996",
+    "name": "Kokiwada",
+    "nameHi": "Kokiwada"
+  },
+  {
+    "id": "494397",
+    "tehsilId": "6996",
+    "name": "Kona Pidrai",
+    "nameHi": "Kona Pidrai"
+  },
+  {
+    "id": "494392",
+    "tehsilId": "6996",
+    "name": "Kukarai",
+    "nameHi": "Kukarai"
+  },
+  {
+    "id": "494379",
+    "tehsilId": "6996",
+    "name": "Lalgaon",
+    "nameHi": "Lalgaon"
+  },
+  {
+    "id": "494343",
+    "tehsilId": "6996",
+    "name": "Loni Kalan",
+    "nameHi": "Loni Kalan"
+  },
+  {
+    "id": "494342",
+    "tehsilId": "6996",
+    "name": "Loni Khurd",
+    "nameHi": "Loni Khurd"
+  },
+  {
+    "id": "494413",
+    "tehsilId": "6996",
+    "name": "Mandariya",
+    "nameHi": "Mandariya"
+  },
+  {
+    "id": "494409",
+    "tehsilId": "6996",
+    "name": "Megdon",
+    "nameHi": "Megdon"
+  },
+  {
+    "id": "494352",
+    "tehsilId": "6996",
+    "name": "Moghar",
+    "nameHi": "Moghar"
+  },
+  {
+    "id": "494318",
+    "tehsilId": "6996",
+    "name": "Mohgaon Kalan",
+    "nameHi": "Mohgaon Kalan"
+  },
+  {
+    "id": "494323",
+    "tehsilId": "6996",
+    "name": "Morkha",
+    "nameHi": "Morkha"
+  },
+  {
+    "id": "494357",
+    "tehsilId": "6996",
+    "name": "Mudiya Kheda",
+    "nameHi": "Mudiya Kheda"
+  },
+  {
+    "id": "494341",
+    "tehsilId": "6996",
+    "name": "Nandna",
+    "nameHi": "Nandna"
+  },
+  {
+    "id": "494367",
+    "tehsilId": "6996",
+    "name": "Nawegaon Gond",
+    "nameHi": "Nawegaon Gond"
+  },
+  {
+    "id": "494361",
+    "tehsilId": "6996",
+    "name": "Nilkanthi Kala",
+    "nameHi": "Nilkanthi Kala"
+  },
+  {
+    "id": "494362",
+    "tehsilId": "6996",
+    "name": "Nilkanthi Khurd",
+    "nameHi": "Nilkanthi Khurd"
+  },
+  {
+    "id": "494365",
+    "tehsilId": "6996",
+    "name": "Nisanjanoji",
+    "nameHi": "Nisanjanoji"
+  },
+  {
+    "id": "494359",
+    "tehsilId": "6996",
+    "name": "Nolajhir",
+    "nameHi": "Nolajhir"
+  },
+  {
+    "id": "494387",
+    "tehsilId": "6996",
+    "name": "Pachgaon",
+    "nameHi": "Pachgaon"
+  },
+  {
+    "id": "494340",
+    "tehsilId": "6996",
+    "name": "Pajra",
+    "nameHi": "Pajra"
+  },
+  {
+    "id": "494371",
+    "tehsilId": "6996",
+    "name": "Pakhadiya",
+    "nameHi": "Pakhadiya"
+  },
+  {
+    "id": "494317",
+    "tehsilId": "6996",
+    "name": "Paladaun",
+    "nameHi": "Paladaun"
+  },
+  {
+    "id": "494315",
+    "tehsilId": "6996",
+    "name": "Palhari",
+    "nameHi": "Palhari"
+  },
+  {
+    "id": "494360",
+    "tehsilId": "6996",
+    "name": "Parasgaon Sarra",
+    "nameHi": "Parasgaon Sarra"
+  },
+  {
+    "id": "494339",
+    "tehsilId": "6996",
+    "name": "Parsoli",
+    "nameHi": "Parsoli"
+  },
+  {
+    "id": "494363",
+    "tehsilId": "6996",
+    "name": "Pathra Jangli Mal.",
+    "nameHi": "Pathra Jangli Mal."
+  },
+  {
+    "id": "494364",
+    "tehsilId": "6996",
+    "name": "Pathra Jangli Ryt.",
+    "nameHi": "Pathra Jangli Ryt."
+  },
+  {
+    "id": "494410",
+    "tehsilId": "6996",
+    "name": "Patlon",
+    "nameHi": "Patlon"
+  },
+  {
+    "id": "494401",
+    "tehsilId": "6996",
+    "name": "Pauniya",
+    "nameHi": "Pauniya"
+  },
+  {
+    "id": "494403",
+    "tehsilId": "6996",
+    "name": "Pipariya Khati",
+    "nameHi": "Pipariya Khati"
+  },
+  {
+    "id": "494368",
+    "tehsilId": "6996",
+    "name": "Ragda",
+    "nameHi": "Ragda"
+  },
+  {
+    "id": "494337",
+    "tehsilId": "6996",
+    "name": "Rajalwadi",
+    "nameHi": "Rajalwadi"
+  },
+  {
+    "id": "494411",
+    "tehsilId": "6996",
+    "name": "Rampuri",
+    "nameHi": "Rampuri"
+  },
+  {
+    "id": "494396",
+    "tehsilId": "6996",
+    "name": "Sajpani",
+    "nameHi": "Sajpani"
+  },
+  {
+    "id": "494373",
+    "tehsilId": "6996",
+    "name": "Salai Chhindi",
+    "nameHi": "Salai Chhindi"
+  },
+  {
+    "id": "494393",
+    "tehsilId": "6996",
+    "name": "Sankh",
+    "nameHi": "Sankh"
+  },
+  {
+    "id": "494375",
+    "tehsilId": "6996",
+    "name": "Satoti",
+    "nameHi": "Satoti"
+  },
+  {
+    "id": "494325",
+    "tehsilId": "6996",
+    "name": "Sidap",
+    "nameHi": "Sidap"
+  },
+  {
+    "id": "494395",
+    "tehsilId": "6996",
+    "name": "Singodi",
+    "nameHi": "Singodi"
+  },
+  {
+    "id": "494388",
+    "tehsilId": "6996",
+    "name": "Singodi Tola",
+    "nameHi": "Singodi Tola"
+  },
+  {
+    "id": "494394",
+    "tehsilId": "6996",
+    "name": "Siras",
+    "nameHi": "Siras"
+  },
+  {
+    "id": "494295",
+    "tehsilId": "6996",
+    "name": "Sitajhir",
+    "nameHi": "Sitajhir"
+  },
+  {
+    "id": "494405",
+    "tehsilId": "6996",
+    "name": "Tap",
+    "nameHi": "Tap"
+  },
+  {
+    "id": "494322",
+    "tehsilId": "6996",
+    "name": "Tendni",
+    "nameHi": "Tendni"
+  },
+  {
+    "id": "494344",
+    "tehsilId": "6996",
+    "name": "Tighra Bisala",
+    "nameHi": "Tighra Bisala"
+  },
+  {
+    "id": "494346",
+    "tehsilId": "6996",
+    "name": "Tighra Champat",
+    "nameHi": "Tighra Champat"
+  },
+  {
+    "id": "494378",
+    "tehsilId": "6996",
+    "name": "Titri",
+    "nameHi": "Titri"
+  },
+  {
+    "id": "494382",
+    "tehsilId": "6996",
+    "name": "Wikla",
+    "nameHi": "Wikla"
+  },
+  {
+    "id": "494242",
+    "tehsilId": "3650",
+    "name": "Amaboh",
+    "nameHi": "Amaboh"
+  },
+  {
+    "id": "494304",
+    "tehsilId": "3650",
+    "name": "Amta",
+    "nameHi": "Amta"
+  },
+  {
+    "id": "494240",
+    "tehsilId": "3650",
+    "name": "Bagdari",
+    "nameHi": "Bagdari"
+  },
+  {
+    "id": "494256",
+    "tehsilId": "3650",
+    "name": "Bamanwada",
+    "nameHi": "Bamanwada"
+  },
+  {
+    "id": "494255",
+    "tehsilId": "3650",
+    "name": "Barhbaryari",
+    "nameHi": "Barhbaryari"
+  },
+  {
+    "id": "938032",
+    "tehsilId": "3650",
+    "name": "Belkheda",
+    "nameHi": "बेलखेड़ा"
+  },
+  {
+    "id": "494264",
+    "tehsilId": "3650",
+    "name": "Bichhua",
+    "nameHi": "Bichhua"
+  },
+  {
+    "id": "494281",
+    "tehsilId": "3650",
+    "name": "Bijhawara",
+    "nameHi": "Bijhawara"
+  },
+  {
+    "id": "494282",
+    "tehsilId": "3650",
+    "name": "Bilanda",
+    "nameHi": "Bilanda"
+  },
+  {
+    "id": "494267",
+    "tehsilId": "3650",
+    "name": "Chandanwada",
+    "nameHi": "Chandanwada"
+  },
+  {
+    "id": "908468",
+    "tehsilId": "3650",
+    "name": "Chhediya",
+    "nameHi": "Chhediya"
+  },
+  {
+    "id": "494258",
+    "tehsilId": "3650",
+    "name": "Chichgaon",
+    "nameHi": "Chichgaon"
+  },
+  {
+    "id": "494310",
+    "tehsilId": "3650",
+    "name": "Chorgaon",
+    "nameHi": "Chorgaon"
+  },
+  {
+    "id": "494233",
+    "tehsilId": "3650",
+    "name": "Deori Kalan",
+    "nameHi": "Deori Kalan"
+  },
+  {
+    "id": "494254",
+    "tehsilId": "3650",
+    "name": "Dhanora",
+    "nameHi": "Dhanora"
+  },
+  {
+    "id": "494299",
+    "tehsilId": "3650",
+    "name": "Dungaria",
+    "nameHi": "Dungaria"
+  },
+  {
+    "id": "494290",
+    "tehsilId": "3650",
+    "name": "Futera",
+    "nameHi": "Futera"
+  },
+  {
+    "id": "494292",
+    "tehsilId": "3650",
+    "name": "Gadhkhapa",
+    "nameHi": "Gadhkhapa"
+  },
+  {
+    "id": "494245",
+    "tehsilId": "3650",
+    "name": "Ghogari",
+    "nameHi": "Ghogari"
+  },
+  {
+    "id": "494287",
+    "tehsilId": "3650",
+    "name": "Ghorawadi",
+    "nameHi": "Ghorawadi"
+  },
+  {
+    "id": "494243",
+    "tehsilId": "3650",
+    "name": "Gopalpur",
+    "nameHi": "Gopalpur"
+  },
+  {
+    "id": "494266",
+    "tehsilId": "3650",
+    "name": "Guraiya",
+    "nameHi": "Guraiya"
+  },
+  {
+    "id": "494274",
+    "tehsilId": "3650",
+    "name": "Haran Bhata",
+    "nameHi": "Haran Bhata"
+  },
+  {
+    "id": "494294",
+    "tehsilId": "3650",
+    "name": "Hardua Mal.",
+    "nameHi": "Hardua Mal."
+  },
+  {
+    "id": "494293",
+    "tehsilId": "3650",
+    "name": "Hardua Ryt.",
+    "nameHi": "Hardua Ryt."
+  },
+  {
+    "id": "494324",
+    "tehsilId": "3650",
+    "name": "Hasanpur",
+    "nameHi": "Hasanpur"
+  },
+  {
+    "id": "494270",
+    "tehsilId": "3650",
+    "name": "Hathani",
+    "nameHi": "Hathani"
+  },
+  {
+    "id": "494269",
+    "tehsilId": "3650",
+    "name": "Hatora",
+    "nameHi": "Hatora"
+  },
+  {
+    "id": "494249",
+    "tehsilId": "3650",
+    "name": "Hivara Kalan",
+    "nameHi": "Hivara Kalan"
+  },
+  {
+    "id": "494230",
+    "tehsilId": "3650",
+    "name": "Hiwarkhedi",
+    "nameHi": "Hiwarkhedi"
+  },
+  {
+    "id": "494278",
+    "tehsilId": "3650",
+    "name": "Jamuniya",
+    "nameHi": "Jamuniya"
+  },
+  {
+    "id": "494313",
+    "tehsilId": "3650",
+    "name": "Jhilmili",
+    "nameHi": "Jhilmili"
+  },
+  {
+    "id": "494237",
+    "tehsilId": "3650",
+    "name": "Jurtara",
+    "nameHi": "Jurtara"
+  },
+  {
+    "id": "494235",
+    "tehsilId": "3650",
+    "name": "Kalkoti",
+    "nameHi": "Kalkoti"
+  },
+  {
+    "id": "494268",
+    "tehsilId": "3650",
+    "name": "Kamati",
+    "nameHi": "Kamati"
+  },
+  {
+    "id": "494273",
+    "tehsilId": "3650",
+    "name": "Kapurda",
+    "nameHi": "Kapurda"
+  },
+  {
+    "id": "494297",
+    "tehsilId": "3650",
+    "name": "Karaboh",
+    "nameHi": "Karaboh"
+  },
+  {
+    "id": "494279",
+    "tehsilId": "3650",
+    "name": "Kedarpur Kalan",
+    "nameHi": "Kedarpur Kalan"
+  },
+  {
+    "id": "494280",
+    "tehsilId": "3650",
+    "name": "Kedarpur Khurd",
+    "nameHi": "Kedarpur Khurd"
+  },
+  {
+    "id": "494232",
+    "tehsilId": "3650",
+    "name": "Keolari Sambha",
+    "nameHi": "Keolari Sambha"
+  },
+  {
+    "id": "494311",
+    "tehsilId": "3650",
+    "name": "Keria",
+    "nameHi": "Keria"
+  },
+  {
+    "id": "494286",
+    "tehsilId": "3650",
+    "name": "Khamariya Khurd",
+    "nameHi": "Khamariya Khurd"
+  },
+  {
+    "id": "494260",
+    "tehsilId": "3650",
+    "name": "Khatkar",
+    "nameHi": "Khatkar"
+  },
+  {
+    "id": "494300",
+    "tehsilId": "3650",
+    "name": "Kheri Khurd",
+    "nameHi": "Kheri Khurd"
+  },
+  {
+    "id": "494272",
+    "tehsilId": "3650",
+    "name": "Khirkhiri",
+    "nameHi": "Khirkhiri"
+  },
+  {
+    "id": "494276",
+    "tehsilId": "3650",
+    "name": "Kirangipar",
+    "nameHi": "Kirangipar"
+  },
+  {
+    "id": "494418",
+    "tehsilId": "3650",
+    "name": "Kumbhpani",
+    "nameHi": "Kumbhpani"
+  },
+  {
+    "id": "494246",
+    "tehsilId": "3650",
+    "name": "Kunda",
+    "nameHi": "Kunda"
+  },
+  {
+    "id": "941929",
+    "tehsilId": "3650",
+    "name": "Kurchadhana",
+    "nameHi": "Kurchadhana"
+  },
+  {
+    "id": "494259",
+    "tehsilId": "3650",
+    "name": "Lekhdi",
+    "nameHi": "Lekhdi"
+  },
+  {
+    "id": "494252",
+    "tehsilId": "3650",
+    "name": "Lohara",
+    "nameHi": "Lohara"
+  },
+  {
+    "id": "494262",
+    "tehsilId": "3650",
+    "name": "Lungsi",
+    "nameHi": "Lungsi"
+  },
+  {
+    "id": "494257",
+    "tehsilId": "3650",
+    "name": "Machaghora",
+    "nameHi": "Machaghora"
+  },
+  {
+    "id": "494277",
+    "tehsilId": "3650",
+    "name": "Machiwada",
+    "nameHi": "Machiwada"
+  },
+  {
+    "id": "494241",
+    "tehsilId": "3650",
+    "name": "Madai",
+    "nameHi": "Madai"
+  },
+  {
+    "id": "494306",
+    "tehsilId": "3650",
+    "name": "Madhawani",
+    "nameHi": "Madhawani"
+  },
+  {
+    "id": "494231",
+    "tehsilId": "3650",
+    "name": "Maduwa Dhana",
+    "nameHi": "Maduwa Dhana"
+  },
+  {
+    "id": "494291",
+    "tehsilId": "3650",
+    "name": "Maduwa Khurd",
+    "nameHi": "Maduwa Khurd"
+  },
+  {
+    "id": "494307",
+    "tehsilId": "3650",
+    "name": "Markahadi",
+    "nameHi": "Markahadi"
+  },
+  {
+    "id": "494253",
+    "tehsilId": "3650",
+    "name": "Mehngora",
+    "nameHi": "Mehngora"
+  },
+  {
+    "id": "494289",
+    "tehsilId": "3650",
+    "name": "Mohagaon Bisala",
+    "nameHi": "Mohagaon Bisala"
+  },
+  {
+    "id": "494301",
+    "tehsilId": "3650",
+    "name": "Mohagaon Khurd",
+    "nameHi": "Mohagaon Khurd"
+  },
+  {
+    "id": "494305",
+    "tehsilId": "3650",
+    "name": "Muari",
+    "nameHi": "Muari"
+  },
+  {
+    "id": "494234",
+    "tehsilId": "3650",
+    "name": "Muwar",
+    "nameHi": "Muwar"
+  },
+  {
+    "id": "494244",
+    "tehsilId": "3650",
+    "name": "Narayanpur",
+    "nameHi": "Narayanpur"
+  },
+  {
+    "id": "494302",
+    "tehsilId": "3650",
+    "name": "Nawegaon Makariya",
+    "nameHi": "Nawegaon Makariya"
+  },
+  {
+    "id": "494316",
+    "tehsilId": "3650",
+    "name": "Palatwara",
+    "nameHi": "Palatwara"
+  },
+  {
+    "id": "494247",
+    "tehsilId": "3650",
+    "name": "Parasia",
+    "nameHi": "Parasia"
+  },
+  {
+    "id": "494229",
+    "tehsilId": "3650",
+    "name": "Pindrai Saraf",
+    "nameHi": "Pindrai Saraf"
+  },
+  {
+    "id": "494239",
+    "tehsilId": "3650",
+    "name": "Pipariya Fatepur",
+    "nameHi": "Pipariya Fatepur"
+  },
+  {
+    "id": "494275",
+    "tehsilId": "3650",
+    "name": "Pipariya Mansingh",
+    "nameHi": "Pipariya Mansingh"
+  },
+  {
+    "id": "494271",
+    "tehsilId": "3650",
+    "name": "Pipariya Ratti",
+    "nameHi": "Pipariya Ratti"
+  },
+  {
+    "id": "494238",
+    "tehsilId": "3650",
+    "name": "Ramgarh",
+    "nameHi": "Ramgarh"
+  },
+  {
+    "id": "494248",
+    "tehsilId": "3650",
+    "name": "Sagar",
+    "nameHi": "Sagar"
+  },
+  {
+    "id": "494283",
+    "tehsilId": "3650",
+    "name": "Salkni",
+    "nameHi": "Salkni"
+  },
+  {
+    "id": "494288",
+    "tehsilId": "3650",
+    "name": "Samaswada",
+    "nameHi": "Samaswada"
+  },
+  {
+    "id": "494265",
+    "tehsilId": "3650",
+    "name": "Sanwari",
+    "nameHi": "Sanwari"
+  },
+  {
+    "id": "494285",
+    "tehsilId": "3650",
+    "name": "Sarra",
+    "nameHi": "Sarra"
+  },
+  {
+    "id": "494309",
+    "tehsilId": "3650",
+    "name": "Sihora Bisala",
+    "nameHi": "Sihora Bisala"
+  },
+  {
+    "id": "494312",
+    "tehsilId": "3650",
+    "name": "Sihora Mal.",
+    "nameHi": "Sihora Mal."
+  },
+  {
+    "id": "494296",
+    "tehsilId": "3650",
+    "name": "Simariya Kalan",
+    "nameHi": "Simariya Kalan"
+  },
+  {
+    "id": "494251",
+    "tehsilId": "3650",
+    "name": "Singna",
+    "nameHi": "Singna"
+  },
+  {
+    "id": "494261",
+    "tehsilId": "3650",
+    "name": "Siregaon",
+    "nameHi": "Siregaon"
+  },
+  {
+    "id": "494298",
+    "tehsilId": "3650",
+    "name": "Sitapar",
+    "nameHi": "Sitapar"
+  },
+  {
+    "id": "494284",
+    "tehsilId": "3650",
+    "name": "Surjana",
+    "nameHi": "Surjana"
+  },
+  {
+    "id": "494263",
+    "tehsilId": "3650",
+    "name": "Thavary",
+    "nameHi": "Thavary"
+  },
+  {
+    "id": "494250",
+    "tehsilId": "3650",
+    "name": "Tumda",
+    "nameHi": "Tumda"
+  },
+  {
+    "id": "494236",
+    "tehsilId": "3650",
+    "name": "Tundwada",
+    "nameHi": "Tundwada"
+  },
+  {
+    "id": "494308",
+    "tehsilId": "3650",
+    "name": "Udadon",
+    "nameHi": "Udadon"
+  },
+  {
+    "id": "494303",
+    "tehsilId": "3650",
+    "name": "Umariya Somji",
+    "nameHi": "Umariya Somji"
+  },
+  {
+    "id": "494924",
+    "tehsilId": "3654",
+    "name": "Anghodi",
+    "nameHi": "Anghodi"
+  },
+  {
+    "id": "494964",
+    "tehsilId": "3654",
+    "name": "Atarwada",
+    "nameHi": "Atarwada"
+  },
+  {
+    "id": "494916",
+    "tehsilId": "3654",
+    "name": "Bamhni",
+    "nameHi": "Bamhni"
+  },
+  {
+    "id": "494929",
+    "tehsilId": "3654",
+    "name": "Bangaon",
+    "nameHi": "Bangaon"
+  },
+  {
+    "id": "494880",
+    "tehsilId": "3654",
+    "name": "Bhaisadand",
+    "nameHi": "Bhaisadand"
+  },
+  {
+    "id": "495001",
+    "tehsilId": "3654",
+    "name": "Bhaiskola",
+    "nameHi": "Bhaiskola"
+  },
+  {
+    "id": "494990",
+    "tehsilId": "3654",
+    "name": "Bhajipani Kalan",
+    "nameHi": "Bhajipani Kalan"
+  },
+  {
+    "id": "494985",
+    "tehsilId": "3654",
+    "name": "Bhanadai",
+    "nameHi": "Bhanadai"
+  },
+  {
+    "id": "494970",
+    "tehsilId": "3654",
+    "name": "Bhandi",
+    "nameHi": "Bhandi"
+  },
+  {
+    "id": "494940",
+    "tehsilId": "3654",
+    "name": "Bhula",
+    "nameHi": "Bhula"
+  },
+  {
+    "id": "494941",
+    "tehsilId": "3654",
+    "name": "Bhutera",
+    "nameHi": "Bhutera"
+  },
+  {
+    "id": "494986",
+    "tehsilId": "3654",
+    "name": "Bijepani",
+    "nameHi": "Bijepani"
+  },
+  {
+    "id": "494914",
+    "tehsilId": "3654",
+    "name": "Bijori Khurd",
+    "nameHi": "Bijori Khurd"
+  },
+  {
+    "id": "494943",
+    "tehsilId": "3654",
+    "name": "Bilamba",
+    "nameHi": "Bilamba"
+  },
+  {
+    "id": "494948",
+    "tehsilId": "3654",
+    "name": "Bohna",
+    "nameHi": "Bohna"
+  },
+  {
+    "id": "495007",
+    "tehsilId": "3654",
+    "name": "Chandangaon (OG)",
+    "nameHi": "Chandangaon (OG)"
+  },
+  {
+    "id": "494952",
+    "tehsilId": "3654",
+    "name": "Chanhia Kalan",
+    "nameHi": "Chanhia Kalan"
+  },
+  {
+    "id": "494950",
+    "tehsilId": "3654",
+    "name": "Chanhia Khurd",
+    "nameHi": "Chanhia Khurd"
+  },
+  {
+    "id": "494994",
+    "tehsilId": "3654",
+    "name": "Chargaon",
+    "nameHi": "Chargaon"
+  },
+  {
+    "id": "494882",
+    "tehsilId": "3654",
+    "name": "Chargaon Bhat",
+    "nameHi": "Chargaon Bhat"
+  },
+  {
+    "id": "494921",
+    "tehsilId": "3654",
+    "name": "Chargaon Pehlad",
+    "nameHi": "Chargaon Pehlad"
+  },
+  {
+    "id": "494939",
+    "tehsilId": "3654",
+    "name": "Chausra",
+    "nameHi": "Chausra"
+  },
+  {
+    "id": "494919",
+    "tehsilId": "3654",
+    "name": "Chhabadi",
+    "nameHi": "Chhabadi"
+  },
+  {
+    "id": "494918",
+    "tehsilId": "3654",
+    "name": "Chhinda",
+    "nameHi": "Chhinda"
+  },
+  {
+    "id": "494937",
+    "tehsilId": "3654",
+    "name": "Dagawani Pipariya",
+    "nameHi": "Dagawani Pipariya"
+  },
+  {
+    "id": "494972",
+    "tehsilId": "3654",
+    "name": "Dauda Raiyatwari",
+    "nameHi": "Dauda Raiyatwari"
+  },
+  {
+    "id": "494932",
+    "tehsilId": "3654",
+    "name": "Dewardha",
+    "nameHi": "Dewardha"
+  },
+  {
+    "id": "494983",
+    "tehsilId": "3654",
+    "name": "Dhagdiya",
+    "nameHi": "Dhagdiya"
+  },
+  {
+    "id": "494976",
+    "tehsilId": "3654",
+    "name": "Dhamania",
+    "nameHi": "Dhamania"
+  },
+  {
+    "id": "494944",
+    "tehsilId": "3654",
+    "name": "Dhanora Gusai",
+    "nameHi": "Dhanora Gusai"
+  },
+  {
+    "id": "494987",
+    "tehsilId": "3654",
+    "name": "Dhoulpur",
+    "nameHi": "Dhoulpur"
+  },
+  {
+    "id": "494903",
+    "tehsilId": "3654",
+    "name": "Dunda Seoni",
+    "nameHi": "Dunda Seoni"
+  },
+  {
+    "id": "494889",
+    "tehsilId": "3654",
+    "name": "Dungariya",
+    "nameHi": "Dungariya"
+  },
+  {
+    "id": "495009",
+    "tehsilId": "3654",
+    "name": "Emaliya Bohata (OG)",
+    "nameHi": "Emaliya Bohata (OG)"
+  },
+  {
+    "id": "494910",
+    "tehsilId": "3654",
+    "name": "Gangai",
+    "nameHi": "Gangai"
+  },
+  {
+    "id": "494886",
+    "tehsilId": "3654",
+    "name": "Gangiwada",
+    "nameHi": "Gangiwada"
+  },
+  {
+    "id": "494968",
+    "tehsilId": "3654",
+    "name": "Ghat Parasiya",
+    "nameHi": "Ghat Parasiya"
+  },
+  {
+    "id": "494965",
+    "tehsilId": "3654",
+    "name": "Ghoghra",
+    "nameHi": "Ghoghra"
+  },
+  {
+    "id": "495000",
+    "tehsilId": "3654",
+    "name": "Gondara",
+    "nameHi": "Gondara"
+  },
+  {
+    "id": "494883",
+    "tehsilId": "3654",
+    "name": "Guraiya",
+    "nameHi": "Guraiya"
+  },
+  {
+    "id": "495002",
+    "tehsilId": "3654",
+    "name": "Jaitpur Kalan",
+    "nameHi": "Jaitpur Kalan"
+  },
+  {
+    "id": "494942",
+    "tehsilId": "3654",
+    "name": "Jamhodi Panda",
+    "nameHi": "Jamhodi Panda"
+  },
+  {
+    "id": "494931",
+    "tehsilId": "3654",
+    "name": "Jamuniya",
+    "nameHi": "Jamuniya"
+  },
+  {
+    "id": "494951",
+    "tehsilId": "3654",
+    "name": "Jatalapur",
+    "nameHi": "Jatalapur"
+  },
+  {
+    "id": "494996",
+    "tehsilId": "3654",
+    "name": "Jetama",
+    "nameHi": "Jetama"
+  },
+  {
+    "id": "494973",
+    "tehsilId": "3654",
+    "name": "Jhajhariya Urf.Khutiya",
+    "nameHi": "Jhajhariya Urf.Khutiya"
+  },
+  {
+    "id": "494928",
+    "tehsilId": "3654",
+    "name": "Jhiri",
+    "nameHi": "Jhiri"
+  },
+  {
+    "id": "494909",
+    "tehsilId": "3654",
+    "name": "Jhirlinga",
+    "nameHi": "Jhirlinga"
+  },
+  {
+    "id": "494915",
+    "tehsilId": "3654",
+    "name": "Kacharia",
+    "nameHi": "Kacharia"
+  },
+  {
+    "id": "494946",
+    "tehsilId": "3654",
+    "name": "Kakai",
+    "nameHi": "Kakai"
+  },
+  {
+    "id": "494917",
+    "tehsilId": "3654",
+    "name": "Kaparwadi",
+    "nameHi": "Kaparwadi"
+  },
+  {
+    "id": "494933",
+    "tehsilId": "3654",
+    "name": "Karaghat",
+    "nameHi": "Karaghat"
+  },
+  {
+    "id": "494936",
+    "tehsilId": "3654",
+    "name": "Karbe Pipariya",
+    "nameHi": "Karbe Pipariya"
+  },
+  {
+    "id": "494911",
+    "tehsilId": "3654",
+    "name": "Keolari",
+    "nameHi": "Keolari"
+  },
+  {
+    "id": "495004",
+    "tehsilId": "3654",
+    "name": "Khajari (OG)",
+    "nameHi": "Khajari (OG)"
+  },
+  {
+    "id": "494977",
+    "tehsilId": "3654",
+    "name": "Khamra",
+    "nameHi": "Khamra"
+  },
+  {
+    "id": "495005",
+    "tehsilId": "3654",
+    "name": "Khapabhat (OG)",
+    "nameHi": "Khapabhat (OG)"
+  },
+  {
+    "id": "494991",
+    "tehsilId": "3654",
+    "name": "Khapa Kalan",
+    "nameHi": "Khapa Kalan"
+  },
+  {
+    "id": "494905",
+    "tehsilId": "3654",
+    "name": "Khapa Mithekhan",
+    "nameHi": "Khapa Mithekhan"
+  },
+  {
+    "id": "494954",
+    "tehsilId": "3654",
+    "name": "Kheri Bhutai",
+    "nameHi": "Kheri Bhutai"
+  },
+  {
+    "id": "494947",
+    "tehsilId": "3654",
+    "name": "Kheri Laddu",
+    "nameHi": "Kheri Laddu"
+  },
+  {
+    "id": "494988",
+    "tehsilId": "3654",
+    "name": "Kotalbarri",
+    "nameHi": "Kotalbarri"
+  },
+  {
+    "id": "494908",
+    "tehsilId": "3654",
+    "name": "Kudwari",
+    "nameHi": "Kudwari"
+  },
+  {
+    "id": "494979",
+    "tehsilId": "3654",
+    "name": "Kuhiya",
+    "nameHi": "Kuhiya"
+  },
+  {
+    "id": "495006",
+    "tehsilId": "3654",
+    "name": "Kukadajagat (OG)",
+    "nameHi": "Kukadajagat (OG)"
+  },
+  {
+    "id": "494922",
+    "tehsilId": "3654",
+    "name": "Lakdai Jamhodi",
+    "nameHi": "Lakdai Jamhodi"
+  },
+  {
+    "id": "495003",
+    "tehsilId": "3654",
+    "name": "Lonia Karbal (CT)",
+    "nameHi": "Lonia Karbal (CT)"
+  },
+  {
+    "id": "494945",
+    "tehsilId": "3654",
+    "name": "Loniya Maru",
+    "nameHi": "Loniya Maru"
+  },
+  {
+    "id": "494993",
+    "tehsilId": "3654",
+    "name": "Madanpur",
+    "nameHi": "Madanpur"
+  },
+  {
+    "id": "494963",
+    "tehsilId": "3654",
+    "name": "Malhanwada",
+    "nameHi": "Malhanwada"
+  },
+  {
+    "id": "494888",
+    "tehsilId": "3654",
+    "name": "Manegaon",
+    "nameHi": "Manegaon"
+  },
+  {
+    "id": "494966",
+    "tehsilId": "3654",
+    "name": "Marai",
+    "nameHi": "Marai"
+  },
+  {
+    "id": "494955",
+    "tehsilId": "3654",
+    "name": "Mendki Tal",
+    "nameHi": "Mendki Tal"
+  },
+  {
+    "id": "494887",
+    "tehsilId": "3654",
+    "name": "Moadei",
+    "nameHi": "Moadei"
+  },
+  {
+    "id": "494934",
+    "tehsilId": "3654",
+    "name": "Mohgaon",
+    "nameHi": "Mohgaon"
+  },
+  {
+    "id": "494927",
+    "tehsilId": "3654",
+    "name": "Nagjhir",
+    "nameHi": "Nagjhir"
+  },
+  {
+    "id": "494969",
+    "tehsilId": "3654",
+    "name": "Navegaon",
+    "nameHi": "Navegaon"
+  },
+  {
+    "id": "494930",
+    "tehsilId": "3654",
+    "name": "Ner",
+    "nameHi": "Ner"
+  },
+  {
+    "id": "494961",
+    "tehsilId": "3654",
+    "name": "Pakhadiya",
+    "nameHi": "Pakhadiya"
+  },
+  {
+    "id": "494953",
+    "tehsilId": "3654",
+    "name": "Panjra",
+    "nameHi": "Panjra"
+  },
+  {
+    "id": "494949",
+    "tehsilId": "3654",
+    "name": "Panth",
+    "nameHi": "Panth"
+  },
+  {
+    "id": "494984",
+    "tehsilId": "3654",
+    "name": "Pindrai Kalan",
+    "nameHi": "Pindrai Kalan"
+  },
+  {
+    "id": "494901",
+    "tehsilId": "3654",
+    "name": "Pipariya Birsa",
+    "nameHi": "Pipariya Birsa"
+  },
+  {
+    "id": "494925",
+    "tehsilId": "3654",
+    "name": "Pipariya Bistsala",
+    "nameHi": "Pipariya Bistsala"
+  },
+  {
+    "id": "494923",
+    "tehsilId": "3654",
+    "name": "Pipariya Lalu",
+    "nameHi": "Pipariya Lalu"
+  },
+  {
+    "id": "494974",
+    "tehsilId": "3654",
+    "name": "Pulpuldoh",
+    "nameHi": "Pulpuldoh"
+  },
+  {
+    "id": "494926",
+    "tehsilId": "3654",
+    "name": "Raja Khoh",
+    "nameHi": "Raja Khoh"
+  },
+  {
+    "id": "929992",
+    "tehsilId": "3654",
+    "name": "RAJAKHOH DHANA",
+    "nameHi": "राजखोहढाना"
+  },
+  {
+    "id": "494999",
+    "tehsilId": "3654",
+    "name": "Rajana",
+    "nameHi": "Rajana"
+  },
+  {
+    "id": "494958",
+    "tehsilId": "3654",
+    "name": "Ramgadi",
+    "nameHi": "Ramgadi"
+  },
+  {
+    "id": "494967",
+    "tehsilId": "3654",
+    "name": "Rangin Khapa",
+    "nameHi": "Rangin Khapa"
+  },
+  {
+    "id": "494879",
+    "tehsilId": "3654",
+    "name": "Rohana Kalan",
+    "nameHi": "Rohana Kalan"
+  },
+  {
+    "id": "494907",
+    "tehsilId": "3654",
+    "name": "Rohana Khurd",
+    "nameHi": "Rohana Khurd"
+  },
+  {
+    "id": "494959",
+    "tehsilId": "3654",
+    "name": "Sahajpuri",
+    "nameHi": "Sahajpuri"
+  },
+  {
+    "id": "494981",
+    "tehsilId": "3654",
+    "name": "Salaiya Kalan",
+    "nameHi": "Salaiya Kalan"
+  },
+  {
+    "id": "494998",
+    "tehsilId": "3654",
+    "name": "Samarboh",
+    "nameHi": "Samarboh"
+  },
+  {
+    "id": "494995",
+    "tehsilId": "3654",
+    "name": "Sankh",
+    "nameHi": "Sankh"
+  },
+  {
+    "id": "494902",
+    "tehsilId": "3654",
+    "name": "Sarna",
+    "nameHi": "Sarna"
+  },
+  {
+    "id": "494920",
+    "tehsilId": "3654",
+    "name": "Seoni Megha",
+    "nameHi": "Seoni Megha"
+  },
+  {
+    "id": "495008",
+    "tehsilId": "3654",
+    "name": "Seoni Pranmoti (OG)",
+    "nameHi": "Seoni Pranmoti (OG)"
+  },
+  {
+    "id": "494978",
+    "tehsilId": "3654",
+    "name": "Shahpura",
+    "nameHi": "Shahpura"
+  },
+  {
+    "id": "494935",
+    "tehsilId": "3654",
+    "name": "Sihora",
+    "nameHi": "Sihora"
+  },
+  {
+    "id": "494975",
+    "tehsilId": "3654",
+    "name": "Sonapipri",
+    "nameHi": "Sonapipri"
+  },
+  {
+    "id": "494913",
+    "tehsilId": "3654",
+    "name": "Sonkhaba",
+    "nameHi": "Sonkhaba"
+  },
+  {
+    "id": "494989",
+    "tehsilId": "3654",
+    "name": "Sunari Mohagaon",
+    "nameHi": "Sunari Mohagaon"
+  },
+  {
+    "id": "494956",
+    "tehsilId": "3654",
+    "name": "Surgi",
+    "nameHi": "Surgi"
+  },
+  {
+    "id": "494982",
+    "tehsilId": "3654",
+    "name": "Susarai",
+    "nameHi": "Susarai"
+  },
+  {
+    "id": "494980",
+    "tehsilId": "3654",
+    "name": "Thaori Kalan",
+    "nameHi": "Thaori Kalan"
+  },
+  {
+    "id": "494912",
+    "tehsilId": "3654",
+    "name": "Thawari Khurd",
+    "nameHi": "Thawari Khurd"
+  },
+  {
+    "id": "494938",
+    "tehsilId": "3654",
+    "name": "Thawari Teka",
+    "nameHi": "Thawari Teka"
+  },
+  {
+    "id": "494881",
+    "tehsilId": "3654",
+    "name": "Thuniya Udana",
+    "nameHi": "Thuniya Udana"
+  },
+  {
+    "id": "494997",
+    "tehsilId": "3654",
+    "name": "Ubhegaon Khajari",
+    "nameHi": "Ubhegaon Khajari"
+  },
+  {
+    "id": "494992",
+    "tehsilId": "3654",
+    "name": "Umarhar",
+    "nameHi": "Umarhar"
+  },
+  {
+    "id": "494971",
+    "tehsilId": "3654",
+    "name": "Umariya Isra",
+    "nameHi": "Umariya Isra"
+  },
+  {
+    "id": "494884",
+    "tehsilId": "3654",
+    "name": "Usariya",
+    "nameHi": "Usariya"
+  },
+  {
+    "id": "494900",
+    "tehsilId": "7020",
+    "name": "Ajaniya",
+    "nameHi": "Ajaniya"
+  },
+  {
+    "id": "494898",
+    "tehsilId": "7020",
+    "name": "Boriya",
+    "nameHi": "Boriya"
+  },
+  {
+    "id": "494894",
+    "tehsilId": "7020",
+    "name": "Imli Kheda",
+    "nameHi": "Imli Kheda"
+  },
+  {
+    "id": "494906",
+    "tehsilId": "7020",
+    "name": "Jhanda",
+    "nameHi": "Jhanda"
+  },
+  {
+    "id": "494957",
+    "tehsilId": "7020",
+    "name": "Kabadiya",
+    "nameHi": "Kabadiya"
+  },
+  {
+    "id": "494890",
+    "tehsilId": "7020",
+    "name": "Karaboh",
+    "nameHi": "Karaboh"
+  },
+  {
+    "id": "494892",
+    "tehsilId": "7020",
+    "name": "Khairi Bhopal",
+    "nameHi": "Khairi Bhopal"
+  },
+  {
+    "id": "494899",
+    "tehsilId": "7020",
+    "name": "Kusmeli",
+    "nameHi": "Kusmeli"
+  },
+  {
+    "id": "494904",
+    "tehsilId": "7020",
+    "name": "Lahgadua",
+    "nameHi": "Lahgadua"
+  },
+  {
+    "id": "494896",
+    "tehsilId": "7020",
+    "name": "Matkuli",
+    "nameHi": "Matkuli"
+  },
+  {
+    "id": "494891",
+    "tehsilId": "7020",
+    "name": "Partala",
+    "nameHi": "Partala"
+  },
+  {
+    "id": "494885",
+    "tehsilId": "7020",
+    "name": "Poama",
+    "nameHi": "Poama"
+  },
+  {
+    "id": "494897",
+    "tehsilId": "7020",
+    "name": "Saraswada",
+    "nameHi": "Saraswada"
+  },
+  {
+    "id": "494895",
+    "tehsilId": "7020",
+    "name": "Sarra",
+    "nameHi": "Sarra"
+  },
+  {
+    "id": "494960",
+    "tehsilId": "7020",
+    "name": "Sonakhar",
+    "nameHi": "Sonakhar"
+  },
+  {
+    "id": "494962",
+    "tehsilId": "7020",
+    "name": "Sonpur",
+    "nameHi": "Sonpur"
+  },
+  {
+    "id": "494893",
+    "tehsilId": "7020",
+    "name": "Thuniya Bhand",
+    "nameHi": "Thuniya Bhand"
+  },
+  {
+    "id": "494056",
+    "tehsilId": "3649",
+    "name": "Acharkund",
+    "nameHi": "Acharkund"
+  },
+  {
+    "id": "494201",
+    "tehsilId": "3649",
+    "name": "Aharwada",
+    "nameHi": "Aharwada"
+  },
+  {
+    "id": "494186",
+    "tehsilId": "3649",
+    "name": "Amari",
+    "nameHi": "Amari"
+  },
+  {
+    "id": "494063",
+    "tehsilId": "3649",
+    "name": "Andol",
+    "nameHi": "Andol"
+  },
+  {
+    "id": "494041",
+    "tehsilId": "3649",
+    "name": "Ankhawadi",
+    "nameHi": "Ankhawadi"
+  },
+  {
+    "id": "494040",
+    "tehsilId": "3649",
+    "name": "Atariya",
+    "nameHi": "Atariya"
+  },
+  {
+    "id": "494176",
+    "tehsilId": "3649",
+    "name": "Badsaliya",
+    "nameHi": "Badsaliya"
+  },
+  {
+    "id": "494022",
+    "tehsilId": "3649",
+    "name": "Baghi",
+    "nameHi": "Baghi"
+  },
+  {
+    "id": "494095",
+    "tehsilId": "3649",
+    "name": "Baichhapar",
+    "nameHi": "Baichhapar"
+  },
+  {
+    "id": "494121",
+    "tehsilId": "3649",
+    "name": "Balbudi",
+    "nameHi": "Balbudi"
+  },
+  {
+    "id": "494182",
+    "tehsilId": "3649",
+    "name": "Balghoghra",
+    "nameHi": "Balghoghra"
+  },
+  {
+    "id": "494025",
+    "tehsilId": "3649",
+    "name": "Balusar",
+    "nameHi": "Balusar"
+  },
+  {
+    "id": "494146",
+    "tehsilId": "3649",
+    "name": "Bamhni Kalan",
+    "nameHi": "Bamhni Kalan"
+  },
+  {
+    "id": "494145",
+    "tehsilId": "3649",
+    "name": "Bamhni Khurd",
+    "nameHi": "Bamhni Khurd"
+  },
+  {
+    "id": "494175",
+    "tehsilId": "3649",
+    "name": "Bamhori",
+    "nameHi": "Bamhori"
+  },
+  {
+    "id": "494197",
+    "tehsilId": "3649",
+    "name": "Bandaboh",
+    "nameHi": "Bandaboh"
+  },
+  {
+    "id": "494068",
+    "tehsilId": "3649",
+    "name": "Banka",
+    "nameHi": "Banka"
+  },
+  {
+    "id": "494051",
+    "tehsilId": "3649",
+    "name": "Banskheda",
+    "nameHi": "Banskheda"
+  },
+  {
+    "id": "494216",
+    "tehsilId": "3649",
+    "name": "Baratmari",
+    "nameHi": "Baratmari"
+  },
+  {
+    "id": "494181",
+    "tehsilId": "3649",
+    "name": "Bargi",
+    "nameHi": "Bargi"
+  },
+  {
+    "id": "494180",
+    "tehsilId": "3649",
+    "name": "Barul",
+    "nameHi": "Barul"
+  },
+  {
+    "id": "494196",
+    "tehsilId": "3649",
+    "name": "Basuriya Kalan",
+    "nameHi": "Basuriya Kalan"
+  },
+  {
+    "id": "494218",
+    "tehsilId": "3649",
+    "name": "Basuriya Khurd",
+    "nameHi": "Basuriya Khurd"
+  },
+  {
+    "id": "494037",
+    "tehsilId": "3649",
+    "name": "Batkagarh",
+    "nameHi": "Batkagarh"
+  },
+  {
+    "id": "494096",
+    "tehsilId": "3649",
+    "name": "Batkakhapa",
+    "nameHi": "Batkakhapa"
+  },
+  {
+    "id": "494050",
+    "tehsilId": "3649",
+    "name": "Belkhedi",
+    "nameHi": "Belkhedi"
+  },
+  {
+    "id": "494074",
+    "tehsilId": "3649",
+    "name": "Belpathar",
+    "nameHi": "Belpathar"
+  },
+  {
+    "id": "494192",
+    "tehsilId": "3649",
+    "name": "Bhaisa Kalan",
+    "nameHi": "Bhaisa Kalan"
+  },
+  {
+    "id": "494132",
+    "tehsilId": "3649",
+    "name": "Bhaisa Khurd",
+    "nameHi": "Bhaisa Khurd"
+  },
+  {
+    "id": "494053",
+    "tehsilId": "3649",
+    "name": "Bhais Khoh",
+    "nameHi": "Bhais Khoh"
+  },
+  {
+    "id": "494090",
+    "tehsilId": "3649",
+    "name": "Bhalpani",
+    "nameHi": "Bhalpani"
+  },
+  {
+    "id": "494191",
+    "tehsilId": "3649",
+    "name": "Bheda",
+    "nameHi": "Bheda"
+  },
+  {
+    "id": "494052",
+    "tehsilId": "3649",
+    "name": "Bhoipar",
+    "nameHi": "Bhoipar"
+  },
+  {
+    "id": "494133",
+    "tehsilId": "3649",
+    "name": "Bhond",
+    "nameHi": "Bhond"
+  },
+  {
+    "id": "494018",
+    "tehsilId": "3649",
+    "name": "Bhond",
+    "nameHi": "Bhond"
+  },
+  {
+    "id": "494213",
+    "tehsilId": "3649",
+    "name": "Bhorgarh",
+    "nameHi": "Bhorgarh"
+  },
+  {
+    "id": "494084",
+    "tehsilId": "3649",
+    "name": "Bhumka",
+    "nameHi": "Bhumka"
+  },
+  {
+    "id": "494183",
+    "tehsilId": "3649",
+    "name": "Bichhua",
+    "nameHi": "Bichhua"
+  },
+  {
+    "id": "494110",
+    "tehsilId": "3649",
+    "name": "Bichua",
+    "nameHi": "Bichua"
+  },
+  {
+    "id": "494083",
+    "tehsilId": "3649",
+    "name": "Bichua",
+    "nameHi": "Bichua"
+  },
+  {
+    "id": "494067",
+    "tehsilId": "3649",
+    "name": "Bitta",
+    "nameHi": "Bitta"
+  },
+  {
+    "id": "494163",
+    "tehsilId": "3649",
+    "name": "Boriya",
+    "nameHi": "Boriya"
+  },
+  {
+    "id": "494060",
+    "tehsilId": "3649",
+    "name": "Borpani",
+    "nameHi": "Borpani"
+  },
+  {
+    "id": "494131",
+    "tehsilId": "3649",
+    "name": "Budena",
+    "nameHi": "Budena"
+  },
+  {
+    "id": "494217",
+    "tehsilId": "3649",
+    "name": "Budhena",
+    "nameHi": "Budhena"
+  },
+  {
+    "id": "938035",
+    "tehsilId": "3649",
+    "name": "Chakarpath",
+    "nameHi": "चकरपाठ"
+  },
+  {
+    "id": "494059",
+    "tehsilId": "3649",
+    "name": "Champakheda",
+    "nameHi": "Champakheda"
+  },
+  {
+    "id": "494139",
+    "tehsilId": "3649",
+    "name": "Chanda Doh",
+    "nameHi": "Chanda Doh"
+  },
+  {
+    "id": "941927",
+    "tehsilId": "3649",
+    "name": "Chandenitola",
+    "nameHi": "Chandenitola"
+  },
+  {
+    "id": "494032",
+    "tehsilId": "3649",
+    "name": "Chargaon",
+    "nameHi": "Chargaon"
+  },
+  {
+    "id": "494057",
+    "tehsilId": "3649",
+    "name": "Chargaon Kalan",
+    "nameHi": "Chargaon Kalan"
+  },
+  {
+    "id": "494046",
+    "tehsilId": "3649",
+    "name": "Chatni",
+    "nameHi": "Chatni"
+  },
+  {
+    "id": "494065",
+    "tehsilId": "3649",
+    "name": "Chaurasi",
+    "nameHi": "Chaurasi"
+  },
+  {
+    "id": "941928",
+    "tehsilId": "3649",
+    "name": "Chaurasidhana",
+    "nameHi": "Chaurasidhana"
+  },
+  {
+    "id": "494104",
+    "tehsilId": "3649",
+    "name": "Chhata",
+    "nameHi": "Chhata"
+  },
+  {
+    "id": "494130",
+    "tehsilId": "3649",
+    "name": "Chhata Khurd",
+    "nameHi": "Chhata Khurd"
+  },
+  {
+    "id": "494212",
+    "tehsilId": "3649",
+    "name": "Chhatar Kalan",
+    "nameHi": "Chhatar Kalan"
+  },
+  {
+    "id": "494140",
+    "tehsilId": "3649",
+    "name": "Chhinda",
+    "nameHi": "Chhinda"
+  },
+  {
+    "id": "494087",
+    "tehsilId": "3649",
+    "name": "Chhinda",
+    "nameHi": "Chhinda"
+  },
+  {
+    "id": "494077",
+    "tehsilId": "3649",
+    "name": "Chhuha",
+    "nameHi": "Chhuha"
+  },
+  {
+    "id": "494129",
+    "tehsilId": "3649",
+    "name": "Chikhla",
+    "nameHi": "Chikhla"
+  },
+  {
+    "id": "494021",
+    "tehsilId": "3649",
+    "name": "Chilak",
+    "nameHi": "Chilak"
+  },
+  {
+    "id": "494109",
+    "tehsilId": "3649",
+    "name": "Chopna",
+    "nameHi": "Chopna"
+  },
+  {
+    "id": "494119",
+    "tehsilId": "3649",
+    "name": "Churi Kalan",
+    "nameHi": "Churi Kalan"
+  },
+  {
+    "id": "494118",
+    "tehsilId": "3649",
+    "name": "Churi Khurd",
+    "nameHi": "Churi Khurd"
+  },
+  {
+    "id": "494058",
+    "tehsilId": "3649",
+    "name": "Churisajwa",
+    "nameHi": "Churisajwa"
+  },
+  {
+    "id": "494036",
+    "tehsilId": "3649",
+    "name": "Dabardhana",
+    "nameHi": "Dabardhana"
+  },
+  {
+    "id": "494103",
+    "tehsilId": "3649",
+    "name": "Dabri",
+    "nameHi": "Dabri"
+  },
+  {
+    "id": "494224",
+    "tehsilId": "3649",
+    "name": "Dahiyar",
+    "nameHi": "Dahiyar"
+  },
+  {
+    "id": "494071",
+    "tehsilId": "3649",
+    "name": "Damkhoh",
+    "nameHi": "Damkhoh"
+  },
+  {
+    "id": "494073",
+    "tehsilId": "3649",
+    "name": "Dendu",
+    "nameHi": "Dendu"
+  },
+  {
+    "id": "494112",
+    "tehsilId": "3649",
+    "name": "Deori",
+    "nameHi": "Deori"
+  },
+  {
+    "id": "494143",
+    "tehsilId": "3649",
+    "name": "Dhadhra",
+    "nameHi": "Dhadhra"
+  },
+  {
+    "id": "494048",
+    "tehsilId": "3649",
+    "name": "Dhankhudra",
+    "nameHi": "Dhankhudra"
+  },
+  {
+    "id": "494078",
+    "tehsilId": "3649",
+    "name": "Dhanora",
+    "nameHi": "Dhanora"
+  },
+  {
+    "id": "494208",
+    "tehsilId": "3649",
+    "name": "Dharmi",
+    "nameHi": "Dharmi"
+  },
+  {
+    "id": "494154",
+    "tehsilId": "3649",
+    "name": "Dhoda",
+    "nameHi": "Dhoda"
+  },
+  {
+    "id": "494170",
+    "tehsilId": "3649",
+    "name": "Dhodabeli",
+    "nameHi": "Dhodabeli"
+  },
+  {
+    "id": "494120",
+    "tehsilId": "3649",
+    "name": "Dhokheda",
+    "nameHi": "Dhokheda"
+  },
+  {
+    "id": "494026",
+    "tehsilId": "3649",
+    "name": "Digdahar",
+    "nameHi": "Digdahar"
+  },
+  {
+    "id": "494064",
+    "tehsilId": "3649",
+    "name": "Dorli",
+    "nameHi": "Dorli"
+  },
+  {
+    "id": "494141",
+    "tehsilId": "3649",
+    "name": "Dunda",
+    "nameHi": "Dunda"
+  },
+  {
+    "id": "494093",
+    "tehsilId": "3649",
+    "name": "Dungariya",
+    "nameHi": "Dungariya"
+  },
+  {
+    "id": "494137",
+    "tehsilId": "3649",
+    "name": "Gadagad",
+    "nameHi": "Gadagad"
+  },
+  {
+    "id": "494012",
+    "tehsilId": "3649",
+    "name": "Gangai",
+    "nameHi": "Gangai"
+  },
+  {
+    "id": "494207",
+    "tehsilId": "3649",
+    "name": "Gaorpani",
+    "nameHi": "Gaorpani"
+  },
+  {
+    "id": "494034",
+    "tehsilId": "3649",
+    "name": "Ghaghar Pani",
+    "nameHi": "Ghaghar Pani"
+  },
+  {
+    "id": "494020",
+    "tehsilId": "3649",
+    "name": "Gheribakodi",
+    "nameHi": "Gheribakodi"
+  },
+  {
+    "id": "494138",
+    "tehsilId": "3649",
+    "name": "Ghoghri",
+    "nameHi": "Ghoghri"
+  },
+  {
+    "id": "494215",
+    "tehsilId": "3649",
+    "name": "Ghondi",
+    "nameHi": "Ghondi"
+  },
+  {
+    "id": "494075",
+    "tehsilId": "3649",
+    "name": "Ghorawadi",
+    "nameHi": "Ghorawadi"
+  },
+  {
+    "id": "494033",
+    "tehsilId": "3649",
+    "name": "Ghumar",
+    "nameHi": "Ghumar"
+  },
+  {
+    "id": "494206",
+    "tehsilId": "3649",
+    "name": "Gunguch",
+    "nameHi": "Gunguch"
+  },
+  {
+    "id": "494092",
+    "tehsilId": "3649",
+    "name": "Gunheri",
+    "nameHi": "Gunheri"
+  },
+  {
+    "id": "494081",
+    "tehsilId": "3649",
+    "name": "Gutera",
+    "nameHi": "Gutera"
+  },
+  {
+    "id": "494219",
+    "tehsilId": "3649",
+    "name": "Hadai",
+    "nameHi": "Hadai"
+  },
+  {
+    "id": "494178",
+    "tehsilId": "3649",
+    "name": "Haran Bhata",
+    "nameHi": "Haran Bhata"
+  },
+  {
+    "id": "494148",
+    "tehsilId": "3649",
+    "name": "Harsuya",
+    "nameHi": "Harsuya"
+  },
+  {
+    "id": "494160",
+    "tehsilId": "3649",
+    "name": "Hathi Khoh",
+    "nameHi": "Hathi Khoh"
+  },
+  {
+    "id": "938037",
+    "tehsilId": "3649",
+    "name": "Hirrakol",
+    "nameHi": "हिर्राकॉल"
+  },
+  {
+    "id": "494072",
+    "tehsilId": "3649",
+    "name": "Imajhiri",
+    "nameHi": "Imajhiri"
+  },
+  {
+    "id": "494222",
+    "tehsilId": "3649",
+    "name": "Jamuniya",
+    "nameHi": "Jamuniya"
+  },
+  {
+    "id": "494151",
+    "tehsilId": "3649",
+    "name": "Jamunpani",
+    "nameHi": "Jamunpani"
+  },
+  {
+    "id": "494066",
+    "tehsilId": "3649",
+    "name": "Jhapat",
+    "nameHi": "Jhapat"
+  },
+  {
+    "id": "494069",
+    "tehsilId": "3649",
+    "name": "Jhirna",
+    "nameHi": "Jhirna"
+  },
+  {
+    "id": "494172",
+    "tehsilId": "3649",
+    "name": "Jhirpi",
+    "nameHi": "Jhirpi"
+  },
+  {
+    "id": "494082",
+    "tehsilId": "3649",
+    "name": "Jillehari",
+    "nameHi": "Jillehari"
+  },
+  {
+    "id": "494153",
+    "tehsilId": "3649",
+    "name": "Jogiwari",
+    "nameHi": "Jogiwari"
+  },
+  {
+    "id": "494114",
+    "tehsilId": "3649",
+    "name": "Kachhar",
+    "nameHi": "Kachhar"
+  },
+  {
+    "id": "494200",
+    "tehsilId": "3649",
+    "name": "Kachmara",
+    "nameHi": "Kachmara"
+  },
+  {
+    "id": "494152",
+    "tehsilId": "3649",
+    "name": "Kalithuni",
+    "nameHi": "Kalithuni"
+  },
+  {
+    "id": "494209",
+    "tehsilId": "3649",
+    "name": "Kamkasur",
+    "nameHi": "Kamkasur"
+  },
+  {
+    "id": "494043",
+    "tehsilId": "3649",
+    "name": "Kamtha",
+    "nameHi": "Kamtha"
+  },
+  {
+    "id": "494044",
+    "tehsilId": "3649",
+    "name": "Kamthi",
+    "nameHi": "Kamthi"
+  },
+  {
+    "id": "494045",
+    "tehsilId": "3649",
+    "name": "Karaghat",
+    "nameHi": "Karaghat"
+  },
+  {
+    "id": "494194",
+    "tehsilId": "3649",
+    "name": "Karaiya",
+    "nameHi": "Karaiya"
+  },
+  {
+    "id": "494221",
+    "tehsilId": "3649",
+    "name": "Karapatha",
+    "nameHi": "Karapatha"
+  },
+  {
+    "id": "494042",
+    "tehsilId": "3649",
+    "name": "Kareli",
+    "nameHi": "Kareli"
+  },
+  {
+    "id": "494205",
+    "tehsilId": "3649",
+    "name": "Karer",
+    "nameHi": "Karer"
+  },
+  {
+    "id": "494017",
+    "tehsilId": "3649",
+    "name": "Kereli",
+    "nameHi": "Kereli"
+  },
+  {
+    "id": "494171",
+    "tehsilId": "3649",
+    "name": "Kewlari",
+    "nameHi": "Kewlari"
+  },
+  {
+    "id": "494091",
+    "tehsilId": "3649",
+    "name": "Khairi",
+    "nameHi": "Khairi"
+  },
+  {
+    "id": "494117",
+    "tehsilId": "3649",
+    "name": "Khajarwani",
+    "nameHi": "Khajarwani"
+  },
+  {
+    "id": "494127",
+    "tehsilId": "3649",
+    "name": "Khala",
+    "nameHi": "Khala"
+  },
+  {
+    "id": "494029",
+    "tehsilId": "3649",
+    "name": "Khamarpani",
+    "nameHi": "Khamarpani"
+  },
+  {
+    "id": "494098",
+    "tehsilId": "3649",
+    "name": "Khamori",
+    "nameHi": "Khamori"
+  },
+  {
+    "id": "494202",
+    "tehsilId": "3649",
+    "name": "Khamtara",
+    "nameHi": "Khamtara"
+  },
+  {
+    "id": "494226",
+    "tehsilId": "3649",
+    "name": "Khapa",
+    "nameHi": "Khapa"
+  },
+  {
+    "id": "494128",
+    "tehsilId": "3649",
+    "name": "Khatopani",
+    "nameHi": "Khatopani"
+  },
+  {
+    "id": "494086",
+    "tehsilId": "3649",
+    "name": "Khirda",
+    "nameHi": "Khirda"
+  },
+  {
+    "id": "494024",
+    "tehsilId": "3649",
+    "name": "Khirkighat",
+    "nameHi": "Khirkighat"
+  },
+  {
+    "id": "494019",
+    "tehsilId": "3649",
+    "name": "Kodiya",
+    "nameHi": "Kodiya"
+  },
+  {
+    "id": "494116",
+    "tehsilId": "3649",
+    "name": "Kohpani",
+    "nameHi": "Kohpani"
+  },
+  {
+    "id": "494211",
+    "tehsilId": "3649",
+    "name": "Kohpani",
+    "nameHi": "Kohpani"
+  },
+  {
+    "id": "494195",
+    "tehsilId": "3649",
+    "name": "Kokan Pipariya",
+    "nameHi": "Kokan Pipariya"
+  },
+  {
+    "id": "494162",
+    "tehsilId": "3649",
+    "name": "Kolhiya",
+    "nameHi": "Kolhiya"
+  },
+  {
+    "id": "494076",
+    "tehsilId": "3649",
+    "name": "Kothiya",
+    "nameHi": "Kothiya"
+  },
+  {
+    "id": "494126",
+    "tehsilId": "3649",
+    "name": "Kotra",
+    "nameHi": "Kotra"
+  },
+  {
+    "id": "494161",
+    "tehsilId": "3649",
+    "name": "Kukrepani",
+    "nameHi": "Kukrepani"
+  },
+  {
+    "id": "494136",
+    "tehsilId": "3649",
+    "name": "Kundali",
+    "nameHi": "Kundali"
+  },
+  {
+    "id": "494115",
+    "tehsilId": "3649",
+    "name": "Kundali",
+    "nameHi": "Kundali"
+  },
+  {
+    "id": "938300",
+    "tehsilId": "3649",
+    "name": "Lendiya tola",
+    "nameHi": "लेंडिया टोला"
+  },
+  {
+    "id": "494035",
+    "tehsilId": "3649",
+    "name": "Lohajhiri",
+    "nameHi": "Lohajhiri"
+  },
+  {
+    "id": "494105",
+    "tehsilId": "3649",
+    "name": "Madai",
+    "nameHi": "Madai"
+  },
+  {
+    "id": "494031",
+    "tehsilId": "3649",
+    "name": "Madhi",
+    "nameHi": "Madhi"
+  },
+  {
+    "id": "494111",
+    "tehsilId": "3649",
+    "name": "Madopani",
+    "nameHi": "Madopani"
+  },
+  {
+    "id": "494164",
+    "tehsilId": "3649",
+    "name": "Mahulkuhi",
+    "nameHi": "Mahulkuhi"
+  },
+  {
+    "id": "494016",
+    "tehsilId": "3649",
+    "name": "Malpani",
+    "nameHi": "Malpani"
+  },
+  {
+    "id": "494079",
+    "tehsilId": "3649",
+    "name": "Manakwadi",
+    "nameHi": "Manakwadi"
+  },
+  {
+    "id": "494157",
+    "tehsilId": "3649",
+    "name": "Marka Pathar",
+    "nameHi": "Marka Pathar"
+  },
+  {
+    "id": "494122",
+    "tehsilId": "3649",
+    "name": "Matiya",
+    "nameHi": "Matiya"
+  },
+  {
+    "id": "494210",
+    "tehsilId": "3649",
+    "name": "Medki",
+    "nameHi": "Medki"
+  },
+  {
+    "id": "494165",
+    "tehsilId": "3649",
+    "name": "Mehanda",
+    "nameHi": "Mehanda"
+  },
+  {
+    "id": "494135",
+    "tehsilId": "3649",
+    "name": "Mohani Ghat",
+    "nameHi": "Mohani Ghat"
+  },
+  {
+    "id": "494166",
+    "tehsilId": "3649",
+    "name": "Mohariya",
+    "nameHi": "Mohariya"
+  },
+  {
+    "id": "494123",
+    "tehsilId": "3649",
+    "name": "Mohriya",
+    "nameHi": "Mohriya"
+  },
+  {
+    "id": "494085",
+    "tehsilId": "3649",
+    "name": "Morkha",
+    "nameHi": "Morkha"
+  },
+  {
+    "id": "494150",
+    "tehsilId": "3649",
+    "name": "Motikund",
+    "nameHi": "Motikund"
+  },
+  {
+    "id": "494054",
+    "tehsilId": "3649",
+    "name": "Moya Kuhi",
+    "nameHi": "Moya Kuhi"
+  },
+  {
+    "id": "494184",
+    "tehsilId": "3649",
+    "name": "Muarsani",
+    "nameHi": "Muarsani"
+  },
+  {
+    "id": "494149",
+    "tehsilId": "3649",
+    "name": "Mudiya",
+    "nameHi": "Mudiya"
+  },
+  {
+    "id": "494013",
+    "tehsilId": "3649",
+    "name": "Mukakheda",
+    "nameHi": "Mukakheda"
+  },
+  {
+    "id": "494134",
+    "tehsilId": "3649",
+    "name": "Muwar Kalan",
+    "nameHi": "Muwar Kalan"
+  },
+  {
+    "id": "494088",
+    "tehsilId": "3649",
+    "name": "Nachna",
+    "nameHi": "Nachna"
+  },
+  {
+    "id": "494188",
+    "tehsilId": "3649",
+    "name": "Nandana",
+    "nameHi": "Nandana"
+  },
+  {
+    "id": "494173",
+    "tehsilId": "3649",
+    "name": "Nawalpur",
+    "nameHi": "Nawalpur"
+  },
+  {
+    "id": "494023",
+    "tehsilId": "3649",
+    "name": "Nikahi",
+    "nameHi": "Nikahi"
+  },
+  {
+    "id": "494049",
+    "tehsilId": "3649",
+    "name": "Nirbhaypur",
+    "nameHi": "Nirbhaypur"
+  },
+  {
+    "id": "494100",
+    "tehsilId": "3649",
+    "name": "Noniya",
+    "nameHi": "Noniya"
+  },
+  {
+    "id": "494039",
+    "tehsilId": "3649",
+    "name": "Noniyadhana",
+    "nameHi": "Noniyadhana"
+  },
+  {
+    "id": "494011",
+    "tehsilId": "3649",
+    "name": "Ojhaldhana",
+    "nameHi": "Ojhaldhana"
+  },
+  {
+    "id": "494094",
+    "tehsilId": "3649",
+    "name": "Padariya",
+    "nameHi": "Padariya"
+  },
+  {
+    "id": "494187",
+    "tehsilId": "3649",
+    "name": "Padhar Bhata",
+    "nameHi": "Padhar Bhata"
+  },
+  {
+    "id": "494089",
+    "tehsilId": "3649",
+    "name": "Palani",
+    "nameHi": "Palani"
+  },
+  {
+    "id": "494030",
+    "tehsilId": "3649",
+    "name": "Pando",
+    "nameHi": "Pando"
+  },
+  {
+    "id": "494101",
+    "tehsilId": "3649",
+    "name": "Papda",
+    "nameHi": "Papda"
+  },
+  {
+    "id": "494144",
+    "tehsilId": "3649",
+    "name": "Partapur",
+    "nameHi": "Partapur"
+  },
+  {
+    "id": "930414",
+    "tehsilId": "3649",
+    "name": "Pataghat dhyaniya",
+    "nameHi": "पाठाघाट ध्यानिया"
+  },
+  {
+    "id": "494174",
+    "tehsilId": "3649",
+    "name": "Pataniya",
+    "nameHi": "Pataniya"
+  },
+  {
+    "id": "494015",
+    "tehsilId": "3649",
+    "name": "Pathaghat Dhyaniya",
+    "nameHi": "Pathaghat Dhyaniya"
+  },
+  {
+    "id": "494189",
+    "tehsilId": "3649",
+    "name": "Pathara",
+    "nameHi": "Pathara"
+  },
+  {
+    "id": "938036",
+    "tehsilId": "3649",
+    "name": "Pati",
+    "nameHi": "पटी"
+  },
+  {
+    "id": "938038",
+    "tehsilId": "3649",
+    "name": "Pipardhana",
+    "nameHi": "पीपरढाना"
+  },
+  {
+    "id": "494190",
+    "tehsilId": "3649",
+    "name": "Pipariya",
+    "nameHi": "Pipariya"
+  },
+  {
+    "id": "494102",
+    "tehsilId": "3649",
+    "name": "Pipariya Kalan",
+    "nameHi": "Pipariya Kalan"
+  },
+  {
+    "id": "494107",
+    "tehsilId": "3649",
+    "name": "Pipariya Khurd",
+    "nameHi": "Pipariya Khurd"
+  },
+  {
+    "id": "494113",
+    "tehsilId": "3649",
+    "name": "Piparpani",
+    "nameHi": "Piparpani"
+  },
+  {
+    "id": "494038",
+    "tehsilId": "3649",
+    "name": "Purpural",
+    "nameHi": "Purpural"
+  },
+  {
+    "id": "494203",
+    "tehsilId": "3649",
+    "name": "Raiyarao",
+    "nameHi": "Raiyarao"
+  },
+  {
+    "id": "494220",
+    "tehsilId": "3649",
+    "name": "Rajadhana",
+    "nameHi": "Rajadhana"
+  },
+  {
+    "id": "494014",
+    "tehsilId": "3649",
+    "name": "Rater",
+    "nameHi": "Rater"
+  },
+  {
+    "id": "494167",
+    "tehsilId": "3649",
+    "name": "Ratomati",
+    "nameHi": "Ratomati"
+  },
+  {
+    "id": "494027",
+    "tehsilId": "3649",
+    "name": "Rawalghondi",
+    "nameHi": "Rawalghondi"
+  },
+  {
+    "id": "494055",
+    "tehsilId": "3649",
+    "name": "Rojhni",
+    "nameHi": "Rojhni"
+  },
+  {
+    "id": "494080",
+    "tehsilId": "3649",
+    "name": "Sagoniya",
+    "nameHi": "Sagoniya"
+  },
+  {
+    "id": "494199",
+    "tehsilId": "3649",
+    "name": "Sajwa",
+    "nameHi": "Sajwa"
+  },
+  {
+    "id": "494198",
+    "tehsilId": "3649",
+    "name": "Salaiya Bulaki",
+    "nameHi": "Salaiya Bulaki"
+  },
+  {
+    "id": "494158",
+    "tehsilId": "3649",
+    "name": "Salaiya Swami",
+    "nameHi": "Salaiya Swami"
+  },
+  {
+    "id": "494062",
+    "tehsilId": "3649",
+    "name": "Saldhana",
+    "nameHi": "Saldhana"
+  },
+  {
+    "id": "494125",
+    "tehsilId": "3649",
+    "name": "Salebaru",
+    "nameHi": "Salebaru"
+  },
+  {
+    "id": "494124",
+    "tehsilId": "3649",
+    "name": "Samardoh",
+    "nameHi": "Samardoh"
+  },
+  {
+    "id": "494061",
+    "tehsilId": "3649",
+    "name": "Sanwla Kheda",
+    "nameHi": "Sanwla Kheda"
+  },
+  {
+    "id": "494185",
+    "tehsilId": "3649",
+    "name": "Sathiya",
+    "nameHi": "Sathiya"
+  },
+  {
+    "id": "494225",
+    "tehsilId": "3649",
+    "name": "Sejwada Kalan",
+    "nameHi": "Sejwada Kalan"
+  },
+  {
+    "id": "494097",
+    "tehsilId": "3649",
+    "name": "Simariya",
+    "nameHi": "Simariya"
+  },
+  {
+    "id": "494159",
+    "tehsilId": "3649",
+    "name": "Singodi",
+    "nameHi": "Singodi"
+  },
+  {
+    "id": "494169",
+    "tehsilId": "3649",
+    "name": "Sironj",
+    "nameHi": "Sironj"
+  },
+  {
+    "id": "494168",
+    "tehsilId": "3649",
+    "name": "Siyajhiri",
+    "nameHi": "Siyajhiri"
+  },
+  {
+    "id": "494147",
+    "tehsilId": "3649",
+    "name": "Siyar Kheda",
+    "nameHi": "Siyar Kheda"
+  },
+  {
+    "id": "494177",
+    "tehsilId": "3649",
+    "name": "Sondhni",
+    "nameHi": "Sondhni"
+  },
+  {
+    "id": "494193",
+    "tehsilId": "3649",
+    "name": "Sukhapura",
+    "nameHi": "Sukhapura"
+  },
+  {
+    "id": "494204",
+    "tehsilId": "3649",
+    "name": "Sundesondi",
+    "nameHi": "Sundesondi"
+  },
+  {
+    "id": "494227",
+    "tehsilId": "3649",
+    "name": "Surla",
+    "nameHi": "Surla"
+  },
+  {
+    "id": "494228",
+    "tehsilId": "3649",
+    "name": "Surli",
+    "nameHi": "Surli"
+  },
+  {
+    "id": "494108",
+    "tehsilId": "3649",
+    "name": "Tatighat",
+    "nameHi": "Tatighat"
+  },
+  {
+    "id": "494070",
+    "tehsilId": "3649",
+    "name": "Tehtori",
+    "nameHi": "Tehtori"
+  },
+  {
+    "id": "494179",
+    "tehsilId": "3649",
+    "name": "Teliya",
+    "nameHi": "Teliya"
+  },
+  {
+    "id": "494155",
+    "tehsilId": "3649",
+    "name": "Tendni",
+    "nameHi": "Tendni"
+  },
+  {
+    "id": "494156",
+    "tehsilId": "3649",
+    "name": "Tendukheda",
+    "nameHi": "Tendukheda"
+  },
+  {
+    "id": "494214",
+    "tehsilId": "3649",
+    "name": "Thaori",
+    "nameHi": "Thaori"
+  },
+  {
+    "id": "494099",
+    "tehsilId": "3649",
+    "name": "Tharwa",
+    "nameHi": "Tharwa"
+  },
+  {
+    "id": "494223",
+    "tehsilId": "3649",
+    "name": "Tinsai",
+    "nameHi": "Tinsai"
+  },
+  {
+    "id": "494047",
+    "tehsilId": "3649",
+    "name": "Tipakheda",
+    "nameHi": "Tipakheda"
+  },
+  {
+    "id": "494142",
+    "tehsilId": "3649",
+    "name": "Tuiyapani",
+    "nameHi": "Tuiyapani"
+  },
+  {
+    "id": "494106",
+    "tehsilId": "3649",
+    "name": "Umari Khurd",
+    "nameHi": "Umari Khurd"
+  },
+  {
+    "id": "494028",
+    "tehsilId": "3649",
+    "name": "Unchakheda",
+    "nameHi": "Unchakheda"
+  },
+  {
+    "id": "494649",
+    "tehsilId": "3651",
+    "name": "Aliwada",
+    "nameHi": "Aliwada"
+  },
+  {
+    "id": "494423",
+    "tehsilId": "3651",
+    "name": "Almod",
+    "nameHi": "Almod"
+  },
+  {
+    "id": "494560",
+    "tehsilId": "3651",
+    "name": "Ankiya",
+    "nameHi": "Ankiya"
+  },
+  {
+    "id": "494556",
+    "tehsilId": "3651",
+    "name": "Aradongri",
+    "nameHi": "Aradongri"
+  },
+  {
+    "id": "494610",
+    "tehsilId": "3651",
+    "name": "Awariya",
+    "nameHi": "Awariya"
+  },
+  {
+    "id": "494529",
+    "tehsilId": "3651",
+    "name": "Badnoor",
+    "nameHi": "Badnoor"
+  },
+  {
+    "id": "494612",
+    "tehsilId": "3651",
+    "name": "Bagdari",
+    "nameHi": "Bagdari"
+  },
+  {
+    "id": "494475",
+    "tehsilId": "3651",
+    "name": "Bakatawa",
+    "nameHi": "Bakatawa"
+  },
+  {
+    "id": "494448",
+    "tehsilId": "3651",
+    "name": "Bakhari",
+    "nameHi": "Bakhari"
+  },
+  {
+    "id": "494461",
+    "tehsilId": "3651",
+    "name": "Bakodi",
+    "nameHi": "Bakodi"
+  },
+  {
+    "id": "494588",
+    "tehsilId": "3651",
+    "name": "Bakol",
+    "nameHi": "Bakol"
+  },
+  {
+    "id": "494525",
+    "tehsilId": "3651",
+    "name": "Baliyamau Tandi",
+    "nameHi": "Baliyamau Tandi"
+  },
+  {
+    "id": "494574",
+    "tehsilId": "3651",
+    "name": "Bamhani Mal",
+    "nameHi": "Bamhani Mal"
+  },
+  {
+    "id": "494573",
+    "tehsilId": "3651",
+    "name": "Bamhani Ryt.",
+    "nameHi": "Bamhani Ryt."
+  },
+  {
+    "id": "494617",
+    "tehsilId": "3651",
+    "name": "Bamhanwara",
+    "nameHi": "Bamhanwara"
+  },
+  {
+    "id": "494464",
+    "tehsilId": "3651",
+    "name": "Banabehara",
+    "nameHi": "Banabehara"
+  },
+  {
+    "id": "494549",
+    "tehsilId": "3651",
+    "name": "Barelipar",
+    "nameHi": "Barelipar"
+  },
+  {
+    "id": "494419",
+    "tehsilId": "3651",
+    "name": "Barud",
+    "nameHi": "Barud"
+  },
+  {
+    "id": "494485",
+    "tehsilId": "3651",
+    "name": "Barukheda",
+    "nameHi": "Barukheda"
+  },
+  {
+    "id": "494439",
+    "tehsilId": "3651",
+    "name": "Batri",
+    "nameHi": "Batri"
+  },
+  {
+    "id": "494577",
+    "tehsilId": "3651",
+    "name": "Belgaon",
+    "nameHi": "Belgaon"
+  },
+  {
+    "id": "494575",
+    "tehsilId": "3651",
+    "name": "Belgaon Mal",
+    "nameHi": "Belgaon Mal"
+  },
+  {
+    "id": "494640",
+    "tehsilId": "3651",
+    "name": "Belkhedi",
+    "nameHi": "Belkhedi"
+  },
+  {
+    "id": "938326",
+    "tehsilId": "3651",
+    "name": "Belnidhana",
+    "nameHi": "बेलनीढाना"
+  },
+  {
+    "id": "494674",
+    "tehsilId": "3651",
+    "name": "Bhadri",
+    "nameHi": "Bhadri"
+  },
+  {
+    "id": "494504",
+    "tehsilId": "3651",
+    "name": "Bhakra",
+    "nameHi": "Bhakra"
+  },
+  {
+    "id": "494477",
+    "tehsilId": "3651",
+    "name": "Bhaliam",
+    "nameHi": "Bhaliam"
+  },
+  {
+    "id": "494456",
+    "tehsilId": "3651",
+    "name": "Bhardagarh",
+    "nameHi": "Bhardagarh"
+  },
+  {
+    "id": "494499",
+    "tehsilId": "3651",
+    "name": "Bhardi",
+    "nameHi": "Bhardi"
+  },
+  {
+    "id": "494591",
+    "tehsilId": "3651",
+    "name": "Bhatodiya Kalan",
+    "nameHi": "Bhatodiya Kalan"
+  },
+  {
+    "id": "494590",
+    "tehsilId": "3651",
+    "name": "Bhatodiya Khurd",
+    "nameHi": "Bhatodiya Khurd"
+  },
+  {
+    "id": "494479",
+    "tehsilId": "3651",
+    "name": "Bhaura Khapa",
+    "nameHi": "Bhaura Khapa"
+  },
+  {
+    "id": "494512",
+    "tehsilId": "3651",
+    "name": "Bhawai Kalan",
+    "nameHi": "Bhawai Kalan"
+  },
+  {
+    "id": "494515",
+    "tehsilId": "3651",
+    "name": "Bhawai Khurd",
+    "nameHi": "Bhawai Khurd"
+  },
+  {
+    "id": "494666",
+    "tehsilId": "3651",
+    "name": "Bhichwadansa",
+    "nameHi": "Bhichwadansa"
+  },
+  {
+    "id": "494600",
+    "tehsilId": "3651",
+    "name": "Bhimsani Khurd",
+    "nameHi": "Bhimsani Khurd"
+  },
+  {
+    "id": "494598",
+    "tehsilId": "3651",
+    "name": "Bhimsani Mal",
+    "nameHi": "Bhimsani Mal"
+  },
+  {
+    "id": "494599",
+    "tehsilId": "3651",
+    "name": "Bhimsani Ryt.",
+    "nameHi": "Bhimsani Ryt."
+  },
+  {
+    "id": "494528",
+    "tehsilId": "3651",
+    "name": "Bhordehi Khurd",
+    "nameHi": "Bhordehi Khurd"
+  },
+  {
+    "id": "494428",
+    "tehsilId": "3651",
+    "name": "Bichbehari",
+    "nameHi": "Bichbehari"
+  },
+  {
+    "id": "938344",
+    "tehsilId": "3651",
+    "name": "Bichha",
+    "nameHi": "बिछुआ"
+  },
+  {
+    "id": "494537",
+    "tehsilId": "3651",
+    "name": "Bichhua Kalan",
+    "nameHi": "Bichhua Kalan"
+  },
+  {
+    "id": "494629",
+    "tehsilId": "3651",
+    "name": "Bichhua Khurd",
+    "nameHi": "Bichhua Khurd"
+  },
+  {
+    "id": "494470",
+    "tehsilId": "3651",
+    "name": "Bichhuwa",
+    "nameHi": "Bichhuwa"
+  },
+  {
+    "id": "494487",
+    "tehsilId": "3651",
+    "name": "Bichhwacharanbhata",
+    "nameHi": "Bichhwacharanbhata"
+  },
+  {
+    "id": "494624",
+    "tehsilId": "3651",
+    "name": "Bichuwa Mal",
+    "nameHi": "Bichuwa Mal"
+  },
+  {
+    "id": "494424",
+    "tehsilId": "3651",
+    "name": "Bijori",
+    "nameHi": "Bijori"
+  },
+  {
+    "id": "494500",
+    "tehsilId": "3651",
+    "name": "Bijori",
+    "nameHi": "Bijori"
+  },
+  {
+    "id": "494634",
+    "tehsilId": "3651",
+    "name": "Bilawar Kalan",
+    "nameHi": "Bilawar Kalan"
+  },
+  {
+    "id": "494632",
+    "tehsilId": "3651",
+    "name": "Bilawar Khurd",
+    "nameHi": "Bilawar Khurd"
+  },
+  {
+    "id": "494565",
+    "tehsilId": "3651",
+    "name": "Bindrai",
+    "nameHi": "Bindrai"
+  },
+  {
+    "id": "494514",
+    "tehsilId": "3651",
+    "name": "Birajpura",
+    "nameHi": "Birajpura"
+  },
+  {
+    "id": "494459",
+    "tehsilId": "3651",
+    "name": "Biramdoh",
+    "nameHi": "Biramdoh"
+  },
+  {
+    "id": "494578",
+    "tehsilId": "3651",
+    "name": "Bomalya",
+    "nameHi": "Bomalya"
+  },
+  {
+    "id": "494539",
+    "tehsilId": "3651",
+    "name": "Buchanwadi",
+    "nameHi": "Buchanwadi"
+  },
+  {
+    "id": "494606",
+    "tehsilId": "3651",
+    "name": "Budhwara",
+    "nameHi": "Budhwara"
+  },
+  {
+    "id": "494670",
+    "tehsilId": "3651",
+    "name": "Burikhurd",
+    "nameHi": "Burikhurd"
+  },
+  {
+    "id": "494669",
+    "tehsilId": "3651",
+    "name": "Burrikalan",
+    "nameHi": "Burrikalan"
+  },
+  {
+    "id": "494621",
+    "tehsilId": "3651",
+    "name": "Chabdi Bhutaha",
+    "nameHi": "Chabdi Bhutaha"
+  },
+  {
+    "id": "494620",
+    "tehsilId": "3651",
+    "name": "Chabdi Damami",
+    "nameHi": "Chabdi Damami"
+  },
+  {
+    "id": "494454",
+    "tehsilId": "3651",
+    "name": "Chandniya Koyalwadi",
+    "nameHi": "Chandniya Koyalwadi"
+  },
+  {
+    "id": "494482",
+    "tehsilId": "3651",
+    "name": "Chandniya Kusumpatha",
+    "nameHi": "Chandniya Kusumpatha"
+  },
+  {
+    "id": "494425",
+    "tehsilId": "3651",
+    "name": "Charkhda",
+    "nameHi": "Charkhda"
+  },
+  {
+    "id": "494659",
+    "tehsilId": "3651",
+    "name": "Chatuwa",
+    "nameHi": "Chatuwa"
+  },
+  {
+    "id": "494472",
+    "tehsilId": "3651",
+    "name": "Chaumau",
+    "nameHi": "Chaumau"
+  },
+  {
+    "id": "494664",
+    "tehsilId": "3651",
+    "name": "Chetuwa Newegaon",
+    "nameHi": "Chetuwa Newegaon"
+  },
+  {
+    "id": "494420",
+    "tehsilId": "3651",
+    "name": "Chhatiam",
+    "nameHi": "Chhatiam"
+  },
+  {
+    "id": "494498",
+    "tehsilId": "3651",
+    "name": "Chhawada",
+    "nameHi": "Chhawada"
+  },
+  {
+    "id": "494614",
+    "tehsilId": "3651",
+    "name": "Chhindikamath",
+    "nameHi": "Chhindikamath"
+  },
+  {
+    "id": "494465",
+    "tehsilId": "3651",
+    "name": "Chicholi",
+    "nameHi": "Chicholi"
+  },
+  {
+    "id": "494483",
+    "tehsilId": "3651",
+    "name": "Chikatbarri",
+    "nameHi": "Chikatbarri"
+  },
+  {
+    "id": "494651",
+    "tehsilId": "3651",
+    "name": "Chikhalmou",
+    "nameHi": "Chikhalmou"
+  },
+  {
+    "id": "494542",
+    "tehsilId": "3651",
+    "name": "Chikhlar",
+    "nameHi": "Chikhlar"
+  },
+  {
+    "id": "494568",
+    "tehsilId": "3651",
+    "name": "Chordongri",
+    "nameHi": "Chordongri"
+  },
+  {
+    "id": "494508",
+    "tehsilId": "3651",
+    "name": "Churni Chougan",
+    "nameHi": "Churni Chougan"
+  },
+  {
+    "id": "494460",
+    "tehsilId": "3651",
+    "name": "Danwa",
+    "nameHi": "Danwa"
+  },
+  {
+    "id": "494663",
+    "tehsilId": "3651",
+    "name": "Datlawadi",
+    "nameHi": "Datlawadi"
+  },
+  {
+    "id": "494627",
+    "tehsilId": "3651",
+    "name": "Deduwada",
+    "nameHi": "Deduwada"
+  },
+  {
+    "id": "494469",
+    "tehsilId": "3651",
+    "name": "Dehri",
+    "nameHi": "Dehri"
+  },
+  {
+    "id": "494660",
+    "tehsilId": "3651",
+    "name": "Dhadhara",
+    "nameHi": "Dhadhara"
+  },
+  {
+    "id": "494608",
+    "tehsilId": "3651",
+    "name": "Dhadra",
+    "nameHi": "Dhadra"
+  },
+  {
+    "id": "494569",
+    "tehsilId": "3651",
+    "name": "Dhakarwadi",
+    "nameHi": "Dhakarwadi"
+  },
+  {
+    "id": "938333",
+    "tehsilId": "3651",
+    "name": "Dhalapathar",
+    "nameHi": "ढालापठार"
+  },
+  {
+    "id": "494551",
+    "tehsilId": "3651",
+    "name": "Dhamaniya",
+    "nameHi": "Dhamaniya"
+  },
+  {
+    "id": "494431",
+    "tehsilId": "3651",
+    "name": "Dhannor",
+    "nameHi": "Dhannor"
+  },
+  {
+    "id": "494476",
+    "tehsilId": "3651",
+    "name": "Dhau",
+    "nameHi": "Dhau"
+  },
+  {
+    "id": "494646",
+    "tehsilId": "3651",
+    "name": "Dhawasiya",
+    "nameHi": "Dhawasiya"
+  },
+  {
+    "id": "494438",
+    "tehsilId": "3651",
+    "name": "Dhobe",
+    "nameHi": "Dhobe"
+  },
+  {
+    "id": "938353",
+    "tehsilId": "3651",
+    "name": "Dhobighat",
+    "nameHi": "धोबीघाट"
+  },
+  {
+    "id": "494449",
+    "tehsilId": "3651",
+    "name": "Dhodra Mau",
+    "nameHi": "Dhodra Mau"
+  },
+  {
+    "id": "494603",
+    "tehsilId": "3651",
+    "name": "Dodasemar",
+    "nameHi": "Dodasemar"
+  },
+  {
+    "id": "494647",
+    "tehsilId": "3651",
+    "name": "Dorli",
+    "nameHi": "Dorli"
+  },
+  {
+    "id": "494507",
+    "tehsilId": "3651",
+    "name": "Dugariya Bhardagarh",
+    "nameHi": "Dugariya Bhardagarh"
+  },
+  {
+    "id": "494623",
+    "tehsilId": "3651",
+    "name": "Dugriya",
+    "nameHi": "Dugriya"
+  },
+  {
+    "id": "494580",
+    "tehsilId": "3651",
+    "name": "Durgwada",
+    "nameHi": "Durgwada"
+  },
+  {
+    "id": "494422",
+    "tehsilId": "3651",
+    "name": "Gangwani",
+    "nameHi": "Gangwani"
+  },
+  {
+    "id": "494650",
+    "tehsilId": "3651",
+    "name": "Garadei",
+    "nameHi": "Garadei"
+  },
+  {
+    "id": "494619",
+    "tehsilId": "3651",
+    "name": "Ghanakheda",
+    "nameHi": "Ghanakheda"
+  },
+  {
+    "id": "494561",
+    "tehsilId": "3651",
+    "name": "Ghanaumri",
+    "nameHi": "Ghanaumri"
+  },
+  {
+    "id": "494543",
+    "tehsilId": "3651",
+    "name": "Ghartiya",
+    "nameHi": "Ghartiya"
+  },
+  {
+    "id": "494491",
+    "tehsilId": "3651",
+    "name": "Ghatiya",
+    "nameHi": "Ghatiya"
+  },
+  {
+    "id": "494503",
+    "tehsilId": "3651",
+    "name": "Ghodawadi Kalan",
+    "nameHi": "Ghodawadi Kalan"
+  },
+  {
+    "id": "494505",
+    "tehsilId": "3651",
+    "name": "Ghodawadi Khurd",
+    "nameHi": "Ghodawadi Khurd"
+  },
+  {
+    "id": "494547",
+    "tehsilId": "3651",
+    "name": "Ghudela",
+    "nameHi": "Ghudela"
+  },
+  {
+    "id": "494654",
+    "tehsilId": "3651",
+    "name": "Ghutti",
+    "nameHi": "Ghutti"
+  },
+  {
+    "id": "494638",
+    "tehsilId": "3651",
+    "name": "Goodum",
+    "nameHi": "Goodum"
+  },
+  {
+    "id": "494442",
+    "tehsilId": "3651",
+    "name": "Gop",
+    "nameHi": "Gop"
+  },
+  {
+    "id": "494494",
+    "tehsilId": "3651",
+    "name": "Gorakhghat",
+    "nameHi": "Gorakhghat"
+  },
+  {
+    "id": "494596",
+    "tehsilId": "3651",
+    "name": "Gorakhpur",
+    "nameHi": "Gorakhpur"
+  },
+  {
+    "id": "494601",
+    "tehsilId": "3651",
+    "name": "Gujarghat",
+    "nameHi": "Gujarghat"
+  },
+  {
+    "id": "494444",
+    "tehsilId": "3651",
+    "name": "Gurre Khurai Mau",
+    "nameHi": "Gurre Khurai Mau"
+  },
+  {
+    "id": "494605",
+    "tehsilId": "3651",
+    "name": "Hanotiya",
+    "nameHi": "Hanotiya"
+  },
+  {
+    "id": "494436",
+    "tehsilId": "3651",
+    "name": "Hardoo",
+    "nameHi": "Hardoo"
+  },
+  {
+    "id": "494443",
+    "tehsilId": "3651",
+    "name": "Harra Pathar",
+    "nameHi": "Harra Pathar"
+  },
+  {
+    "id": "494517",
+    "tehsilId": "3651",
+    "name": "Hirdagarh",
+    "nameHi": "Hirdagarh"
+  },
+  {
+    "id": "494518",
+    "tehsilId": "3651",
+    "name": "Hirdagarh Chhinddhana",
+    "nameHi": "Hirdagarh Chhinddhana"
+  },
+  {
+    "id": "494478",
+    "tehsilId": "3651",
+    "name": "Iklamasani",
+    "nameHi": "Iklamasani"
+  },
+  {
+    "id": "494618",
+    "tehsilId": "3651",
+    "name": "Imarti",
+    "nameHi": "Imarti"
+  },
+  {
+    "id": "494676",
+    "tehsilId": "3651",
+    "name": "Imarti Kheda",
+    "nameHi": "Imarti Kheda"
+  },
+  {
+    "id": "494531",
+    "tehsilId": "3651",
+    "name": "Jamai Ryt.",
+    "nameHi": "Jamai Ryt."
+  },
+  {
+    "id": "494581",
+    "tehsilId": "3651",
+    "name": "Jambakiradi",
+    "nameHi": "Jambakiradi"
+  },
+  {
+    "id": "494656",
+    "tehsilId": "3651",
+    "name": "Jamkunda",
+    "nameHi": "Jamkunda"
+  },
+  {
+    "id": "494538",
+    "tehsilId": "3651",
+    "name": "Jamuniya",
+    "nameHi": "Jamuniya"
+  },
+  {
+    "id": "494566",
+    "tehsilId": "3651",
+    "name": "Jangaldehri",
+    "nameHi": "Jangaldehri"
+  },
+  {
+    "id": "494555",
+    "tehsilId": "3651",
+    "name": "Jatasemar",
+    "nameHi": "Jatasemar"
+  },
+  {
+    "id": "938321",
+    "tehsilId": "3651",
+    "name": "Jhalmaou",
+    "nameHi": "झालमउ"
+  },
+  {
+    "id": "494427",
+    "tehsilId": "3651",
+    "name": "Jhapiya",
+    "nameHi": "Jhapiya"
+  },
+  {
+    "id": "494489",
+    "tehsilId": "3651",
+    "name": "Jhot Kalan",
+    "nameHi": "Jhot Kalan"
+  },
+  {
+    "id": "494490",
+    "tehsilId": "3651",
+    "name": "Jhot Khurd",
+    "nameHi": "Jhot Khurd"
+  },
+  {
+    "id": "494497",
+    "tehsilId": "3651",
+    "name": "Junapani",
+    "nameHi": "Junapani"
+  },
+  {
+    "id": "494653",
+    "tehsilId": "3651",
+    "name": "Junnardev dayami",
+    "nameHi": "Junnardev dayami"
+  },
+  {
+    "id": "494652",
+    "tehsilId": "3651",
+    "name": "Junnor Bi.",
+    "nameHi": "Junnor Bi."
+  },
+  {
+    "id": "494675",
+    "tehsilId": "3651",
+    "name": "Kalimati",
+    "nameHi": "Kalimati"
+  },
+  {
+    "id": "494534",
+    "tehsilId": "3651",
+    "name": "Kamtha Ryt.",
+    "nameHi": "Kamtha Ryt."
+  },
+  {
+    "id": "494481",
+    "tehsilId": "3651",
+    "name": "Kangla",
+    "nameHi": "Kangla"
+  },
+  {
+    "id": "494452",
+    "tehsilId": "3651",
+    "name": "Kangra Sindrai Mau",
+    "nameHi": "Kangra Sindrai Mau"
+  },
+  {
+    "id": "494677",
+    "tehsilId": "3651",
+    "name": "Kanhan",
+    "nameHi": "Kanhan"
+  },
+  {
+    "id": "494579",
+    "tehsilId": "3651",
+    "name": "Karanjei",
+    "nameHi": "Karanjei"
+  },
+  {
+    "id": "494467",
+    "tehsilId": "3651",
+    "name": "Karanji",
+    "nameHi": "Karanji"
+  },
+  {
+    "id": "494450",
+    "tehsilId": "3651",
+    "name": "Karanjpani",
+    "nameHi": "Karanjpani"
+  },
+  {
+    "id": "494636",
+    "tehsilId": "3651",
+    "name": "Karan Pipariya",
+    "nameHi": "Karan Pipariya"
+  },
+  {
+    "id": "494513",
+    "tehsilId": "3651",
+    "name": "Karhaiya",
+    "nameHi": "Karhaiya"
+  },
+  {
+    "id": "494506",
+    "tehsilId": "3651",
+    "name": "Karmohni Bandhi",
+    "nameHi": "Karmohni Bandhi"
+  },
+  {
+    "id": "494548",
+    "tehsilId": "3651",
+    "name": "Katangi",
+    "nameHi": "Katangi"
+  },
+  {
+    "id": "494564",
+    "tehsilId": "3651",
+    "name": "Kathotiya Bute",
+    "nameHi": "Kathotiya Bute"
+  },
+  {
+    "id": "494587",
+    "tehsilId": "3651",
+    "name": "Katkuhi",
+    "nameHi": "Katkuhi"
+  },
+  {
+    "id": "494625",
+    "tehsilId": "3651",
+    "name": "Kekda Nimdhana",
+    "nameHi": "Kekda Nimdhana"
+  },
+  {
+    "id": "494671",
+    "tehsilId": "3651",
+    "name": "Kelmundi",
+    "nameHi": "Kelmundi"
+  },
+  {
+    "id": "494523",
+    "tehsilId": "3651",
+    "name": "Keolari Ryt.",
+    "nameHi": "Keolari Ryt."
+  },
+  {
+    "id": "494457",
+    "tehsilId": "3651",
+    "name": "Keriya",
+    "nameHi": "Keriya"
+  },
+  {
+    "id": "494644",
+    "tehsilId": "3651",
+    "name": "Kewlari",
+    "nameHi": "Kewlari"
+  },
+  {
+    "id": "494552",
+    "tehsilId": "3651",
+    "name": "Khadwadi",
+    "nameHi": "Khadwadi"
+  },
+  {
+    "id": "494526",
+    "tehsilId": "3651",
+    "name": "Khairijinda",
+    "nameHi": "Khairijinda"
+  },
+  {
+    "id": "494609",
+    "tehsilId": "3651",
+    "name": "Khairmandal",
+    "nameHi": "Khairmandal"
+  },
+  {
+    "id": "494661",
+    "tehsilId": "3651",
+    "name": "Khairwani",
+    "nameHi": "Khairwani"
+  },
+  {
+    "id": "494486",
+    "tehsilId": "3651",
+    "name": "Khajri",
+    "nameHi": "Khajri"
+  },
+  {
+    "id": "494658",
+    "tehsilId": "3651",
+    "name": "Khajriphulsa",
+    "nameHi": "Khajriphulsa"
+  },
+  {
+    "id": "494613",
+    "tehsilId": "3651",
+    "name": "Khamkheda Ryt.",
+    "nameHi": "Khamkheda Ryt."
+  },
+  {
+    "id": "494637",
+    "tehsilId": "3651",
+    "name": "Khamra Kalan",
+    "nameHi": "Khamra Kalan"
+  },
+  {
+    "id": "494495",
+    "tehsilId": "3651",
+    "name": "Khapa",
+    "nameHi": "Khapa"
+  },
+  {
+    "id": "494511",
+    "tehsilId": "3651",
+    "name": "Khapa Surju",
+    "nameHi": "Khapa Surju"
+  },
+  {
+    "id": "494622",
+    "tehsilId": "3651",
+    "name": "Khapa Swami",
+    "nameHi": "Khapa Swami"
+  },
+  {
+    "id": "494662",
+    "tehsilId": "3651",
+    "name": "Khapaswami(Sarekhadhana)",
+    "nameHi": "Khapaswami(Sarekhadhana)"
+  },
+  {
+    "id": "494668",
+    "tehsilId": "3651",
+    "name": "Khari",
+    "nameHi": "Khari"
+  },
+  {
+    "id": "494421",
+    "tehsilId": "3651",
+    "name": "Kharsi Adewas",
+    "nameHi": "Kharsi Adewas"
+  },
+  {
+    "id": "494576",
+    "tehsilId": "3651",
+    "name": "Khidki Kaneri",
+    "nameHi": "Khidki Kaneri"
+  },
+  {
+    "id": "494554",
+    "tehsilId": "3651",
+    "name": "Khumkal",
+    "nameHi": "Khumkal"
+  },
+  {
+    "id": "494493",
+    "tehsilId": "3651",
+    "name": "Kodakhuri",
+    "nameHi": "Kodakhuri"
+  },
+  {
+    "id": "494630",
+    "tehsilId": "3651",
+    "name": "Kohliya",
+    "nameHi": "Kohliya"
+  },
+  {
+    "id": "494673",
+    "tehsilId": "3651",
+    "name": "Kohniya Ryt.",
+    "nameHi": "Kohniya Ryt."
+  },
+  {
+    "id": "494672",
+    "tehsilId": "3651",
+    "name": "Koket",
+    "nameHi": "Koket"
+  },
+  {
+    "id": "494559",
+    "tehsilId": "3651",
+    "name": "Korpani Kalan",
+    "nameHi": "Korpani Kalan"
+  },
+  {
+    "id": "494558",
+    "tehsilId": "3651",
+    "name": "Korpani Khurd",
+    "nameHi": "Korpani Khurd"
+  },
+  {
+    "id": "494639",
+    "tehsilId": "3651",
+    "name": "Kota Khari",
+    "nameHi": "Kota Khari"
+  },
+  {
+    "id": "494496",
+    "tehsilId": "3651",
+    "name": "Kowajhiri",
+    "nameHi": "Kowajhiri"
+  },
+  {
+    "id": "494435",
+    "tehsilId": "3651",
+    "name": "Kukarpani",
+    "nameHi": "Kukarpani"
+  },
+  {
+    "id": "494446",
+    "tehsilId": "3651",
+    "name": "Kusumpath Barudhana",
+    "nameHi": "Kusumpath Barudhana"
+  },
+  {
+    "id": "494471",
+    "tehsilId": "3651",
+    "name": "Lakadbandhi",
+    "nameHi": "Lakadbandhi"
+  },
+  {
+    "id": "494453",
+    "tehsilId": "3651",
+    "name": "Lakhapur",
+    "nameHi": "Lakhapur"
+  },
+  {
+    "id": "494594",
+    "tehsilId": "3651",
+    "name": "Machi Ghat Mal.",
+    "nameHi": "Machi Ghat Mal."
+  },
+  {
+    "id": "494597",
+    "tehsilId": "3651",
+    "name": "Machi Ghat Ryt.",
+    "nameHi": "Machi Ghat Ryt."
+  },
+  {
+    "id": "494585",
+    "tehsilId": "3651",
+    "name": "Madni",
+    "nameHi": "Madni"
+  },
+  {
+    "id": "494501",
+    "tehsilId": "3651",
+    "name": "Mali",
+    "nameHi": "Mali"
+  },
+  {
+    "id": "494533",
+    "tehsilId": "3651",
+    "name": "Malni",
+    "nameHi": "Malni"
+  },
+  {
+    "id": "494510",
+    "tehsilId": "3651",
+    "name": "Mandai",
+    "nameHi": "Mandai"
+  },
+  {
+    "id": "494572",
+    "tehsilId": "3651",
+    "name": "Mandla",
+    "nameHi": "Mandla"
+  },
+  {
+    "id": "494648",
+    "tehsilId": "3651",
+    "name": "Manduwa",
+    "nameHi": "Manduwa"
+  },
+  {
+    "id": "494524",
+    "tehsilId": "3651",
+    "name": "Mankughati",
+    "nameHi": "Mankughati"
+  },
+  {
+    "id": "494462",
+    "tehsilId": "3651",
+    "name": "Maregaon",
+    "nameHi": "Maregaon"
+  },
+  {
+    "id": "494519",
+    "tehsilId": "3651",
+    "name": "Markadhana",
+    "nameHi": "Markadhana"
+  },
+  {
+    "id": "938330",
+    "tehsilId": "3651",
+    "name": "Mehadveer",
+    "nameHi": "मेंहदावीर"
+  },
+  {
+    "id": "494468",
+    "tehsilId": "3651",
+    "name": "Mendka",
+    "nameHi": "Mendka"
+  },
+  {
+    "id": "494433",
+    "tehsilId": "3651",
+    "name": "Mohagaon",
+    "nameHi": "Mohagaon"
+  },
+  {
+    "id": "494583",
+    "tehsilId": "3651",
+    "name": "Mohgaon Kisan",
+    "nameHi": "Mohgaon Kisan"
+  },
+  {
+    "id": "494521",
+    "tehsilId": "3651",
+    "name": "Mohgaon Mukasa",
+    "nameHi": "Mohgaon Mukasa"
+  },
+  {
+    "id": "494641",
+    "tehsilId": "3651",
+    "name": "Mohriya",
+    "nameHi": "Mohriya"
+  },
+  {
+    "id": "494546",
+    "tehsilId": "3651",
+    "name": "Morchhi",
+    "nameHi": "Morchhi"
+  },
+  {
+    "id": "494642",
+    "tehsilId": "3651",
+    "name": "Morkund",
+    "nameHi": "Morkund"
+  },
+  {
+    "id": "494635",
+    "tehsilId": "3651",
+    "name": "Muari",
+    "nameHi": "Muari"
+  },
+  {
+    "id": "494488",
+    "tehsilId": "3651",
+    "name": "Mudni",
+    "nameHi": "Mudni"
+  },
+  {
+    "id": "494657",
+    "tehsilId": "3651",
+    "name": "Najarpur",
+    "nameHi": "Najarpur"
+  },
+  {
+    "id": "494667",
+    "tehsilId": "3651",
+    "name": "Naktiya",
+    "nameHi": "Naktiya"
+  },
+  {
+    "id": "494484",
+    "tehsilId": "3651",
+    "name": "Nandana",
+    "nameHi": "Nandana"
+  },
+  {
+    "id": "494527",
+    "tehsilId": "3651",
+    "name": "Nawegaon Kalan",
+    "nameHi": "Nawegaon Kalan"
+  },
+  {
+    "id": "494593",
+    "tehsilId": "3651",
+    "name": "Nawegaon Ryt.",
+    "nameHi": "Nawegaon Ryt."
+  },
+  {
+    "id": "494571",
+    "tehsilId": "3651",
+    "name": "Nimoti",
+    "nameHi": "Nimoti"
+  },
+  {
+    "id": "494532",
+    "tehsilId": "3651",
+    "name": "Nirama",
+    "nameHi": "Nirama"
+  },
+  {
+    "id": "494665",
+    "tehsilId": "3651",
+    "name": "Nolakhapa",
+    "nameHi": "Nolakhapa"
+  },
+  {
+    "id": "494451",
+    "tehsilId": "3651",
+    "name": "Nonkhadak",
+    "nameHi": "Nonkhadak"
+  },
+  {
+    "id": "494678",
+    "tehsilId": "3651",
+    "name": "Padhar",
+    "nameHi": "Padhar"
+  },
+  {
+    "id": "908470",
+    "tehsilId": "3651",
+    "name": "Palachourai",
+    "nameHi": "Palachourai"
+  },
+  {
+    "id": "494681",
+    "tehsilId": "3651",
+    "name": "Pal Chaurai (CT)",
+    "nameHi": "Pal Chaurai (CT)"
+  },
+  {
+    "id": "494602",
+    "tehsilId": "3651",
+    "name": "Panara",
+    "nameHi": "Panara"
+  },
+  {
+    "id": "908469",
+    "tehsilId": "3651",
+    "name": "PANARA",
+    "nameHi": "PANARA"
+  },
+  {
+    "id": "494680",
+    "tehsilId": "3651",
+    "name": "Panara (CT)",
+    "nameHi": "Panara (CT)"
+  },
+  {
+    "id": "494584",
+    "tehsilId": "3651",
+    "name": "Parwat Ghoghri",
+    "nameHi": "Parwat Ghoghri"
+  },
+  {
+    "id": "494631",
+    "tehsilId": "3651",
+    "name": "Patniya",
+    "nameHi": "Patniya"
+  },
+  {
+    "id": "494432",
+    "tehsilId": "3651",
+    "name": "Patre",
+    "nameHi": "Patre"
+  },
+  {
+    "id": "494430",
+    "tehsilId": "3651",
+    "name": "Pilhawadi",
+    "nameHi": "Pilhawadi"
+  },
+  {
+    "id": "494474",
+    "tehsilId": "3651",
+    "name": "Pindrai Kalan",
+    "nameHi": "Pindrai Kalan"
+  },
+  {
+    "id": "494440",
+    "tehsilId": "3651",
+    "name": "Pindrai Khurd",
+    "nameHi": "Pindrai Khurd"
+  },
+  {
+    "id": "494589",
+    "tehsilId": "3651",
+    "name": "Pipariya Ganu",
+    "nameHi": "Pipariya Ganu"
+  },
+  {
+    "id": "494541",
+    "tehsilId": "3651",
+    "name": "Piplawadi",
+    "nameHi": "Piplawadi"
+  },
+  {
+    "id": "494480",
+    "tehsilId": "3651",
+    "name": "Pipriya",
+    "nameHi": "Pipriya"
+  },
+  {
+    "id": "494562",
+    "tehsilId": "3651",
+    "name": "Pipriya Mohan",
+    "nameHi": "Pipriya Mohan"
+  },
+  {
+    "id": "494595",
+    "tehsilId": "3651",
+    "name": "Pohi",
+    "nameHi": "Pohi"
+  },
+  {
+    "id": "494628",
+    "tehsilId": "3651",
+    "name": "Purena Khalsha",
+    "nameHi": "Purena Khalsha"
+  },
+  {
+    "id": "494626",
+    "tehsilId": "3651",
+    "name": "Purena Kothideo",
+    "nameHi": "Purena Kothideo"
+  },
+  {
+    "id": "494455",
+    "tehsilId": "3651",
+    "name": "Rakhi Kol",
+    "nameHi": "Rakhi Kol"
+  },
+  {
+    "id": "494516",
+    "tehsilId": "3651",
+    "name": "Ramnagari",
+    "nameHi": "Ramnagari"
+  },
+  {
+    "id": "494458",
+    "tehsilId": "3651",
+    "name": "Rampur",
+    "nameHi": "Rampur"
+  },
+  {
+    "id": "494645",
+    "tehsilId": "3651",
+    "name": "Rechhera",
+    "nameHi": "Rechhera"
+  },
+  {
+    "id": "494563",
+    "tehsilId": "3651",
+    "name": "Rewaldehi",
+    "nameHi": "Rewaldehi"
+  },
+  {
+    "id": "494540",
+    "tehsilId": "3651",
+    "name": "Roradhekni",
+    "nameHi": "Roradhekni"
+  },
+  {
+    "id": "494550",
+    "tehsilId": "3651",
+    "name": "Roradhekni",
+    "nameHi": "Roradhekni"
+  },
+  {
+    "id": "494502",
+    "tehsilId": "3651",
+    "name": "Sagoniya",
+    "nameHi": "Sagoniya"
+  },
+  {
+    "id": "494426",
+    "tehsilId": "3651",
+    "name": "Sangakheda",
+    "nameHi": "Sangakheda"
+  },
+  {
+    "id": "494522",
+    "tehsilId": "3651",
+    "name": "Sarai",
+    "nameHi": "Sarai"
+  },
+  {
+    "id": "494557",
+    "tehsilId": "3651",
+    "name": "Sathiya",
+    "nameHi": "Sathiya"
+  },
+  {
+    "id": "494447",
+    "tehsilId": "3651",
+    "name": "Satijhiri",
+    "nameHi": "Satijhiri"
+  },
+  {
+    "id": "494544",
+    "tehsilId": "3651",
+    "name": "Seltiya",
+    "nameHi": "Seltiya"
+  },
+  {
+    "id": "494509",
+    "tehsilId": "3651",
+    "name": "Semar Kuhi",
+    "nameHi": "Semar Kuhi"
+  },
+  {
+    "id": "494473",
+    "tehsilId": "3651",
+    "name": "Sendal Gondhi",
+    "nameHi": "Sendal Gondhi"
+  },
+  {
+    "id": "494429",
+    "tehsilId": "3651",
+    "name": "Seonighat",
+    "nameHi": "Seonighat"
+  },
+  {
+    "id": "494567",
+    "tehsilId": "3651",
+    "name": "Shatgwari",
+    "nameHi": "Shatgwari"
+  },
+  {
+    "id": "494592",
+    "tehsilId": "3651",
+    "name": "Simariya Banda",
+    "nameHi": "Simariya Banda"
+  },
+  {
+    "id": "494570",
+    "tehsilId": "3651",
+    "name": "Simariya Sogar",
+    "nameHi": "Simariya Sogar"
+  },
+  {
+    "id": "494586",
+    "tehsilId": "3651",
+    "name": "Sindrai Madho",
+    "nameHi": "Sindrai Madho"
+  },
+  {
+    "id": "938355",
+    "tehsilId": "3651",
+    "name": "Siradhana",
+    "nameHi": "सिराढाना"
+  },
+  {
+    "id": "494530",
+    "tehsilId": "3651",
+    "name": "Sohagi",
+    "nameHi": "Sohagi"
+  },
+  {
+    "id": "494536",
+    "tehsilId": "3651",
+    "name": "Surnadehi Kalan",
+    "nameHi": "Surnadehi Kalan"
+  },
+  {
+    "id": "494535",
+    "tehsilId": "3651",
+    "name": "Surnadehi Ryt.",
+    "nameHi": "Surnadehi Ryt."
+  },
+  {
+    "id": "494492",
+    "tehsilId": "3651",
+    "name": "Suwa Am",
+    "nameHi": "Suwa Am"
+  },
+  {
+    "id": "494616",
+    "tehsilId": "3651",
+    "name": "Taliwat",
+    "nameHi": "Taliwat"
+  },
+  {
+    "id": "494553",
+    "tehsilId": "3651",
+    "name": "Talkhamra",
+    "nameHi": "Talkhamra"
+  },
+  {
+    "id": "494611",
+    "tehsilId": "3651",
+    "name": "Tandsi",
+    "nameHi": "Tandsi"
+  },
+  {
+    "id": "494445",
+    "tehsilId": "3651",
+    "name": "Tandsi",
+    "nameHi": "Tandsi"
+  },
+  {
+    "id": "494441",
+    "tehsilId": "3651",
+    "name": "Tarai",
+    "nameHi": "Tarai"
+  },
+  {
+    "id": "938332",
+    "tehsilId": "3651",
+    "name": "Tarakdhana",
+    "nameHi": "तराकढाना"
+  },
+  {
+    "id": "494643",
+    "tehsilId": "3651",
+    "name": "Taterwada",
+    "nameHi": "Taterwada"
+  },
+  {
+    "id": "494466",
+    "tehsilId": "3651",
+    "name": "Tekadhana",
+    "nameHi": "Tekadhana"
+  },
+  {
+    "id": "494679",
+    "tehsilId": "3651",
+    "name": "Tekapar",
+    "nameHi": "Tekapar"
+  },
+  {
+    "id": "494545",
+    "tehsilId": "3651",
+    "name": "Tekapar",
+    "nameHi": "Tekapar"
+  },
+  {
+    "id": "494437",
+    "tehsilId": "3651",
+    "name": "Temru",
+    "nameHi": "Temru"
+  },
+  {
+    "id": "494520",
+    "tehsilId": "3651",
+    "name": "Toranwadi",
+    "nameHi": "Toranwadi"
+  },
+  {
+    "id": "494615",
+    "tehsilId": "3651",
+    "name": "Tumra",
+    "nameHi": "Tumra"
+  },
+  {
+    "id": "494434",
+    "tehsilId": "3651",
+    "name": "Uchetemru",
+    "nameHi": "Uchetemru"
+  },
+  {
+    "id": "494463",
+    "tehsilId": "3651",
+    "name": "Umardoh",
+    "nameHi": "Umardoh"
+  },
+  {
+    "id": "494604",
+    "tehsilId": "3651",
+    "name": "Umarghod",
+    "nameHi": "Umarghod"
+  },
+  {
+    "id": "494582",
+    "tehsilId": "3651",
+    "name": "Umarghod Khurd",
+    "nameHi": "Umarghod Khurd"
+  },
+  {
+    "id": "494655",
+    "tehsilId": "3651",
+    "name": "Umariya Fdali",
+    "nameHi": "Umariya Fdali"
+  },
+  {
+    "id": "494633",
+    "tehsilId": "3651",
+    "name": "Umradi",
+    "nameHi": "Umradi"
+  },
+  {
+    "id": "494607",
+    "tehsilId": "3651",
+    "name": "Upli",
+    "nameHi": "Upli"
+  },
+  {
+    "id": "495163",
+    "tehsilId": "3655",
+    "name": "Adwar",
+    "nameHi": "Adwar"
+  },
+  {
+    "id": "495138",
+    "tehsilId": "3655",
+    "name": "Ambajhiri",
+    "nameHi": "Ambajhiri"
+  },
+  {
+    "id": "495056",
+    "tehsilId": "3655",
+    "name": "Ambamali",
+    "nameHi": "Ambamali"
+  },
+  {
+    "id": "495121",
+    "tehsilId": "3655",
+    "name": "Anjani",
+    "nameHi": "Anjani"
+  },
+  {
+    "id": "495102",
+    "tehsilId": "3655",
+    "name": "Arjunwadi",
+    "nameHi": "Arjunwadi"
+  },
+  {
+    "id": "495185",
+    "tehsilId": "3655",
+    "name": "Badgona",
+    "nameHi": "Badgona"
+  },
+  {
+    "id": "495111",
+    "tehsilId": "3655",
+    "name": "Badgona Joshi",
+    "nameHi": "Badgona Joshi"
+  },
+  {
+    "id": "495081",
+    "tehsilId": "3655",
+    "name": "Badiwara",
+    "nameHi": "Badiwara"
+  },
+  {
+    "id": "495075",
+    "tehsilId": "3655",
+    "name": "Badnoor",
+    "nameHi": "Badnoor"
+  },
+  {
+    "id": "495083",
+    "tehsilId": "3655",
+    "name": "Baheriya",
+    "nameHi": "Baheriya"
+  },
+  {
+    "id": "495174",
+    "tehsilId": "3655",
+    "name": "Bamla",
+    "nameHi": "Bamla"
+  },
+  {
+    "id": "495140",
+    "tehsilId": "3655",
+    "name": "Banda",
+    "nameHi": "Banda"
+  },
+  {
+    "id": "495091",
+    "tehsilId": "3655",
+    "name": "Banda Boh",
+    "nameHi": "Banda Boh"
+  },
+  {
+    "id": "495186",
+    "tehsilId": "3655",
+    "name": "Bargaon",
+    "nameHi": "Bargaon"
+  },
+  {
+    "id": "495035",
+    "tehsilId": "3655",
+    "name": "Belkheda",
+    "nameHi": "Belkheda"
+  },
+  {
+    "id": "495141",
+    "tehsilId": "3655",
+    "name": "Bhairopani",
+    "nameHi": "Bhairopani"
+  },
+  {
+    "id": "495080",
+    "tehsilId": "3655",
+    "name": "Bhairopur",
+    "nameHi": "Bhairopur"
+  },
+  {
+    "id": "495114",
+    "tehsilId": "3655",
+    "name": "Bhajipani Khurd",
+    "nameHi": "Bhajipani Khurd"
+  },
+  {
+    "id": "495157",
+    "tehsilId": "3655",
+    "name": "Bhandar Kona",
+    "nameHi": "Bhandar Kona"
+  },
+  {
+    "id": "495095",
+    "tehsilId": "3655",
+    "name": "Bhandkhapa",
+    "nameHi": "Bhandkhapa"
+  },
+  {
+    "id": "495031",
+    "tehsilId": "3655",
+    "name": "Bhanwari Ryt.",
+    "nameHi": "Bhanwari Ryt."
+  },
+  {
+    "id": "495182",
+    "tehsilId": "3655",
+    "name": "Bhaura Khapa",
+    "nameHi": "Bhaura Khapa"
+  },
+  {
+    "id": "495074",
+    "tehsilId": "3655",
+    "name": "Bhortalai",
+    "nameHi": "Bhortalai"
+  },
+  {
+    "id": "930412",
+    "tehsilId": "3655",
+    "name": "Bhudkum",
+    "nameHi": "भूडकुम"
+  },
+  {
+    "id": "495082",
+    "tehsilId": "3655",
+    "name": "Bhutai",
+    "nameHi": "Bhutai"
+  },
+  {
+    "id": "495015",
+    "tehsilId": "3655",
+    "name": "Bichhuwa Baitul",
+    "nameHi": "Bichhuwa Baitul"
+  },
+  {
+    "id": "495032",
+    "tehsilId": "3655",
+    "name": "Bijagora",
+    "nameHi": "Bijagora"
+  },
+  {
+    "id": "495094",
+    "tehsilId": "3655",
+    "name": "Bindrai",
+    "nameHi": "Bindrai"
+  },
+  {
+    "id": "495097",
+    "tehsilId": "3655",
+    "name": "Bisapur Kala",
+    "nameHi": "Bisapur Kala"
+  },
+  {
+    "id": "495119",
+    "tehsilId": "3655",
+    "name": "Bisapur Khurd",
+    "nameHi": "Bisapur Khurd"
+  },
+  {
+    "id": "495177",
+    "tehsilId": "3655",
+    "name": "Bodi",
+    "nameHi": "Bodi"
+  },
+  {
+    "id": "495151",
+    "tehsilId": "3655",
+    "name": "Bothiya",
+    "nameHi": "Bothiya"
+  },
+  {
+    "id": "495115",
+    "tehsilId": "3655",
+    "name": "Buchnai",
+    "nameHi": "Buchnai"
+  },
+  {
+    "id": "495038",
+    "tehsilId": "3655",
+    "name": "Budhena",
+    "nameHi": "Budhena"
+  },
+  {
+    "id": "930411",
+    "tehsilId": "3655",
+    "name": "Chardhana",
+    "nameHi": "चारढाना"
+  },
+  {
+    "id": "495130",
+    "tehsilId": "3655",
+    "name": "Chargaon Karbal",
+    "nameHi": "Chargaon Karbal"
+  },
+  {
+    "id": "495069",
+    "tehsilId": "3655",
+    "name": "Chhabri",
+    "nameHi": "Chhabri"
+  },
+  {
+    "id": "495183",
+    "tehsilId": "3655",
+    "name": "Chhipanala",
+    "nameHi": "Chhipanala"
+  },
+  {
+    "id": "495118",
+    "tehsilId": "3655",
+    "name": "Chikhli Kala",
+    "nameHi": "Chikhli Kala"
+  },
+  {
+    "id": "495184",
+    "tehsilId": "3655",
+    "name": "Chindboh",
+    "nameHi": "Chindboh"
+  },
+  {
+    "id": "495026",
+    "tehsilId": "3655",
+    "name": "Chourai betul",
+    "nameHi": "Chourai betul"
+  },
+  {
+    "id": "495023",
+    "tehsilId": "3655",
+    "name": "Cudaboh",
+    "nameHi": "Cudaboh"
+  },
+  {
+    "id": "495030",
+    "tehsilId": "3655",
+    "name": "Deep",
+    "nameHi": "Deep"
+  },
+  {
+    "id": "495108",
+    "tehsilId": "3655",
+    "name": "Devardha",
+    "nameHi": "Devardha"
+  },
+  {
+    "id": "495063",
+    "tehsilId": "3655",
+    "name": "Devgarh",
+    "nameHi": "Devgarh"
+  },
+  {
+    "id": "495013",
+    "tehsilId": "3655",
+    "name": "Dhagadiya Mal",
+    "nameHi": "Dhagadiya Mal"
+  },
+  {
+    "id": "495014",
+    "tehsilId": "3655",
+    "name": "Dhagadiya Ryt.",
+    "nameHi": "Dhagadiya Ryt."
+  },
+  {
+    "id": "495017",
+    "tehsilId": "3655",
+    "name": "Dodiya",
+    "nameHi": "Dodiya"
+  },
+  {
+    "id": "495046",
+    "tehsilId": "3655",
+    "name": "Donger Temni",
+    "nameHi": "Donger Temni"
+  },
+  {
+    "id": "495096",
+    "tehsilId": "3655",
+    "name": "Dundaseoni",
+    "nameHi": "Dundaseoni"
+  },
+  {
+    "id": "495162",
+    "tehsilId": "3655",
+    "name": "Ekalbihari",
+    "nameHi": "Ekalbihari"
+  },
+  {
+    "id": "495158",
+    "tehsilId": "3655",
+    "name": "Futera Mal",
+    "nameHi": "Futera Mal"
+  },
+  {
+    "id": "495159",
+    "tehsilId": "3655",
+    "name": "Futera Raiyatwari",
+    "nameHi": "Futera Raiyatwari"
+  },
+  {
+    "id": "495099",
+    "tehsilId": "3655",
+    "name": "Gadarwada",
+    "nameHi": "Gadarwada"
+  },
+  {
+    "id": "495135",
+    "tehsilId": "3655",
+    "name": "Garhmau",
+    "nameHi": "Garhmau"
+  },
+  {
+    "id": "495146",
+    "tehsilId": "3655",
+    "name": "Ghoghari",
+    "nameHi": "Ghoghari"
+  },
+  {
+    "id": "495165",
+    "tehsilId": "3655",
+    "name": "Gohjar",
+    "nameHi": "Gohjar"
+  },
+  {
+    "id": "495123",
+    "tehsilId": "3655",
+    "name": "Gonawadi Fakeer",
+    "nameHi": "Gonawadi Fakeer"
+  },
+  {
+    "id": "495160",
+    "tehsilId": "3655",
+    "name": "Gorakhpur",
+    "nameHi": "Gorakhpur"
+  },
+  {
+    "id": "495098",
+    "tehsilId": "3655",
+    "name": "Goreghat",
+    "nameHi": "Goreghat"
+  },
+  {
+    "id": "495040",
+    "tehsilId": "3655",
+    "name": "Govindwadi Mal",
+    "nameHi": "Govindwadi Mal"
+  },
+  {
+    "id": "495041",
+    "tehsilId": "3655",
+    "name": "Govindwari Ryt.",
+    "nameHi": "Govindwari Ryt."
+  },
+  {
+    "id": "495051",
+    "tehsilId": "3655",
+    "name": "Gubrail",
+    "nameHi": "Gubrail"
+  },
+  {
+    "id": "495153",
+    "tehsilId": "3655",
+    "name": "Gwara",
+    "nameHi": "Gwara"
+  },
+  {
+    "id": "495052",
+    "tehsilId": "3655",
+    "name": "Hatlewa",
+    "nameHi": "Hatlewa"
+  },
+  {
+    "id": "495016",
+    "tehsilId": "3655",
+    "name": "Hirawadi",
+    "nameHi": "Hirawadi"
+  },
+  {
+    "id": "495161",
+    "tehsilId": "3655",
+    "name": "Hiwara vasudeo",
+    "nameHi": "Hiwara vasudeo"
+  },
+  {
+    "id": "495106",
+    "tehsilId": "3655",
+    "name": "Jaitpur Khurd",
+    "nameHi": "Jaitpur Khurd"
+  },
+  {
+    "id": "495180",
+    "tehsilId": "3655",
+    "name": "Jakhawadi",
+    "nameHi": "Jakhawadi"
+  },
+  {
+    "id": "495125",
+    "tehsilId": "3655",
+    "name": "Jam",
+    "nameHi": "Jam"
+  },
+  {
+    "id": "495143",
+    "tehsilId": "3655",
+    "name": "Jamuniya Badi",
+    "nameHi": "Jamuniya Badi"
+  },
+  {
+    "id": "495171",
+    "tehsilId": "3655",
+    "name": "Jamuniya Madho",
+    "nameHi": "Jamuniya Madho"
+  },
+  {
+    "id": "495142",
+    "tehsilId": "3655",
+    "name": "Jamuniya Mal",
+    "nameHi": "Jamuniya Mal"
+  },
+  {
+    "id": "495073",
+    "tehsilId": "3655",
+    "name": "Jarond",
+    "nameHi": "Jarond"
+  },
+  {
+    "id": "930413",
+    "tehsilId": "3655",
+    "name": "Jaydei",
+    "nameHi": "जायदेई"
+  },
+  {
+    "id": "495057",
+    "tehsilId": "3655",
+    "name": "Jhala Kuhi",
+    "nameHi": "Jhala Kuhi"
+  },
+  {
+    "id": "495167",
+    "tehsilId": "3655",
+    "name": "Jhiriya",
+    "nameHi": "Jhiriya"
+  },
+  {
+    "id": "495045",
+    "tehsilId": "3655",
+    "name": "Junapani Mal",
+    "nameHi": "Junapani Mal"
+  },
+  {
+    "id": "495044",
+    "tehsilId": "3655",
+    "name": "Junapani Ryt.",
+    "nameHi": "Junapani Ryt."
+  },
+  {
+    "id": "495062",
+    "tehsilId": "3655",
+    "name": "Kalathuni",
+    "nameHi": "Kalathuni"
+  },
+  {
+    "id": "495055",
+    "tehsilId": "3655",
+    "name": "Kalkot",
+    "nameHi": "Kalkot"
+  },
+  {
+    "id": "495129",
+    "tehsilId": "3655",
+    "name": "Kamthi",
+    "nameHi": "Kamthi"
+  },
+  {
+    "id": "495156",
+    "tehsilId": "3655",
+    "name": "Karer",
+    "nameHi": "Karer"
+  },
+  {
+    "id": "495077",
+    "tehsilId": "3655",
+    "name": "Karla Kala",
+    "nameHi": "Karla Kala"
+  },
+  {
+    "id": "495175",
+    "tehsilId": "3655",
+    "name": "Kekada",
+    "nameHi": "Kekada"
+  },
+  {
+    "id": "495090",
+    "tehsilId": "3655",
+    "name": "Khairwada",
+    "nameHi": "Khairwada"
+  },
+  {
+    "id": "495128",
+    "tehsilId": "3655",
+    "name": "Khapanear Rajegaon",
+    "nameHi": "Khapanear Rajegaon"
+  },
+  {
+    "id": "495071",
+    "tehsilId": "3655",
+    "name": "Khapaniyar Sohagpur",
+    "nameHi": "Khapaniyar Sohagpur"
+  },
+  {
+    "id": "495060",
+    "tehsilId": "3655",
+    "name": "Khari",
+    "nameHi": "Khari"
+  },
+  {
+    "id": "495134",
+    "tehsilId": "3655",
+    "name": "Khedi",
+    "nameHi": "Khedi"
+  },
+  {
+    "id": "495109",
+    "tehsilId": "3655",
+    "name": "Khunajhir Kalan",
+    "nameHi": "Khunajhir Kalan"
+  },
+  {
+    "id": "495088",
+    "tehsilId": "3655",
+    "name": "Khunajhir Khurd",
+    "nameHi": "Khunajhir Khurd"
+  },
+  {
+    "id": "495113",
+    "tehsilId": "3655",
+    "name": "Kodamau",
+    "nameHi": "Kodamau"
+  },
+  {
+    "id": "495024",
+    "tehsilId": "3655",
+    "name": "Kohat Mal",
+    "nameHi": "Kohat Mal"
+  },
+  {
+    "id": "495027",
+    "tehsilId": "3655",
+    "name": "Kohat Ryt.",
+    "nameHi": "Kohat Ryt."
+  },
+  {
+    "id": "495103",
+    "tehsilId": "3655",
+    "name": "Kukada Chiman",
+    "nameHi": "Kukada Chiman"
+  },
+  {
+    "id": "495169",
+    "tehsilId": "3655",
+    "name": "Kukada Kirar",
+    "nameHi": "Kukada Kirar"
+  },
+  {
+    "id": "495152",
+    "tehsilId": "3655",
+    "name": "Kukadi Khapa",
+    "nameHi": "Kukadi Khapa"
+  },
+  {
+    "id": "495011",
+    "tehsilId": "3655",
+    "name": "Kundai",
+    "nameHi": "Kundai"
+  },
+  {
+    "id": "495172",
+    "tehsilId": "3655",
+    "name": "Kundali Khurd",
+    "nameHi": "Kundali Khurd"
+  },
+  {
+    "id": "495190",
+    "tehsilId": "3655",
+    "name": "Kusumdhana",
+    "nameHi": "Kusumdhana"
+  },
+  {
+    "id": "495120",
+    "tehsilId": "3655",
+    "name": "Lahgadua",
+    "nameHi": "Lahgadua"
+  },
+  {
+    "id": "495145",
+    "tehsilId": "3655",
+    "name": "Las",
+    "nameHi": "Las"
+  },
+  {
+    "id": "495039",
+    "tehsilId": "3655",
+    "name": "Lawa Ghoghri",
+    "nameHi": "Lawa Ghoghri"
+  },
+  {
+    "id": "495100",
+    "tehsilId": "3655",
+    "name": "Lendaghondi",
+    "nameHi": "Lendaghondi"
+  },
+  {
+    "id": "495107",
+    "tehsilId": "3655",
+    "name": "Linga",
+    "nameHi": "Linga"
+  },
+  {
+    "id": "495064",
+    "tehsilId": "3655",
+    "name": "Lohangi",
+    "nameHi": "Lohangi"
+  },
+  {
+    "id": "495101",
+    "tehsilId": "3655",
+    "name": "Loniya",
+    "nameHi": "Loniya"
+  },
+  {
+    "id": "495042",
+    "tehsilId": "3655",
+    "name": "Machhera",
+    "nameHi": "Machhera"
+  },
+  {
+    "id": "495067",
+    "tehsilId": "3655",
+    "name": "Mahalpur",
+    "nameHi": "Mahalpur"
+  },
+  {
+    "id": "495033",
+    "tehsilId": "3655",
+    "name": "Mahlari Bakul",
+    "nameHi": "Mahlari Bakul"
+  },
+  {
+    "id": "495021",
+    "tehsilId": "3655",
+    "name": "Maini Khapa Mal",
+    "nameHi": "Maini Khapa Mal"
+  },
+  {
+    "id": "495022",
+    "tehsilId": "3655",
+    "name": "Maini Khapa Ryt.",
+    "nameHi": "Maini Khapa Ryt."
+  },
+  {
+    "id": "495037",
+    "tehsilId": "3655",
+    "name": "Matia Doh",
+    "nameHi": "Matia Doh"
+  },
+  {
+    "id": "495133",
+    "tehsilId": "3655",
+    "name": "Mau",
+    "nameHi": "Mau"
+  },
+  {
+    "id": "495188",
+    "tehsilId": "3655",
+    "name": "Mehlari",
+    "nameHi": "Mehlari"
+  },
+  {
+    "id": "495034",
+    "tehsilId": "3655",
+    "name": "Mohgaon Narajee",
+    "nameHi": "Mohgaon Narajee"
+  },
+  {
+    "id": "495132",
+    "tehsilId": "3655",
+    "name": "Mohkhed",
+    "nameHi": "Mohkhed"
+  },
+  {
+    "id": "495036",
+    "tehsilId": "3655",
+    "name": "Mujawar Mal.",
+    "nameHi": "Mujawar Mal."
+  },
+  {
+    "id": "495136",
+    "tehsilId": "3655",
+    "name": "Murdai Kalan",
+    "nameHi": "Murdai Kalan"
+  },
+  {
+    "id": "495181",
+    "tehsilId": "3655",
+    "name": "Murmari",
+    "nameHi": "Murmari"
+  },
+  {
+    "id": "495092",
+    "tehsilId": "3655",
+    "name": "Narangi",
+    "nameHi": "Narangi"
+  },
+  {
+    "id": "495085",
+    "tehsilId": "3655",
+    "name": "Narsala",
+    "nameHi": "Narsala"
+  },
+  {
+    "id": "495176",
+    "tehsilId": "3655",
+    "name": "Navalgaon",
+    "nameHi": "Navalgaon"
+  },
+  {
+    "id": "495131",
+    "tehsilId": "3655",
+    "name": "Nawegaon Udasi",
+    "nameHi": "Nawegaon Udasi"
+  },
+  {
+    "id": "495178",
+    "tehsilId": "3655",
+    "name": "Nishan Daryao",
+    "nameHi": "Nishan Daryao"
+  },
+  {
+    "id": "495058",
+    "tehsilId": "3655",
+    "name": "Palakhed",
+    "nameHi": "Palakhed"
+  },
+  {
+    "id": "495112",
+    "tehsilId": "3655",
+    "name": "Palamau",
+    "nameHi": "Palamau"
+  },
+  {
+    "id": "495019",
+    "tehsilId": "3655",
+    "name": "Pandhri Khapa",
+    "nameHi": "Pandhri Khapa"
+  },
+  {
+    "id": "495020",
+    "tehsilId": "3655",
+    "name": "Parasia Betul",
+    "nameHi": "Parasia Betul"
+  },
+  {
+    "id": "495170",
+    "tehsilId": "3655",
+    "name": "Partalai",
+    "nameHi": "Partalai"
+  },
+  {
+    "id": "495053",
+    "tehsilId": "3655",
+    "name": "Pathra Khokar",
+    "nameHi": "Pathra Khokar"
+  },
+  {
+    "id": "495116",
+    "tehsilId": "3655",
+    "name": "Pathranai",
+    "nameHi": "Pathranai"
+  },
+  {
+    "id": "495093",
+    "tehsilId": "3655",
+    "name": "Pathranisf",
+    "nameHi": "Pathranisf"
+  },
+  {
+    "id": "495086",
+    "tehsilId": "3655",
+    "name": "Pathrashivlal",
+    "nameHi": "Pathrashivlal"
+  },
+  {
+    "id": "495078",
+    "tehsilId": "3655",
+    "name": "Patniya",
+    "nameHi": "Patniya"
+  },
+  {
+    "id": "495079",
+    "tehsilId": "3655",
+    "name": "Paunar",
+    "nameHi": "Paunar"
+  },
+  {
+    "id": "495105",
+    "tehsilId": "3655",
+    "name": "Paunari",
+    "nameHi": "Paunari"
+  },
+  {
+    "id": "495168",
+    "tehsilId": "3655",
+    "name": "Pindrai Khurd",
+    "nameHi": "Pindrai Khurd"
+  },
+  {
+    "id": "495187",
+    "tehsilId": "3655",
+    "name": "Pipalgaon",
+    "nameHi": "Pipalgaon"
+  },
+  {
+    "id": "495191",
+    "tehsilId": "3655",
+    "name": "Pipariya",
+    "nameHi": "Pipariya"
+  },
+  {
+    "id": "495043",
+    "tehsilId": "3655",
+    "name": "Pradhan Ghoghari",
+    "nameHi": "Pradhan Ghoghari"
+  },
+  {
+    "id": "495173",
+    "tehsilId": "3655",
+    "name": "Raipura",
+    "nameHi": "Raipura"
+  },
+  {
+    "id": "495072",
+    "tehsilId": "3655",
+    "name": "Rajada",
+    "nameHi": "Rajada"
+  },
+  {
+    "id": "495127",
+    "tehsilId": "3655",
+    "name": "Rajegaon",
+    "nameHi": "Rajegaon"
+  },
+  {
+    "id": "495025",
+    "tehsilId": "3655",
+    "name": "Rajola Mal",
+    "nameHi": "Rajola Mal"
+  },
+  {
+    "id": "495018",
+    "tehsilId": "3655",
+    "name": "Rajola Raiyat",
+    "nameHi": "Rajola Raiyat"
+  },
+  {
+    "id": "495126",
+    "tehsilId": "3655",
+    "name": "Rajoli",
+    "nameHi": "Rajoli"
+  },
+  {
+    "id": "495144",
+    "tehsilId": "3655",
+    "name": "Rangari Talab",
+    "nameHi": "Rangari Talab"
+  },
+  {
+    "id": "495012",
+    "tehsilId": "3655",
+    "name": "Rehap",
+    "nameHi": "Rehap"
+  },
+  {
+    "id": "938015",
+    "tehsilId": "3655",
+    "name": "Rijinidhana",
+    "nameHi": "रिजनिधाना"
+  },
+  {
+    "id": "495048",
+    "tehsilId": "3655",
+    "name": "Salaiya Kalan",
+    "nameHi": "Salaiya Kalan"
+  },
+  {
+    "id": "495076",
+    "tehsilId": "3655",
+    "name": "Salaiya Khurd",
+    "nameHi": "Salaiya Khurd"
+  },
+  {
+    "id": "495110",
+    "tehsilId": "3655",
+    "name": "Salimeta",
+    "nameHi": "Salimeta"
+  },
+  {
+    "id": "495029",
+    "tehsilId": "3655",
+    "name": "Sangam",
+    "nameHi": "Sangam"
+  },
+  {
+    "id": "495049",
+    "tehsilId": "3655",
+    "name": "Saori",
+    "nameHi": "Saori"
+  },
+  {
+    "id": "495166",
+    "tehsilId": "3655",
+    "name": "Sarangbihri",
+    "nameHi": "Sarangbihri"
+  },
+  {
+    "id": "495117",
+    "tehsilId": "3655",
+    "name": "Sarora",
+    "nameHi": "Sarora"
+  },
+  {
+    "id": "495066",
+    "tehsilId": "3655",
+    "name": "Saroth",
+    "nameHi": "Saroth"
+  },
+  {
+    "id": "495068",
+    "tehsilId": "3655",
+    "name": "Satnoor",
+    "nameHi": "Satnoor"
+  },
+  {
+    "id": "495084",
+    "tehsilId": "3655",
+    "name": "Satoti",
+    "nameHi": "Satoti"
+  },
+  {
+    "id": "495061",
+    "tehsilId": "3655",
+    "name": "Shakkarzhiri",
+    "nameHi": "Shakkarzhiri"
+  },
+  {
+    "id": "495054",
+    "tehsilId": "3655",
+    "name": "Shankarpur",
+    "nameHi": "Shankarpur"
+  },
+  {
+    "id": "495104",
+    "tehsilId": "3655",
+    "name": "Shikarpur",
+    "nameHi": "Shikarpur"
+  },
+  {
+    "id": "495139",
+    "tehsilId": "3655",
+    "name": "Sillewani",
+    "nameHi": "Sillewani"
+  },
+  {
+    "id": "495122",
+    "tehsilId": "3655",
+    "name": "Simariya Kalan",
+    "nameHi": "Simariya Kalan"
+  },
+  {
+    "id": "495065",
+    "tehsilId": "3655",
+    "name": "Singpur",
+    "nameHi": "Singpur"
+  },
+  {
+    "id": "495155",
+    "tehsilId": "3655",
+    "name": "Sirkuhi",
+    "nameHi": "Sirkuhi"
+  },
+  {
+    "id": "495070",
+    "tehsilId": "3655",
+    "name": "Sohagpur",
+    "nameHi": "Sohagpur"
+  },
+  {
+    "id": "495059",
+    "tehsilId": "3655",
+    "name": "Sonmau",
+    "nameHi": "Sonmau"
+  },
+  {
+    "id": "495148",
+    "tehsilId": "3655",
+    "name": "Tansara Mal",
+    "nameHi": "Tansara Mal"
+  },
+  {
+    "id": "495149",
+    "tehsilId": "3655",
+    "name": "Tansara Ryt.",
+    "nameHi": "Tansara Ryt."
+  },
+  {
+    "id": "495150",
+    "tehsilId": "3655",
+    "name": "Tara",
+    "nameHi": "Tara"
+  },
+  {
+    "id": "495050",
+    "tehsilId": "3655",
+    "name": "Temni Kalan",
+    "nameHi": "Temni Kalan"
+  },
+  {
+    "id": "495047",
+    "tehsilId": "3655",
+    "name": "Temni Khurd",
+    "nameHi": "Temni Khurd"
+  },
+  {
+    "id": "495179",
+    "tehsilId": "3655",
+    "name": "Thaori Khurd",
+    "nameHi": "Thaori Khurd"
+  },
+  {
+    "id": "495028",
+    "tehsilId": "3655",
+    "name": "Tikadi",
+    "nameHi": "Tikadi"
+  },
+  {
+    "id": "495087",
+    "tehsilId": "3655",
+    "name": "Tikari",
+    "nameHi": "Tikari"
+  },
+  {
+    "id": "495147",
+    "tehsilId": "3655",
+    "name": "Tinkuhi",
+    "nameHi": "Tinkuhi"
+  },
+  {
+    "id": "495089",
+    "tehsilId": "3655",
+    "name": "TiwadaKamath",
+    "nameHi": "TiwadaKamath"
+  },
+  {
+    "id": "495192",
+    "tehsilId": "3655",
+    "name": "Totkadei",
+    "nameHi": "Totkadei"
+  },
+  {
+    "id": "495164",
+    "tehsilId": "3655",
+    "name": "Turki Khapa",
+    "nameHi": "Turki Khapa"
+  },
+  {
+    "id": "495010",
+    "tehsilId": "3655",
+    "name": "Umardoh",
+    "nameHi": "Umardoh"
+  },
+  {
+    "id": "495154",
+    "tehsilId": "3655",
+    "name": "Umariya",
+    "nameHi": "Umariya"
+  },
+  {
+    "id": "495124",
+    "tehsilId": "3655",
+    "name": "Umariya Dalel",
+    "nameHi": "Umariya Dalel"
+  },
+  {
+    "id": "495137",
+    "tehsilId": "3655",
+    "name": "Urdhan",
+    "nameHi": "Urdhan"
+  },
+  {
+    "id": "495189",
+    "tehsilId": "3655",
+    "name": "Vijaygarh",
+    "nameHi": "Vijaygarh"
+  },
+  {
+    "id": "908471",
+    "tehsilId": "3652",
+    "name": "Ambada",
+    "nameHi": "Ambada"
+  },
+  {
+    "id": "494776",
+    "tehsilId": "3652",
+    "name": "Ambada (CT)",
+    "nameHi": "Ambada (CT)"
+  },
+  {
+    "id": "930397",
+    "tehsilId": "3652",
+    "name": "Babadhana",
+    "nameHi": "बाबाढाना"
+  },
+  {
+    "id": "494748",
+    "tehsilId": "3652",
+    "name": "Bagbardhiya",
+    "nameHi": "Bagbardhiya"
+  },
+  {
+    "id": "494747",
+    "tehsilId": "3652",
+    "name": "Balkachhar",
+    "nameHi": "Balkachhar"
+  },
+  {
+    "id": "494758",
+    "tehsilId": "3652",
+    "name": "Barangateli",
+    "nameHi": "Barangateli"
+  },
+  {
+    "id": "494717",
+    "tehsilId": "3652",
+    "name": "Barariya",
+    "nameHi": "Barariya"
+  },
+  {
+    "id": "494727",
+    "tehsilId": "3652",
+    "name": "Barur",
+    "nameHi": "Barur"
+  },
+  {
+    "id": "494692",
+    "tehsilId": "3652",
+    "name": "Belgaon",
+    "nameHi": "Belgaon"
+  },
+  {
+    "id": "494685",
+    "tehsilId": "3652",
+    "name": "Bhajipani",
+    "nameHi": "Bhajipani"
+  },
+  {
+    "id": "908472",
+    "tehsilId": "3652",
+    "name": "Bhamodi",
+    "nameHi": "Bhamodi"
+  },
+  {
+    "id": "494765",
+    "tehsilId": "3652",
+    "name": "Bhamodi",
+    "nameHi": "Bhamodi"
+  },
+  {
+    "id": "494746",
+    "tehsilId": "3652",
+    "name": "Bhokai",
+    "nameHi": "Bhokai"
+  },
+  {
+    "id": "494730",
+    "tehsilId": "3652",
+    "name": "Bichhuwa Pathar",
+    "nameHi": "Bichhuwa Pathar"
+  },
+  {
+    "id": "494761",
+    "tehsilId": "3652",
+    "name": "Bijori Fulla",
+    "nameHi": "Bijori Fulla"
+  },
+  {
+    "id": "494762",
+    "tehsilId": "3652",
+    "name": "Biskhan",
+    "nameHi": "Biskhan"
+  },
+  {
+    "id": "494709",
+    "tehsilId": "3652",
+    "name": "Buddi",
+    "nameHi": "Buddi"
+  },
+  {
+    "id": "494697",
+    "tehsilId": "3652",
+    "name": "Budlapathar",
+    "nameHi": "Budlapathar"
+  },
+  {
+    "id": "494764",
+    "tehsilId": "3652",
+    "name": "Charai Kalan",
+    "nameHi": "Charai Kalan"
+  },
+  {
+    "id": "494731",
+    "tehsilId": "3652",
+    "name": "Chhinda",
+    "nameHi": "Chhinda"
+  },
+  {
+    "id": "494763",
+    "tehsilId": "3652",
+    "name": "Chhitari",
+    "nameHi": "Chhitari"
+  },
+  {
+    "id": "494703",
+    "tehsilId": "3652",
+    "name": "Damua",
+    "nameHi": "Damua"
+  },
+  {
+    "id": "494686",
+    "tehsilId": "3652",
+    "name": "Darbai",
+    "nameHi": "Darbai"
+  },
+  {
+    "id": "494729",
+    "tehsilId": "3652",
+    "name": "Deori",
+    "nameHi": "Deori"
+  },
+  {
+    "id": "494725",
+    "tehsilId": "3652",
+    "name": "Dhala",
+    "nameHi": "Dhala"
+  },
+  {
+    "id": "494704",
+    "tehsilId": "3652",
+    "name": "Dhamniya",
+    "nameHi": "Dhamniya"
+  },
+  {
+    "id": "908711",
+    "tehsilId": "3652",
+    "name": "Dighawani",
+    "nameHi": "Dighawani"
+  },
+  {
+    "id": "494773",
+    "tehsilId": "3652",
+    "name": "Dighawani (CT)",
+    "nameHi": "Dighawani (CT)"
+  },
+  {
+    "id": "494710",
+    "tehsilId": "3652",
+    "name": "Duddi",
+    "nameHi": "Duddi"
+  },
+  {
+    "id": "494711",
+    "tehsilId": "3652",
+    "name": "Dungariya",
+    "nameHi": "Dungariya"
+  },
+  {
+    "id": "494733",
+    "tehsilId": "3652",
+    "name": "Ghaliwada",
+    "nameHi": "Ghaliwada"
+  },
+  {
+    "id": "494682",
+    "tehsilId": "3652",
+    "name": "Ghogari Ryt.Wari",
+    "nameHi": "Ghogari Ryt.Wari"
+  },
+  {
+    "id": "494737",
+    "tehsilId": "3652",
+    "name": "Haran Bhatta",
+    "nameHi": "Haran Bhatta"
+  },
+  {
+    "id": "494712",
+    "tehsilId": "3652",
+    "name": "Harra Het",
+    "nameHi": "Harra Het"
+  },
+  {
+    "id": "494722",
+    "tehsilId": "3652",
+    "name": "Harrai",
+    "nameHi": "Harrai"
+  },
+  {
+    "id": "908474",
+    "tehsilId": "3652",
+    "name": "Iklahra",
+    "nameHi": "Iklahra"
+  },
+  {
+    "id": "494775",
+    "tehsilId": "3652",
+    "name": "Iklehra (CT)",
+    "nameHi": "Iklehra (CT)"
+  },
+  {
+    "id": "494699",
+    "tehsilId": "3652",
+    "name": "Jamunbarra",
+    "nameHi": "Jamunbarra"
+  },
+  {
+    "id": "494742",
+    "tehsilId": "3652",
+    "name": "Jamunia Pathar",
+    "nameHi": "Jamunia Pathar"
+  },
+  {
+    "id": "908477",
+    "tehsilId": "3652",
+    "name": "Jatachhapar",
+    "nameHi": "Jatachhapar"
+  },
+  {
+    "id": "494766",
+    "tehsilId": "3652",
+    "name": "Jatachhapar",
+    "nameHi": "Jatachhapar"
+  },
+  {
+    "id": "494751",
+    "tehsilId": "3652",
+    "name": "Jhurre Mal",
+    "nameHi": "Jhurre Mal"
+  },
+  {
+    "id": "494752",
+    "tehsilId": "3652",
+    "name": "Jhurre Ryt.",
+    "nameHi": "Jhurre Ryt."
+  },
+  {
+    "id": "494768",
+    "tehsilId": "3652",
+    "name": "Jobnala",
+    "nameHi": "Jobnala"
+  },
+  {
+    "id": "930398",
+    "tehsilId": "3652",
+    "name": "Joonadhana",
+    "nameHi": "जूनाढाना"
+  },
+  {
+    "id": "494771",
+    "tehsilId": "3652",
+    "name": "Junawani",
+    "nameHi": "Junawani"
+  },
+  {
+    "id": "494726",
+    "tehsilId": "3652",
+    "name": "Kanha Bhainsa Ryt.",
+    "nameHi": "Kanha Bhainsa Ryt."
+  },
+  {
+    "id": "494705",
+    "tehsilId": "3652",
+    "name": "Kari Dongri",
+    "nameHi": "Kari Dongri"
+  },
+  {
+    "id": "494689",
+    "tehsilId": "3652",
+    "name": "Khairi Kalan",
+    "nameHi": "Khairi Kalan"
+  },
+  {
+    "id": "494728",
+    "tehsilId": "3652",
+    "name": "Khairi Ojha",
+    "nameHi": "Khairi Ojha"
+  },
+  {
+    "id": "494723",
+    "tehsilId": "3652",
+    "name": "Khamra Jethu",
+    "nameHi": "Khamra Jethu"
+  },
+  {
+    "id": "494759",
+    "tehsilId": "3652",
+    "name": "Kharichetu",
+    "nameHi": "Kharichetu"
+  },
+  {
+    "id": "494777",
+    "tehsilId": "3652",
+    "name": "Khirsadoh",
+    "nameHi": "Khirsadoh"
+  },
+  {
+    "id": "494724",
+    "tehsilId": "3652",
+    "name": "Khirsadoh Ryt.",
+    "nameHi": "Khirsadoh Ryt."
+  },
+  {
+    "id": "494691",
+    "tehsilId": "3652",
+    "name": "Kirwari",
+    "nameHi": "Kirwari"
+  },
+  {
+    "id": "494701",
+    "tehsilId": "3652",
+    "name": "Kohka",
+    "nameHi": "Kohka"
+  },
+  {
+    "id": "494695",
+    "tehsilId": "3652",
+    "name": "Kondra",
+    "nameHi": "Kondra"
+  },
+  {
+    "id": "930400",
+    "tehsilId": "3652",
+    "name": "Kondradhana",
+    "nameHi": "कोंडराढाना"
+  },
+  {
+    "id": "494732",
+    "tehsilId": "3652",
+    "name": "Kukar Munda",
+    "nameHi": "Kukar Munda"
+  },
+  {
+    "id": "494688",
+    "tehsilId": "3652",
+    "name": "Likhawadi",
+    "nameHi": "Likhawadi"
+  },
+  {
+    "id": "494738",
+    "tehsilId": "3652",
+    "name": "Lohangi",
+    "nameHi": "Lohangi"
+  },
+  {
+    "id": "494769",
+    "tehsilId": "3652",
+    "name": "Lohari",
+    "nameHi": "Lohari"
+  },
+  {
+    "id": "494696",
+    "tehsilId": "3652",
+    "name": "Lonapathar",
+    "nameHi": "Lonapathar"
+  },
+  {
+    "id": "494687",
+    "tehsilId": "3652",
+    "name": "Lonikalan",
+    "nameHi": "Lonikalan"
+  },
+  {
+    "id": "494715",
+    "tehsilId": "3652",
+    "name": "Mainawadi",
+    "nameHi": "Mainawadi"
+  },
+  {
+    "id": "494735",
+    "tehsilId": "3652",
+    "name": "Mandla",
+    "nameHi": "Mandla"
+  },
+  {
+    "id": "494736",
+    "tehsilId": "3652",
+    "name": "Mandli",
+    "nameHi": "Mandli"
+  },
+  {
+    "id": "494753",
+    "tehsilId": "3652",
+    "name": "Mathni",
+    "nameHi": "Mathni"
+  },
+  {
+    "id": "494718",
+    "tehsilId": "3652",
+    "name": "Mayawadi",
+    "nameHi": "Mayawadi"
+  },
+  {
+    "id": "494720",
+    "tehsilId": "3652",
+    "name": "Nawegaon",
+    "nameHi": "Nawegaon"
+  },
+  {
+    "id": "494745",
+    "tehsilId": "3652",
+    "name": "Neharia",
+    "nameHi": "Neharia"
+  },
+  {
+    "id": "494700",
+    "tehsilId": "3652",
+    "name": "Pagara",
+    "nameHi": "Pagara"
+  },
+  {
+    "id": "494713",
+    "tehsilId": "3652",
+    "name": "Paijanwada",
+    "nameHi": "Paijanwada"
+  },
+  {
+    "id": "494706",
+    "tehsilId": "3652",
+    "name": "Paijanwadi",
+    "nameHi": "Paijanwadi"
+  },
+  {
+    "id": "494740",
+    "tehsilId": "3652",
+    "name": "Palatwada",
+    "nameHi": "Palatwada"
+  },
+  {
+    "id": "494756",
+    "tehsilId": "3652",
+    "name": "Pandhrapani",
+    "nameHi": "Pandhrapani"
+  },
+  {
+    "id": "494716",
+    "tehsilId": "3652",
+    "name": "Parasia Gauli",
+    "nameHi": "Parasia Gauli"
+  },
+  {
+    "id": "494698",
+    "tehsilId": "3652",
+    "name": "Pathakhuri",
+    "nameHi": "Pathakhuri"
+  },
+  {
+    "id": "494741",
+    "tehsilId": "3652",
+    "name": "Payali",
+    "nameHi": "Payali"
+  },
+  {
+    "id": "494760",
+    "tehsilId": "3652",
+    "name": "Phutara",
+    "nameHi": "Phutara"
+  },
+  {
+    "id": "494734",
+    "tehsilId": "3652",
+    "name": "Pindari",
+    "nameHi": "Pindari"
+  },
+  {
+    "id": "494714",
+    "tehsilId": "3652",
+    "name": "Pipariya",
+    "nameHi": "Pipariya"
+  },
+  {
+    "id": "494684",
+    "tehsilId": "3652",
+    "name": "Pipraj",
+    "nameHi": "Pipraj"
+  },
+  {
+    "id": "494721",
+    "tehsilId": "3652",
+    "name": "Rawanwada",
+    "nameHi": "Rawanwada"
+  },
+  {
+    "id": "494757",
+    "tehsilId": "3652",
+    "name": "Sahpani",
+    "nameHi": "Sahpani"
+  },
+  {
+    "id": "494694",
+    "tehsilId": "3652",
+    "name": "Sailakheda",
+    "nameHi": "Sailakheda"
+  },
+  {
+    "id": "494750",
+    "tehsilId": "3652",
+    "name": "Sawla Dhana",
+    "nameHi": "Sawla Dhana"
+  },
+  {
+    "id": "494707",
+    "tehsilId": "3652",
+    "name": "Semartal",
+    "nameHi": "Semartal"
+  },
+  {
+    "id": "494690",
+    "tehsilId": "3652",
+    "name": "Seregaon Khurd",
+    "nameHi": "Seregaon Khurd"
+  },
+  {
+    "id": "908475",
+    "tehsilId": "3652",
+    "name": "Sethiya",
+    "nameHi": "Sethiya"
+  },
+  {
+    "id": "494772",
+    "tehsilId": "3652",
+    "name": "Sethiya (CT)",
+    "nameHi": "Sethiya (CT)"
+  },
+  {
+    "id": "494767",
+    "tehsilId": "3652",
+    "name": "Shankarpur",
+    "nameHi": "Shankarpur"
+  },
+  {
+    "id": "494770",
+    "tehsilId": "3652",
+    "name": "Shivpur",
+    "nameHi": "Shivpur"
+  },
+  {
+    "id": "908476",
+    "tehsilId": "3652",
+    "name": "Sirgora",
+    "nameHi": "Sirgora"
+  },
+  {
+    "id": "494774",
+    "tehsilId": "3652",
+    "name": "Sirgora (CT)",
+    "nameHi": "Sirgora (CT)"
+  },
+  {
+    "id": "494754",
+    "tehsilId": "3652",
+    "name": "Sirgori Kalan",
+    "nameHi": "Sirgori Kalan"
+  },
+  {
+    "id": "494719",
+    "tehsilId": "3652",
+    "name": "Sirgori Khurd",
+    "nameHi": "Sirgori Khurd"
+  },
+  {
+    "id": "930399",
+    "tehsilId": "3652",
+    "name": "Sittadhana",
+    "nameHi": "सित्ताढाना"
+  },
+  {
+    "id": "494693",
+    "tehsilId": "3652",
+    "name": "Suthiya",
+    "nameHi": "Suthiya"
+  },
+  {
+    "id": "494739",
+    "tehsilId": "3652",
+    "name": "Tendukheda",
+    "nameHi": "Tendukheda"
+  },
+  {
+    "id": "494683",
+    "tehsilId": "3652",
+    "name": "Thawari Damodar",
+    "nameHi": "Thawari Damodar"
+  },
+  {
+    "id": "494749",
+    "tehsilId": "3652",
+    "name": "Thawari Doma",
+    "nameHi": "Thawari Doma"
+  },
+  {
+    "id": "494755",
+    "tehsilId": "3652",
+    "name": "Thesgora",
+    "nameHi": "Thesgora"
+  },
+  {
+    "id": "494708",
+    "tehsilId": "3652",
+    "name": "Titra",
+    "nameHi": "Titra"
+  },
+  {
+    "id": "494744",
+    "tehsilId": "3652",
+    "name": "Toomdi",
+    "nameHi": "Toomdi"
+  },
+  {
+    "id": "494702",
+    "tehsilId": "3652",
+    "name": "Tursi",
+    "nameHi": "Tursi"
+  },
+  {
+    "id": "494743",
+    "tehsilId": "3652",
+    "name": "Urdhan",
+    "nameHi": "Urdhan"
+  },
+  {
+    "id": "938016",
+    "tehsilId": "3647",
+    "name": "Aaditoriya",
+    "nameHi": "आडिटोरिया"
+  },
+  {
+    "id": "493789",
+    "tehsilId": "3647",
+    "name": "Aliwada",
+    "nameHi": "Aliwada"
+  },
+  {
+    "id": "493802",
+    "tehsilId": "3647",
+    "name": "Amdhana",
+    "nameHi": "Amdhana"
+  },
+  {
+    "id": "493692",
+    "tehsilId": "3647",
+    "name": "Anhoni",
+    "nameHi": "Anhoni"
+  },
+  {
+    "id": "493847",
+    "tehsilId": "3647",
+    "name": "Babai Pathar",
+    "nameHi": "Babai Pathar"
+  },
+  {
+    "id": "938024",
+    "tehsilId": "3647",
+    "name": "Bakain dhana",
+    "nameHi": "वकाईन ढाना"
+  },
+  {
+    "id": "493798",
+    "tehsilId": "3647",
+    "name": "Bakhari",
+    "nameHi": "Bakhari"
+  },
+  {
+    "id": "493689",
+    "tehsilId": "3647",
+    "name": "Bamahori Khurd",
+    "nameHi": "Bamahori Khurd"
+  },
+  {
+    "id": "493838",
+    "tehsilId": "3647",
+    "name": "Bamdi",
+    "nameHi": "Bamdi"
+  },
+  {
+    "id": "493720",
+    "tehsilId": "3647",
+    "name": "Bamhni",
+    "nameHi": "Bamhni"
+  },
+  {
+    "id": "493801",
+    "tehsilId": "3647",
+    "name": "Bamhori Kalan",
+    "nameHi": "Bamhori Kalan"
+  },
+  {
+    "id": "493691",
+    "tehsilId": "3647",
+    "name": "Bandhi Bodal Kachhar",
+    "nameHi": "Bandhi Bodal Kachhar"
+  },
+  {
+    "id": "938022",
+    "tehsilId": "3647",
+    "name": "Bandhidhana",
+    "nameHi": "बंधीढाना"
+  },
+  {
+    "id": "493762",
+    "tehsilId": "3647",
+    "name": "Bangai",
+    "nameHi": "Bangai"
+  },
+  {
+    "id": "493830",
+    "tehsilId": "3647",
+    "name": "Banki",
+    "nameHi": "Banki"
+  },
+  {
+    "id": "493800",
+    "tehsilId": "3647",
+    "name": "Bans Dongri",
+    "nameHi": "Bans Dongri"
+  },
+  {
+    "id": "938027",
+    "tehsilId": "3647",
+    "name": "Batki Dhana",
+    "nameHi": "बटकी ढाना"
+  },
+  {
+    "id": "493835",
+    "tehsilId": "3647",
+    "name": "Batra",
+    "nameHi": "Batra"
+  },
+  {
+    "id": "493758",
+    "tehsilId": "3647",
+    "name": "Belkhedi",
+    "nameHi": "Belkhedi"
+  },
+  {
+    "id": "493853",
+    "tehsilId": "3647",
+    "name": "Bhaismunda",
+    "nameHi": "Bhaismunda"
+  },
+  {
+    "id": "493760",
+    "tehsilId": "3647",
+    "name": "Bhandi",
+    "nameHi": "Bhandi"
+  },
+  {
+    "id": "493687",
+    "tehsilId": "3647",
+    "name": "Bhimkhedi",
+    "nameHi": "Bhimkhedi"
+  },
+  {
+    "id": "493797",
+    "tehsilId": "3647",
+    "name": "Bhodiyapani",
+    "nameHi": "Bhodiyapani"
+  },
+  {
+    "id": "493824",
+    "tehsilId": "3647",
+    "name": "Bijadhana",
+    "nameHi": "Bijadhana"
+  },
+  {
+    "id": "493771",
+    "tehsilId": "3647",
+    "name": "Bijadhana",
+    "nameHi": "Bijadhana"
+  },
+  {
+    "id": "493799",
+    "tehsilId": "3647",
+    "name": "Bijori",
+    "nameHi": "Bijori"
+  },
+  {
+    "id": "493850",
+    "tehsilId": "3647",
+    "name": "Bijorikalan Rayatwari",
+    "nameHi": "Bijorikalan Rayatwari"
+  },
+  {
+    "id": "493852",
+    "tehsilId": "3647",
+    "name": "Bijori Khurd",
+    "nameHi": "Bijori Khurd"
+  },
+  {
+    "id": "493851",
+    "tehsilId": "3647",
+    "name": "Bijori Pathar",
+    "nameHi": "Bijori Pathar"
+  },
+  {
+    "id": "493724",
+    "tehsilId": "3647",
+    "name": "Bodal Kachhar",
+    "nameHi": "Bodal Kachhar"
+  },
+  {
+    "id": "493711",
+    "tehsilId": "3647",
+    "name": "Buddigar Gajgarh",
+    "nameHi": "Buddigar Gajgarh"
+  },
+  {
+    "id": "493723",
+    "tehsilId": "3647",
+    "name": "Chakhla",
+    "nameHi": "Chakhla"
+  },
+  {
+    "id": "493716",
+    "tehsilId": "3647",
+    "name": "Chargaon Khurd",
+    "nameHi": "Chargaon Khurd"
+  },
+  {
+    "id": "938018",
+    "tehsilId": "3647",
+    "name": "Chatni",
+    "nameHi": "चटनी"
+  },
+  {
+    "id": "493846",
+    "tehsilId": "3647",
+    "name": "Chauradongri",
+    "nameHi": "Chauradongri"
+  },
+  {
+    "id": "493703",
+    "tehsilId": "3647",
+    "name": "Chawalpani",
+    "nameHi": "Chawalpani"
+  },
+  {
+    "id": "493827",
+    "tehsilId": "3647",
+    "name": "Chhindi",
+    "nameHi": "Chhindi"
+  },
+  {
+    "id": "493819",
+    "tehsilId": "3647",
+    "name": "Chimtipur",
+    "nameHi": "Chimtipur"
+  },
+  {
+    "id": "493845",
+    "tehsilId": "3647",
+    "name": "Chopna",
+    "nameHi": "Chopna"
+  },
+  {
+    "id": "493737",
+    "tehsilId": "3647",
+    "name": "Chopna Bhajipani",
+    "nameHi": "Chopna Bhajipani"
+  },
+  {
+    "id": "493817",
+    "tehsilId": "3647",
+    "name": "Chuntipur Sani",
+    "nameHi": "Chuntipur Sani"
+  },
+  {
+    "id": "493818",
+    "tehsilId": "3647",
+    "name": "Dabak Kundi",
+    "nameHi": "Dabak Kundi"
+  },
+  {
+    "id": "493722",
+    "tehsilId": "3647",
+    "name": "Dahiyar",
+    "nameHi": "Dahiyar"
+  },
+  {
+    "id": "493730",
+    "tehsilId": "3647",
+    "name": "Dalel",
+    "nameHi": "Dalel"
+  },
+  {
+    "id": "493750",
+    "tehsilId": "3647",
+    "name": "Dauriya Kheda",
+    "nameHi": "Dauriya Kheda"
+  },
+  {
+    "id": "930396",
+    "tehsilId": "3647",
+    "name": "Deebudhana",
+    "nameHi": "दीबुढाना"
+  },
+  {
+    "id": "493700",
+    "tehsilId": "3647",
+    "name": "Dehgaon Kalan",
+    "nameHi": "Dehgaon Kalan"
+  },
+  {
+    "id": "493705",
+    "tehsilId": "3647",
+    "name": "Dehgaon Khurd",
+    "nameHi": "Dehgaon Khurd"
+  },
+  {
+    "id": "493747",
+    "tehsilId": "3647",
+    "name": "Delakhari",
+    "nameHi": "Delakhari"
+  },
+  {
+    "id": "493673",
+    "tehsilId": "3647",
+    "name": "Deokhoh",
+    "nameHi": "Deokhoh"
+  },
+  {
+    "id": "493766",
+    "tehsilId": "3647",
+    "name": "Dhagdiya",
+    "nameHi": "Dhagdiya"
+  },
+  {
+    "id": "493825",
+    "tehsilId": "3647",
+    "name": "Dhana Kheda",
+    "nameHi": "Dhana Kheda"
+  },
+  {
+    "id": "493697",
+    "tehsilId": "3647",
+    "name": "Dharakpani",
+    "nameHi": "Dharakpani"
+  },
+  {
+    "id": "493768",
+    "tehsilId": "3647",
+    "name": "Dhobiwada",
+    "nameHi": "Dhobiwada"
+  },
+  {
+    "id": "493828",
+    "tehsilId": "3647",
+    "name": "Dhodamuar",
+    "nameHi": "Dhodamuar"
+  },
+  {
+    "id": "493814",
+    "tehsilId": "3647",
+    "name": "Dhodramau",
+    "nameHi": "Dhodramau"
+  },
+  {
+    "id": "493706",
+    "tehsilId": "3647",
+    "name": "Dholpur",
+    "nameHi": "Dholpur"
+  },
+  {
+    "id": "493748",
+    "tehsilId": "3647",
+    "name": "Dhoukheda",
+    "nameHi": "Dhoukheda"
+  },
+  {
+    "id": "493807",
+    "tehsilId": "3647",
+    "name": "Dhurni Malni Domni",
+    "nameHi": "Dhurni Malni Domni"
+  },
+  {
+    "id": "493782",
+    "tehsilId": "3647",
+    "name": "Dhurwa Dhana",
+    "nameHi": "Dhurwa Dhana"
+  },
+  {
+    "id": "493772",
+    "tehsilId": "3647",
+    "name": "Dhusawani",
+    "nameHi": "Dhusawani"
+  },
+  {
+    "id": "493779",
+    "tehsilId": "3647",
+    "name": "Dob",
+    "nameHi": "Dob"
+  },
+  {
+    "id": "493714",
+    "tehsilId": "3647",
+    "name": "Dongargaon",
+    "nameHi": "Dongargaon"
+  },
+  {
+    "id": "493836",
+    "tehsilId": "3647",
+    "name": "Dongra",
+    "nameHi": "Dongra"
+  },
+  {
+    "id": "493810",
+    "tehsilId": "3647",
+    "name": "Dorli Khamarpani",
+    "nameHi": "Dorli Khamarpani"
+  },
+  {
+    "id": "493793",
+    "tehsilId": "3647",
+    "name": "Dulania",
+    "nameHi": "Dulania"
+  },
+  {
+    "id": "493736",
+    "tehsilId": "3647",
+    "name": "Dundi Bhajipani",
+    "nameHi": "Dundi Bhajipani"
+  },
+  {
+    "id": "493775",
+    "tehsilId": "3647",
+    "name": "Dundisikhar",
+    "nameHi": "Dundisikhar"
+  },
+  {
+    "id": "493806",
+    "tehsilId": "3647",
+    "name": "Ghanasal Dhana Kodia",
+    "nameHi": "Ghanasal Dhana Kodia"
+  },
+  {
+    "id": "493833",
+    "tehsilId": "3647",
+    "name": "Ghatamali",
+    "nameHi": "Ghatamali"
+  },
+  {
+    "id": "493796",
+    "tehsilId": "3647",
+    "name": "Ghatlinga",
+    "nameHi": "Ghatlinga"
+  },
+  {
+    "id": "493821",
+    "tehsilId": "3647",
+    "name": "Ghogharigunja Dongari",
+    "nameHi": "Ghogharigunja Dongari"
+  },
+  {
+    "id": "493734",
+    "tehsilId": "3647",
+    "name": "Godalpani Urf Pipardar",
+    "nameHi": "Godalpani Urf Pipardar"
+  },
+  {
+    "id": "493726",
+    "tehsilId": "3647",
+    "name": "Golan Ghati",
+    "nameHi": "Golan Ghati"
+  },
+  {
+    "id": "493769",
+    "tehsilId": "3647",
+    "name": "Gonawadi",
+    "nameHi": "Gonawadi"
+  },
+  {
+    "id": "493735",
+    "tehsilId": "3647",
+    "name": "Gotikheda",
+    "nameHi": "Gotikheda"
+  },
+  {
+    "id": "493725",
+    "tehsilId": "3647",
+    "name": "Gudhi Birdha",
+    "nameHi": "Gudhi Birdha"
+  },
+  {
+    "id": "493795",
+    "tehsilId": "3647",
+    "name": "Gudhichhatri",
+    "nameHi": "Gudhichhatri"
+  },
+  {
+    "id": "493713",
+    "tehsilId": "3647",
+    "name": "Harakpura",
+    "nameHi": "Harakpura"
+  },
+  {
+    "id": "493763",
+    "tehsilId": "3647",
+    "name": "Harasdiwari",
+    "nameHi": "Harasdiwari"
+  },
+  {
+    "id": "493780",
+    "tehsilId": "3647",
+    "name": "Hirri",
+    "nameHi": "Hirri"
+  },
+  {
+    "id": "493858",
+    "tehsilId": "3647",
+    "name": "Hirripathar",
+    "nameHi": "Hirripathar"
+  },
+  {
+    "id": "493773",
+    "tehsilId": "3647",
+    "name": "Itawa",
+    "nameHi": "Itawa"
+  },
+  {
+    "id": "493809",
+    "tehsilId": "3647",
+    "name": "Jadmadal Harra Kachhar",
+    "nameHi": "Jadmadal Harra Kachhar"
+  },
+  {
+    "id": "493788",
+    "tehsilId": "3647",
+    "name": "Jaitpur",
+    "nameHi": "Jaitpur"
+  },
+  {
+    "id": "493729",
+    "tehsilId": "3647",
+    "name": "Jamundar",
+    "nameHi": "Jamundar"
+  },
+  {
+    "id": "493756",
+    "tehsilId": "3647",
+    "name": "Jamundhonga",
+    "nameHi": "Jamundhonga"
+  },
+  {
+    "id": "493684",
+    "tehsilId": "3647",
+    "name": "Jamunghati",
+    "nameHi": "Jamunghati"
+  },
+  {
+    "id": "493693",
+    "tehsilId": "3647",
+    "name": "Jamuniya",
+    "nameHi": "Jamuniya"
+  },
+  {
+    "id": "493777",
+    "tehsilId": "3647",
+    "name": "Jamuniya Khurd",
+    "nameHi": "Jamuniya Khurd"
+  },
+  {
+    "id": "493740",
+    "tehsilId": "3647",
+    "name": "Jamun Kheda",
+    "nameHi": "Jamun Kheda"
+  },
+  {
+    "id": "493710",
+    "tehsilId": "3647",
+    "name": "Jhamar",
+    "nameHi": "Jhamar"
+  },
+  {
+    "id": "938025",
+    "tehsilId": "3647",
+    "name": "Jhapu Dhana",
+    "nameHi": "झापू ढाना"
+  },
+  {
+    "id": "493774",
+    "tehsilId": "3647",
+    "name": "Jhilpipariya",
+    "nameHi": "Jhilpipariya"
+  },
+  {
+    "id": "493813",
+    "tehsilId": "3647",
+    "name": "Jhiran",
+    "nameHi": "Jhiran"
+  },
+  {
+    "id": "493679",
+    "tehsilId": "3647",
+    "name": "Jhirpa",
+    "nameHi": "Jhirpa"
+  },
+  {
+    "id": "493840",
+    "tehsilId": "3647",
+    "name": "Jhirpani",
+    "nameHi": "Jhirpani"
+  },
+  {
+    "id": "493832",
+    "tehsilId": "3647",
+    "name": "Jogimuar",
+    "nameHi": "Jogimuar"
+  },
+  {
+    "id": "493792",
+    "tehsilId": "3647",
+    "name": "Junapani",
+    "nameHi": "Junapani"
+  },
+  {
+    "id": "493786",
+    "tehsilId": "3647",
+    "name": "Kajra",
+    "nameHi": "Kajra"
+  },
+  {
+    "id": "493765",
+    "tehsilId": "3647",
+    "name": "Kankhedi",
+    "nameHi": "Kankhedi"
+  },
+  {
+    "id": "493733",
+    "tehsilId": "3647",
+    "name": "Kapoornala",
+    "nameHi": "Kapoornala"
+  },
+  {
+    "id": "493728",
+    "tehsilId": "3647",
+    "name": "Karadund",
+    "nameHi": "Karadund"
+  },
+  {
+    "id": "493741",
+    "tehsilId": "3647",
+    "name": "Karaghati",
+    "nameHi": "Karaghati"
+  },
+  {
+    "id": "493683",
+    "tehsilId": "3647",
+    "name": "Kararkheda",
+    "nameHi": "Kararkheda"
+  },
+  {
+    "id": "493822",
+    "tehsilId": "3647",
+    "name": "Kare Amrated",
+    "nameHi": "Kare Amrated"
+  },
+  {
+    "id": "493677",
+    "tehsilId": "3647",
+    "name": "Karer",
+    "nameHi": "Karer"
+  },
+  {
+    "id": "493804",
+    "tehsilId": "3647",
+    "name": "Karrapani",
+    "nameHi": "Karrapani"
+  },
+  {
+    "id": "493826",
+    "tehsilId": "3647",
+    "name": "Kathotiya",
+    "nameHi": "Kathotiya"
+  },
+  {
+    "id": "493701",
+    "tehsilId": "3647",
+    "name": "Keolari",
+    "nameHi": "Keolari"
+  },
+  {
+    "id": "493790",
+    "tehsilId": "3647",
+    "name": "Khadua",
+    "nameHi": "Khadua"
+  },
+  {
+    "id": "930395",
+    "tehsilId": "3647",
+    "name": "Khamarpur",
+    "nameHi": "खमारपुर"
+  },
+  {
+    "id": "938017",
+    "tehsilId": "3647",
+    "name": "Khamdoda",
+    "nameHi": "ख़मडोडा"
+  },
+  {
+    "id": "493784",
+    "tehsilId": "3647",
+    "name": "Khamra Jethu",
+    "nameHi": "Khamra Jethu"
+  },
+  {
+    "id": "493708",
+    "tehsilId": "3647",
+    "name": "Khamtra",
+    "nameHi": "Khamtra"
+  },
+  {
+    "id": "493678",
+    "tehsilId": "3647",
+    "name": "Khanchari",
+    "nameHi": "Khanchari"
+  },
+  {
+    "id": "493753",
+    "tehsilId": "3647",
+    "name": "Khapa Khurd",
+    "nameHi": "Khapa Khurd"
+  },
+  {
+    "id": "493702",
+    "tehsilId": "3647",
+    "name": "Khapa Sani",
+    "nameHi": "Khapa Sani"
+  },
+  {
+    "id": "493688",
+    "tehsilId": "3647",
+    "name": "Kheri Regadhana",
+    "nameHi": "Kheri Regadhana"
+  },
+  {
+    "id": "493855",
+    "tehsilId": "3647",
+    "name": "Khireti Mal",
+    "nameHi": "Khireti Mal"
+  },
+  {
+    "id": "493856",
+    "tehsilId": "3647",
+    "name": "Khiret Ryt.",
+    "nameHi": "Khiret Ryt."
+  },
+  {
+    "id": "493857",
+    "tehsilId": "3647",
+    "name": "Khulsan",
+    "nameHi": "Khulsan"
+  },
+  {
+    "id": "493745",
+    "tehsilId": "3647",
+    "name": "Khuna Jhiri",
+    "nameHi": "Khuna Jhiri"
+  },
+  {
+    "id": "493690",
+    "tehsilId": "3647",
+    "name": "Khuniya",
+    "nameHi": "Khuniya"
+  },
+  {
+    "id": "493770",
+    "tehsilId": "3647",
+    "name": "Khutti Alias Kua",
+    "nameHi": "Khutti Alias Kua"
+  },
+  {
+    "id": "493738",
+    "tehsilId": "3647",
+    "name": "Kiraimau",
+    "nameHi": "Kiraimau"
+  },
+  {
+    "id": "939155",
+    "tehsilId": "3647",
+    "name": "Kohapani",
+    "nameHi": "कोहपानी"
+  },
+  {
+    "id": "493681",
+    "tehsilId": "3647",
+    "name": "Kohpani",
+    "nameHi": "Kohpani"
+  },
+  {
+    "id": "493721",
+    "tehsilId": "3647",
+    "name": "Koshmi",
+    "nameHi": "Koshmi"
+  },
+  {
+    "id": "493839",
+    "tehsilId": "3647",
+    "name": "Kumdi",
+    "nameHi": "Kumdi"
+  },
+  {
+    "id": "938030",
+    "tehsilId": "3647",
+    "name": "Kumhdi Kheda",
+    "nameHi": "कुम्हडि खेड़ा"
+  },
+  {
+    "id": "493781",
+    "tehsilId": "3647",
+    "name": "Kundali",
+    "nameHi": "Kundali"
+  },
+  {
+    "id": "493699",
+    "tehsilId": "3647",
+    "name": "Kurangla",
+    "nameHi": "Kurangla"
+  },
+  {
+    "id": "493759",
+    "tehsilId": "3647",
+    "name": "Kursidhana",
+    "nameHi": "Kursidhana"
+  },
+  {
+    "id": "493787",
+    "tehsilId": "3647",
+    "name": "Lahgadua",
+    "nameHi": "Lahgadua"
+  },
+  {
+    "id": "493854",
+    "tehsilId": "3647",
+    "name": "Lakda",
+    "nameHi": "Lakda"
+  },
+  {
+    "id": "493794",
+    "tehsilId": "3647",
+    "name": "Linga",
+    "nameHi": "Linga"
+  },
+  {
+    "id": "493837",
+    "tehsilId": "3647",
+    "name": "Lotiya",
+    "nameHi": "Lotiya"
+  },
+  {
+    "id": "938019",
+    "tehsilId": "3647",
+    "name": "luka dhana",
+    "nameHi": "लुका ढाना"
+  },
+  {
+    "id": "493674",
+    "tehsilId": "3647",
+    "name": "Mahuljhir",
+    "nameHi": "Mahuljhir"
+  },
+  {
+    "id": "493715",
+    "tehsilId": "3647",
+    "name": "Makarkund",
+    "nameHi": "Makarkund"
+  },
+  {
+    "id": "493675",
+    "tehsilId": "3647",
+    "name": "Manakwada",
+    "nameHi": "Manakwada"
+  },
+  {
+    "id": "493707",
+    "tehsilId": "3647",
+    "name": "Manegaon",
+    "nameHi": "Manegaon"
+  },
+  {
+    "id": "493785",
+    "tehsilId": "3647",
+    "name": "Mankadei",
+    "nameHi": "Mankadei"
+  },
+  {
+    "id": "493842",
+    "tehsilId": "3647",
+    "name": "Mankadevri",
+    "nameHi": "Mankadevri"
+  },
+  {
+    "id": "493764",
+    "tehsilId": "3647",
+    "name": "Markadhana",
+    "nameHi": "Markadhana"
+  },
+  {
+    "id": "938029",
+    "tehsilId": "3647",
+    "name": "Marka kheda",
+    "nameHi": "मरका खेड़ा"
+  },
+  {
+    "id": "493698",
+    "tehsilId": "3647",
+    "name": "Mirakota",
+    "nameHi": "Mirakota"
+  },
+  {
+    "id": "493831",
+    "tehsilId": "3647",
+    "name": "Moar Kalan",
+    "nameHi": "Moar Kalan"
+  },
+  {
+    "id": "493849",
+    "tehsilId": "3647",
+    "name": "Mohlimata Mal",
+    "nameHi": "Mohlimata Mal"
+  },
+  {
+    "id": "493848",
+    "tehsilId": "3647",
+    "name": "Mohlimata Rayatwari",
+    "nameHi": "Mohlimata Rayatwari"
+  },
+  {
+    "id": "493834",
+    "tehsilId": "3647",
+    "name": "Mordhana",
+    "nameHi": "Mordhana"
+  },
+  {
+    "id": "493749",
+    "tehsilId": "3647",
+    "name": "Mugaria",
+    "nameHi": "Mugaria"
+  },
+  {
+    "id": "493761",
+    "tehsilId": "3647",
+    "name": "Mugasiya",
+    "nameHi": "Mugasiya"
+  },
+  {
+    "id": "493767",
+    "tehsilId": "3647",
+    "name": "Muttor",
+    "nameHi": "Muttor"
+  },
+  {
+    "id": "493841",
+    "tehsilId": "3647",
+    "name": "Nagri",
+    "nameHi": "Nagri"
+  },
+  {
+    "id": "493739",
+    "tehsilId": "3647",
+    "name": "Nawalgaon",
+    "nameHi": "Nawalgaon"
+  },
+  {
+    "id": "493686",
+    "tehsilId": "3647",
+    "name": "Nazarpur Kamthi",
+    "nameHi": "Nazarpur Kamthi"
+  },
+  {
+    "id": "493757",
+    "tehsilId": "3647",
+    "name": "Nishan",
+    "nameHi": "Nishan"
+  },
+  {
+    "id": "938023",
+    "tehsilId": "3647",
+    "name": "Nouri Tola",
+    "nameHi": "नौरी टोला"
+  },
+  {
+    "id": "493805",
+    "tehsilId": "3647",
+    "name": "Palanigel Dubba",
+    "nameHi": "Palanigel Dubba"
+  },
+  {
+    "id": "493816",
+    "tehsilId": "3647",
+    "name": "Palani Sani",
+    "nameHi": "Palani Sani"
+  },
+  {
+    "id": "493791",
+    "tehsilId": "3647",
+    "name": "Pandupipariya",
+    "nameHi": "Pandupipariya"
+  },
+  {
+    "id": "493680",
+    "tehsilId": "3647",
+    "name": "Panjora",
+    "nameHi": "Panjora"
+  },
+  {
+    "id": "493695",
+    "tehsilId": "3647",
+    "name": "Pathai",
+    "nameHi": "Pathai"
+  },
+  {
+    "id": "493696",
+    "tehsilId": "3647",
+    "name": "Paudi Kheda (Viran)",
+    "nameHi": "Paudi Kheda (Viran)"
+  },
+  {
+    "id": "493709",
+    "tehsilId": "3647",
+    "name": "Paundi",
+    "nameHi": "Paundi"
+  },
+  {
+    "id": "938020",
+    "tehsilId": "3647",
+    "name": "PhansiDhana",
+    "nameHi": "फॉँसीढाना"
+  },
+  {
+    "id": "493717",
+    "tehsilId": "3647",
+    "name": "Pindrai",
+    "nameHi": "Pindrai"
+  },
+  {
+    "id": "493712",
+    "tehsilId": "3647",
+    "name": "Pindrai Khurd",
+    "nameHi": "Pindrai Khurd"
+  },
+  {
+    "id": "938031",
+    "tehsilId": "3647",
+    "name": "Pipardhar",
+    "nameHi": "पिपरधार"
+  },
+  {
+    "id": "493731",
+    "tehsilId": "3647",
+    "name": "Pipariya",
+    "nameHi": "Pipariya"
+  },
+  {
+    "id": "493704",
+    "tehsilId": "3647",
+    "name": "Pipariya Sani",
+    "nameHi": "Pipariya Sani"
+  },
+  {
+    "id": "493743",
+    "tehsilId": "3647",
+    "name": "Piper Jhela",
+    "nameHi": "Piper Jhela"
+  },
+  {
+    "id": "493742",
+    "tehsilId": "3647",
+    "name": "Piperpani",
+    "nameHi": "Piperpani"
+  },
+  {
+    "id": "493843",
+    "tehsilId": "3647",
+    "name": "Pitlimal",
+    "nameHi": "Pitlimal"
+  },
+  {
+    "id": "493844",
+    "tehsilId": "3647",
+    "name": "Pitli Rayatwari",
+    "nameHi": "Pitli Rayatwari"
+  },
+  {
+    "id": "493751",
+    "tehsilId": "3647",
+    "name": "Pratapgarh Badla",
+    "nameHi": "Pratapgarh Badla"
+  },
+  {
+    "id": "493718",
+    "tehsilId": "3647",
+    "name": "Purtala",
+    "nameHi": "Purtala"
+  },
+  {
+    "id": "493676",
+    "tehsilId": "3647",
+    "name": "Purtla",
+    "nameHi": "Purtla"
+  },
+  {
+    "id": "493744",
+    "tehsilId": "3647",
+    "name": "Purvara Ghoghari",
+    "nameHi": "पूरवराघोघरी"
+  },
+  {
+    "id": "493685",
+    "tehsilId": "3647",
+    "name": "Raini Kheda",
+    "nameHi": "Raini Kheda"
+  },
+  {
+    "id": "938026",
+    "tehsilId": "3647",
+    "name": "Raj Dhana",
+    "nameHi": "राज ढाना"
+  },
+  {
+    "id": "493732",
+    "tehsilId": "3647",
+    "name": "Rajola",
+    "nameHi": "Rajola"
+  },
+  {
+    "id": "493778",
+    "tehsilId": "3647",
+    "name": "Rajthari",
+    "nameHi": "Rajthari"
+  },
+  {
+    "id": "493859",
+    "tehsilId": "3647",
+    "name": "Richhgaon",
+    "nameHi": "Richhgaon"
+  },
+  {
+    "id": "493670",
+    "tehsilId": "3647",
+    "name": "Sabarvani",
+    "nameHi": "Sabarvani"
+  },
+  {
+    "id": "493671",
+    "tehsilId": "3647",
+    "name": "Sahawan",
+    "nameHi": "Sahawan"
+  },
+  {
+    "id": "493754",
+    "tehsilId": "3647",
+    "name": "Sahradhana",
+    "nameHi": "Sahradhana"
+  },
+  {
+    "id": "493783",
+    "tehsilId": "3647",
+    "name": "Sajkuhi",
+    "nameHi": "Sajkuhi"
+  },
+  {
+    "id": "493727",
+    "tehsilId": "3647",
+    "name": "Samardoh",
+    "nameHi": "Samardoh"
+  },
+  {
+    "id": "493803",
+    "tehsilId": "3647",
+    "name": "Satalba",
+    "nameHi": "Satalba"
+  },
+  {
+    "id": "938028",
+    "tehsilId": "3647",
+    "name": "Seeta Muaar",
+    "nameHi": "सीता मुआर"
+  },
+  {
+    "id": "493808",
+    "tehsilId": "3647",
+    "name": "Sehrapachgol Khamarpur",
+    "nameHi": "Sehrapachgol Khamarpur"
+  },
+  {
+    "id": "493755",
+    "tehsilId": "3647",
+    "name": "Shrijhot",
+    "nameHi": "Shrijhot"
+  },
+  {
+    "id": "493823",
+    "tehsilId": "3647",
+    "name": "Sidauli",
+    "nameHi": "Sidauli"
+  },
+  {
+    "id": "493719",
+    "tehsilId": "3647",
+    "name": "Singhodi",
+    "nameHi": "Singhodi"
+  },
+  {
+    "id": "493746",
+    "tehsilId": "3647",
+    "name": "Sitadongri",
+    "nameHi": "Sitadongri"
+  },
+  {
+    "id": "493860",
+    "tehsilId": "3647",
+    "name": "Sonpur",
+    "nameHi": "Sonpur"
+  },
+  {
+    "id": "493820",
+    "tehsilId": "3647",
+    "name": "Sukhabhand Harmau",
+    "nameHi": "Sukhabhand Harmau"
+  },
+  {
+    "id": "493812",
+    "tehsilId": "3647",
+    "name": "Supdongar",
+    "nameHi": "Supdongar"
+  },
+  {
+    "id": "493815",
+    "tehsilId": "3647",
+    "name": "Supdongari",
+    "nameHi": "Supdongari"
+  },
+  {
+    "id": "493811",
+    "tehsilId": "3647",
+    "name": "Supli",
+    "nameHi": "Supli"
+  },
+  {
+    "id": "493776",
+    "tehsilId": "3647",
+    "name": "Tamia",
+    "nameHi": "Tamia"
+  },
+  {
+    "id": "493672",
+    "tehsilId": "3647",
+    "name": "Tapervani",
+    "nameHi": "Tapervani"
+  },
+  {
+    "id": "493694",
+    "tehsilId": "3647",
+    "name": "Tekapar",
+    "nameHi": "Tekapar"
+  },
+  {
+    "id": "493829",
+    "tehsilId": "3647",
+    "name": "Umarbah",
+    "nameHi": "Umarbah"
+  },
+  {
+    "id": "938021",
+    "tehsilId": "3647",
+    "name": "Umardol",
+    "nameHi": "उमरडोल"
+  },
+  {
+    "id": "493752",
+    "tehsilId": "3647",
+    "name": "Umariya",
+    "nameHi": "Umariya"
+  },
+  {
+    "id": "493682",
+    "tehsilId": "3647",
+    "name": "Vasanghati",
+    "nameHi": "Vasanghati"
+  },
+  {
+    "id": "494787",
+    "tehsilId": "3653",
+    "name": "Ambajhiri Ryt.",
+    "nameHi": "Ambajhiri Ryt."
+  },
+  {
+    "id": "494865",
+    "tehsilId": "3653",
+    "name": "Aptara",
+    "nameHi": "Aptara"
+  },
+  {
+    "id": "494837",
+    "tehsilId": "3653",
+    "name": "Baranga Khurd",
+    "nameHi": "Baranga Khurd"
+  },
+  {
+    "id": "494849",
+    "tehsilId": "3653",
+    "name": "Bhawada",
+    "nameHi": "Bhawada"
+  },
+  {
+    "id": "494804",
+    "tehsilId": "3653",
+    "name": "Bhooli",
+    "nameHi": "Bhooli"
+  },
+  {
+    "id": "494832",
+    "tehsilId": "3653",
+    "name": "Bichhiya Ghati",
+    "nameHi": "Bichhiya Ghati"
+  },
+  {
+    "id": "494841",
+    "tehsilId": "3653",
+    "name": "Bijagora",
+    "nameHi": "Bijagora"
+  },
+  {
+    "id": "494813",
+    "tehsilId": "3653",
+    "name": "Bijakwada",
+    "nameHi": "Bijakwada"
+  },
+  {
+    "id": "494818",
+    "tehsilId": "3653",
+    "name": "Bijori Gumai",
+    "nameHi": "Bijori Gumai"
+  },
+  {
+    "id": "494779",
+    "tehsilId": "3653",
+    "name": "Bijori Khurd Marram",
+    "nameHi": "Bijori Khurd Marram"
+  },
+  {
+    "id": "494800",
+    "tehsilId": "3653",
+    "name": "Chandameta Kalan",
+    "nameHi": "Chandameta Kalan"
+  },
+  {
+    "id": "494810",
+    "tehsilId": "3653",
+    "name": "Chandametta Ryt.Wari",
+    "nameHi": "Chandametta Ryt.Wari"
+  },
+  {
+    "id": "494854",
+    "tehsilId": "3653",
+    "name": "Chargaon",
+    "nameHi": "Chargaon"
+  },
+  {
+    "id": "494826",
+    "tehsilId": "3653",
+    "name": "Chhabdi Kalan",
+    "nameHi": "Chhabdi Kalan"
+  },
+  {
+    "id": "494822",
+    "tehsilId": "3653",
+    "name": "Chhabdi Khurd",
+    "nameHi": "Chhabdi Khurd"
+  },
+  {
+    "id": "494877",
+    "tehsilId": "3653",
+    "name": "Chopan Tekri",
+    "nameHi": "Chopan Tekri"
+  },
+  {
+    "id": "494788",
+    "tehsilId": "3653",
+    "name": "Dabak",
+    "nameHi": "Dabak"
+  },
+  {
+    "id": "494852",
+    "tehsilId": "3653",
+    "name": "Damua",
+    "nameHi": "Damua"
+  },
+  {
+    "id": "494827",
+    "tehsilId": "3653",
+    "name": "Damua Ryt.",
+    "nameHi": "Damua Ryt."
+  },
+  {
+    "id": "494843",
+    "tehsilId": "3653",
+    "name": "Dhabera",
+    "nameHi": "Dhabera"
+  },
+  {
+    "id": "494833",
+    "tehsilId": "3653",
+    "name": "Dholan Khapa",
+    "nameHi": "Dholan Khapa"
+  },
+  {
+    "id": "494860",
+    "tehsilId": "3653",
+    "name": "Domari",
+    "nameHi": "Domari"
+  },
+  {
+    "id": "494809",
+    "tehsilId": "3653",
+    "name": "Dongar Khapa Mal",
+    "nameHi": "Dongar Khapa Mal"
+  },
+  {
+    "id": "494808",
+    "tehsilId": "3653",
+    "name": "Dongar Khapa Ryt.Wari",
+    "nameHi": "Dongar Khapa Ryt.Wari"
+  },
+  {
+    "id": "494834",
+    "tehsilId": "3653",
+    "name": "Gaigohan",
+    "nameHi": "Gaigohan"
+  },
+  {
+    "id": "494817",
+    "tehsilId": "3653",
+    "name": "Gajandohe",
+    "nameHi": "Gajandohe"
+  },
+  {
+    "id": "494869",
+    "tehsilId": "3653",
+    "name": "Ghagar Talai",
+    "nameHi": "Ghagar Talai"
+  },
+  {
+    "id": "494829",
+    "tehsilId": "3653",
+    "name": "Gorpani",
+    "nameHi": "Gorpani"
+  },
+  {
+    "id": "494831",
+    "tehsilId": "3653",
+    "name": "Gorpani Ryt.",
+    "nameHi": "Gorpani Ryt."
+  },
+  {
+    "id": "494805",
+    "tehsilId": "3653",
+    "name": "Gularkhapa Mal",
+    "nameHi": "Gularkhapa Mal"
+  },
+  {
+    "id": "494806",
+    "tehsilId": "3653",
+    "name": "Gularkhapa Ryt.",
+    "nameHi": "Gularkhapa Ryt."
+  },
+  {
+    "id": "494820",
+    "tehsilId": "3653",
+    "name": "Gulba",
+    "nameHi": "Gulba"
+  },
+  {
+    "id": "494874",
+    "tehsilId": "3653",
+    "name": "Harna Khedi",
+    "nameHi": "Harna Khedi"
+  },
+  {
+    "id": "494797",
+    "tehsilId": "3653",
+    "name": "Heerawadi",
+    "nameHi": "Heerawadi"
+  },
+  {
+    "id": "494793",
+    "tehsilId": "3653",
+    "name": "Itawa",
+    "nameHi": "Itawa"
+  },
+  {
+    "id": "494875",
+    "tehsilId": "3653",
+    "name": "Jaithari",
+    "nameHi": "Jaithari"
+  },
+  {
+    "id": "494796",
+    "tehsilId": "3653",
+    "name": "Jamtara",
+    "nameHi": "Jamtara"
+  },
+  {
+    "id": "494830",
+    "tehsilId": "3653",
+    "name": "Jamunia Jethu",
+    "nameHi": "Jamunia Jethu"
+  },
+  {
+    "id": "494857",
+    "tehsilId": "3653",
+    "name": "Jhanki",
+    "nameHi": "Jhanki"
+  },
+  {
+    "id": "494812",
+    "tehsilId": "3653",
+    "name": "Kachram",
+    "nameHi": "Kachram"
+  },
+  {
+    "id": "494861",
+    "tehsilId": "3653",
+    "name": "Kanhargaon",
+    "nameHi": "Kanhargaon"
+  },
+  {
+    "id": "494795",
+    "tehsilId": "3653",
+    "name": "Kara Bohe",
+    "nameHi": "Kara Bohe"
+  },
+  {
+    "id": "494867",
+    "tehsilId": "3653",
+    "name": "Karla Khurd",
+    "nameHi": "Karla Khurd"
+  },
+  {
+    "id": "494801",
+    "tehsilId": "3653",
+    "name": "Khajari Antu",
+    "nameHi": "Khajari Antu"
+  },
+  {
+    "id": "494850",
+    "tehsilId": "3653",
+    "name": "Khanswada",
+    "nameHi": "Khanswada"
+  },
+  {
+    "id": "494781",
+    "tehsilId": "3653",
+    "name": "Khara Pindari Alis Chhabad",
+    "nameHi": "Khara Pindari Alis Chhabad"
+  },
+  {
+    "id": "494780",
+    "tehsilId": "3653",
+    "name": "Khara Pindrai (Bijari Ryt.)",
+    "nameHi": "Khara Pindrai (Bijari Ryt.)"
+  },
+  {
+    "id": "494790",
+    "tehsilId": "3653",
+    "name": "Khukariya Malagujar",
+    "nameHi": "Khukariya Malagujar"
+  },
+  {
+    "id": "494791",
+    "tehsilId": "3653",
+    "name": "Khukariya Ryt.",
+    "nameHi": "Khukariya Ryt."
+  },
+  {
+    "id": "494819",
+    "tehsilId": "3653",
+    "name": "Kosmi",
+    "nameHi": "Kosmi"
+  },
+  {
+    "id": "494778",
+    "tehsilId": "3653",
+    "name": "Kothar",
+    "nameHi": "Kothar"
+  },
+  {
+    "id": "494846",
+    "tehsilId": "3653",
+    "name": "Kundali Kalan",
+    "nameHi": "Kundali Kalan"
+  },
+  {
+    "id": "494848",
+    "tehsilId": "3653",
+    "name": "Kundali Khurd",
+    "nameHi": "Kundali Khurd"
+  },
+  {
+    "id": "494868",
+    "tehsilId": "3653",
+    "name": "Mal Pipariya",
+    "nameHi": "Mal Pipariya"
+  },
+  {
+    "id": "494855",
+    "tehsilId": "3653",
+    "name": "Mandai Mal",
+    "nameHi": "Mandai Mal"
+  },
+  {
+    "id": "494856",
+    "tehsilId": "3653",
+    "name": "Mandai Ryt.",
+    "nameHi": "Mandai Ryt."
+  },
+  {
+    "id": "494845",
+    "tehsilId": "3653",
+    "name": "Mania Khapa",
+    "nameHi": "Mania Khapa"
+  },
+  {
+    "id": "494858",
+    "tehsilId": "3653",
+    "name": "Mankadei Kalan",
+    "nameHi": "Mankadei Kalan"
+  },
+  {
+    "id": "494847",
+    "tehsilId": "3653",
+    "name": "Mankadei Khurd",
+    "nameHi": "Mankadei Khurd"
+  },
+  {
+    "id": "494828",
+    "tehsilId": "3653",
+    "name": "Mankadei Ryt.",
+    "nameHi": "Mankadei Ryt."
+  },
+  {
+    "id": "494840",
+    "tehsilId": "3653",
+    "name": "Marai",
+    "nameHi": "Marai"
+  },
+  {
+    "id": "494836",
+    "tehsilId": "3653",
+    "name": "Masool",
+    "nameHi": "Masool"
+  },
+  {
+    "id": "494789",
+    "tehsilId": "3653",
+    "name": "Mendaki",
+    "nameHi": "Mendaki"
+  },
+  {
+    "id": "494784",
+    "tehsilId": "3653",
+    "name": "Mendhamal Khapa",
+    "nameHi": "Mendhamal Khapa"
+  },
+  {
+    "id": "494799",
+    "tehsilId": "3653",
+    "name": "More Dongri Kalan",
+    "nameHi": "More Dongri Kalan"
+  },
+  {
+    "id": "494798",
+    "tehsilId": "3653",
+    "name": "More Dongri Khurd",
+    "nameHi": "More Dongri Khurd"
+  },
+  {
+    "id": "494842",
+    "tehsilId": "3653",
+    "name": "Mothar",
+    "nameHi": "Mothar"
+  },
+  {
+    "id": "494814",
+    "tehsilId": "3653",
+    "name": "Moyari",
+    "nameHi": "Moyari"
+  },
+  {
+    "id": "494863",
+    "tehsilId": "3653",
+    "name": "Mujawar Pashchim Ryt.",
+    "nameHi": "Mujawar Pashchim Ryt."
+  },
+  {
+    "id": "494864",
+    "tehsilId": "3653",
+    "name": "Mujawar Purwee Ryt.",
+    "nameHi": "Mujawar Purwee Ryt."
+  },
+  {
+    "id": "494838",
+    "tehsilId": "3653",
+    "name": "Munga",
+    "nameHi": "Munga"
+  },
+  {
+    "id": "494871",
+    "tehsilId": "3653",
+    "name": "Musadei",
+    "nameHi": "Musadei"
+  },
+  {
+    "id": "494816",
+    "tehsilId": "3653",
+    "name": "Nagalwadi",
+    "nameHi": "Nagalwadi"
+  },
+  {
+    "id": "494807",
+    "tehsilId": "3653",
+    "name": "Nemkuhi",
+    "nameHi": "Nemkuhi"
+  },
+  {
+    "id": "494802",
+    "tehsilId": "3653",
+    "name": "Pachdhar",
+    "nameHi": "Pachdhar"
+  },
+  {
+    "id": "494851",
+    "tehsilId": "3653",
+    "name": "Paili",
+    "nameHi": "Paili"
+  },
+  {
+    "id": "494873",
+    "tehsilId": "3653",
+    "name": "Parsoli",
+    "nameHi": "Parsoli"
+  },
+  {
+    "id": "494824",
+    "tehsilId": "3653",
+    "name": "Patha",
+    "nameHi": "Patha"
+  },
+  {
+    "id": "494878",
+    "tehsilId": "3653",
+    "name": "Pathakheda",
+    "nameHi": "Pathakheda"
+  },
+  {
+    "id": "494786",
+    "tehsilId": "3653",
+    "name": "Pathar Punji",
+    "nameHi": "Pathar Punji"
+  },
+  {
+    "id": "494859",
+    "tehsilId": "3653",
+    "name": "Patpada",
+    "nameHi": "Patpada"
+  },
+  {
+    "id": "494872",
+    "tehsilId": "3653",
+    "name": "Pura",
+    "nameHi": "Pura"
+  },
+  {
+    "id": "494821",
+    "tehsilId": "3653",
+    "name": "Ridhora Mal",
+    "nameHi": "Ridhora Mal"
+  },
+  {
+    "id": "494823",
+    "tehsilId": "3653",
+    "name": "Ridhora Ryt.",
+    "nameHi": "Ridhora Ryt."
+  },
+  {
+    "id": "494785",
+    "tehsilId": "3653",
+    "name": "Sajwah",
+    "nameHi": "Sajwah"
+  },
+  {
+    "id": "494844",
+    "tehsilId": "3653",
+    "name": "Saliwada",
+    "nameHi": "Saliwada"
+  },
+  {
+    "id": "494835",
+    "tehsilId": "3653",
+    "name": "Satnoor",
+    "nameHi": "Satnoor"
+  },
+  {
+    "id": "494792",
+    "tehsilId": "3653",
+    "name": "Setparas",
+    "nameHi": "Setparas"
+  },
+  {
+    "id": "494815",
+    "tehsilId": "3653",
+    "name": "Siladehi",
+    "nameHi": "Siladehi"
+  },
+  {
+    "id": "494782",
+    "tehsilId": "3653",
+    "name": "Sindarai Guraiyathar",
+    "nameHi": "Sindarai Guraiyathar"
+  },
+  {
+    "id": "494783",
+    "tehsilId": "3653",
+    "name": "Sindarai Ryt.",
+    "nameHi": "Sindarai Ryt."
+  },
+  {
+    "id": "494839",
+    "tehsilId": "3653",
+    "name": "Siregaon Kalan",
+    "nameHi": "Siregaon Kalan"
+  },
+  {
+    "id": "494825",
+    "tehsilId": "3653",
+    "name": "Sonapipari",
+    "nameHi": "Sonapipari"
+  },
+  {
+    "id": "494866",
+    "tehsilId": "3653",
+    "name": "Talpipariya",
+    "nameHi": "Talpipariya"
+  },
+  {
+    "id": "494794",
+    "tehsilId": "3653",
+    "name": "Tandi Ryt.",
+    "nameHi": "Tandi Ryt."
+  },
+  {
+    "id": "494803",
+    "tehsilId": "3653",
+    "name": "Thawari Bapu",
+    "nameHi": "Thawari Bapu"
+  },
+  {
+    "id": "494870",
+    "tehsilId": "3653",
+    "name": "Tigaee",
+    "nameHi": "Tigaee"
+  },
+  {
+    "id": "494862",
+    "tehsilId": "3653",
+    "name": "Tighara",
+    "nameHi": "Tighara"
+  },
+  {
+    "id": "494853",
+    "tehsilId": "3653",
+    "name": "Tinsai",
+    "nameHi": "Tinsai"
+  },
+  {
+    "id": "494876",
+    "tehsilId": "3653",
+    "name": "Umaria Ojhi",
+    "nameHi": "Umaria Ojhi"
+  },
+  {
+    "id": "494811",
+    "tehsilId": "3653",
+    "name": "Umreth",
+    "nameHi": "Umreth"
+  }
+]
