@@ -1,281 +1,241 @@
 /**
  * api/mandi.js
- * Vercel Serverless Function for Krishi Sahayak Mandi Bhav (AGMARKNET / data.gov.in)
- * 
+ * Vercel Serverless Function — Krishi Sahayak Mandi Bhav (AGMARKNET / data.gov.in)
+ *
  * Target: Madhya Pradesh, India
- * Official Resource: 9ef84268-d588-465a-a308-a864a43d0070
- * Security: Server-side API key handling (never exposed to frontend)
- * Caching: Multi-tier memory cache + /tmp disk cache + Vercel Edge Cache-Control headers
+ * Official Resource ID: 9ef84268-d588-465a-a308-a864a43d0070
+ * Security: API key is server-side only — never exposed to frontend
+ * Caching: In-memory + /tmp disk cache (survives Vercel container warm restarts)
+ *
+ * Uses Node.js https module instead of global fetch() to avoid Vercel/undici
+ * IPv6-NAT64 resolution issues with api.data.gov.in government servers.
  */
 
+import https from 'https';
 import fs from 'fs';
 import path from 'path';
 import os from 'os';
 
-// Official data.gov.in Agmarknet Resource ID
+// Official AGMARKNET resource ID
 const RESOURCE_ID = '9ef84268-d588-465a-a308-a864a43d0070';
 
-// Server-side API key (never sent to the frontend)
-const DEFAULT_API_KEY = process.env.DATA_GOV_API_KEY || '579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b';
+// Server-side API key — read from Vercel environment variable
+// Never hardcode a real key here; the fallback is data.gov.in's public demo key
+const API_KEY = process.env.DATA_GOV_API_KEY || '579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b';
 
-// Cache configuration
-const CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutes fresh cache
+// Cache TTL: 30 minutes fresh, stale reads still served with notice
+const CACHE_TTL_MS = 30 * 60 * 1000;
 
-// In-memory cache across serverless warm invocations
-const mandiMemoryCache = new Map();
+// In-memory cache (survives warm invocations within the same container)
+const memoryCache = new Map();
 
-// In-flight request deduplication map
-const inFlightRequests = new Map();
+// In-flight deduplication — prevent two simultaneous identical requests
+const inFlight = new Map();
 
-// Global request throttler: Minimum gap of 600ms between requests to data.gov.in
-let lastApiRequestTime = 0;
-const MIN_REQUEST_INTERVAL_MS = 600;
+// /tmp disk cache — survives container restarts within the same Vercel instance
+const TMP_DIR = path.join(os.tmpdir(), 'krishi_mandi_v2');
 
-// /tmp persistent cache directory for serverless container lifecycle
-const TMP_CACHE_DIR = path.join(os.tmpdir(), 'krishi_mandi_cache');
-
-function initTmpCache() {
+function initTmpDir() {
   try {
-    if (!fs.existsSync(TMP_CACHE_DIR)) {
-      fs.mkdirSync(TMP_CACHE_DIR, { recursive: true });
-    }
-  } catch (e) {
-    // Non-fatal if /tmp is restricted
-  }
+    if (!fs.existsSync(TMP_DIR)) fs.mkdirSync(TMP_DIR, { recursive: true });
+  } catch (_) {}
 }
-initTmpCache();
+initTmpDir();
 
-function getFromDiskCache(cacheKey) {
+function tmpFilePath(cacheKey) {
+  return path.join(TMP_DIR, cacheKey.replace(/[^a-zA-Z0-9_-]/g, '_') + '.json');
+}
+
+function readTmpCache(cacheKey) {
   try {
-    const filename = `${cacheKey.replace(/[^a-zA-Z0-9_-]/g, '_')}.json`;
-    const filepath = path.join(TMP_CACHE_DIR, filename);
-    if (fs.existsSync(filepath)) {
-      const data = JSON.parse(fs.readFileSync(filepath, 'utf8'));
-      if (data && data.payload) {
-        return data;
-      }
-    }
-  } catch (e) {}
+    const fp = tmpFilePath(cacheKey);
+    if (!fs.existsSync(fp)) return null;
+    const raw = fs.readFileSync(fp, 'utf8');
+    const entry = JSON.parse(raw);
+    if (entry && entry.payload) return entry;
+  } catch (_) {}
   return null;
 }
 
-function saveToDiskCache(cacheKey, payload) {
+function writeTmpCache(cacheKey, payload) {
   try {
-    const filename = `${cacheKey.replace(/[^a-zA-Z0-9_-]/g, '_')}.json`;
-    const filepath = path.join(TMP_CACHE_DIR, filename);
-    fs.writeFileSync(filepath, JSON.stringify({
-      timestamp: Date.now(),
-      payload
-    }), 'utf8');
-  } catch (e) {}
-}
-
-function throttleApiRequest() {
-  const now = Date.now();
-  const timeSinceLast = now - lastApiRequestTime;
-  if (timeSinceLast < MIN_REQUEST_INTERVAL_MS) {
-    const delay = MIN_REQUEST_INTERVAL_MS - timeSinceLast;
-    lastApiRequestTime = now + delay;
-    return new Promise(resolve => setTimeout(resolve, delay));
-  }
-  lastApiRequestTime = now;
-  return Promise.resolve();
+    fs.writeFileSync(tmpFilePath(cacheKey), JSON.stringify({ timestamp: Date.now(), payload }), 'utf8');
+  } catch (_) {}
 }
 
 /**
- * Fetch a single chunk of up to 10 records from api.data.gov.in
+ * HTTP GET via Node.js https module with timeout.
+ * Avoids Vercel/undici IPv6-NAT64 issues with api.data.gov.in.
  */
-async function fetchAgmarknetChunk({ apiKey, district, market, commodity, offset = 0, limit = 10 }) {
-  await throttleApiRequest();
+function httpsGet(url, timeoutMs = 12000) {
+  return new Promise((resolve, reject) => {
+    const req = https.get(url, { timeout: timeoutMs }, (res) => {
+      let body = '';
+      res.on('data', chunk => { body += chunk; });
+      res.on('end', () => {
+        resolve({ statusCode: res.statusCode, body });
+      });
+    });
+    req.on('timeout', () => {
+      req.destroy();
+      const err = new Error('Request to api.data.gov.in timed out after ' + timeoutMs + 'ms');
+      err.isTimeout = true;
+      reject(err);
+    });
+    req.on('error', (err) => {
+      reject(err);
+    });
+  });
+}
 
-  const queryParams = [
-    `api-key=${encodeURIComponent(apiKey)}`,
+/**
+ * Fetch a single page of Agmarknet records (up to 10)
+ * Returns: { statusCode, data } on success, { statusCode, isRateLimit, error } on failure
+ */
+async function fetchPage({ district, market, commodity, offset = 0, limit = 10 }) {
+  const parts = [
+    'api-key=' + encodeURIComponent(API_KEY),
     'format=json',
     'filters%5Bstate%5D=Madhya+Pradesh',
-    `offset=${offset}`,
-    `limit=${limit}`
+    'offset=' + offset,
+    'limit=' + limit
   ];
 
   if (district && district.trim()) {
-    queryParams.push(`filters%5Bdistrict%5D=${encodeURIComponent(district.trim())}`);
+    parts.push('filters%5Bdistrict%5D=' + encodeURIComponent(district.trim()));
   }
-  if (market && market.trim() && market !== 'ALL') {
-    queryParams.push(`filters%5Bmarket%5D=${encodeURIComponent(market.trim())}`);
+  if (market && market.trim() && market.trim() !== 'ALL') {
+    parts.push('filters%5Bmarket%5D=' + encodeURIComponent(market.trim()));
   }
   if (commodity && commodity.trim()) {
-    queryParams.push(`filters%5Bcommodity%5D=${encodeURIComponent(commodity.trim())}`);
+    parts.push('filters%5Bcommodity%5D=' + encodeURIComponent(commodity.trim()));
   }
 
-  const endpoint = `https://api.data.gov.in/resource/${RESOURCE_ID}?${queryParams.join('&')}`;
+  const url = 'https://api.data.gov.in/resource/' + RESOURCE_ID + '?' + parts.join('&');
 
-  const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 10000);
-
+  let statusCode, body;
   try {
-    const response = await fetch(endpoint, {
-      method: 'GET',
-      headers: {
-        'Accept': 'application/json',
-        'User-Agent': 'KrishiSahayak-MP/1.0 (+https://krishi-sahayak.org)'
-      },
-      signal: controller.signal
-    });
-
-    clearTimeout(timeoutId);
-
-    const isRateLimit = response.status === 429;
-    const text = await response.text();
-
-    let parsed;
-    try {
-      parsed = JSON.parse(text);
-    } catch (parseErr) {
-      return {
-        statusCode: response.status,
-        error: 'सरकारी सर्वर से अमान्य उत्तर प्राप्त हुआ (' + text.slice(0, 100) + ')'
-      };
-    }
-
-    const payloadRateLimit = isRateLimit ||
-      (parsed.status && String(parsed.status).includes('RATE_LIMIT')) ||
-      (parsed.message && String(parsed.message).toLowerCase().includes('rate limit')) ||
-      (parsed.error && String(parsed.error).toLowerCase().includes('rate limit'));
-
-    if (payloadRateLimit) {
-      return {
-        statusCode: 429,
-        isRateLimit: true,
-        error: 'data.gov.in पर अनुरोध सीमा (Rate Limit) पूरी हो गई है।'
-      };
-    }
-
-    if (response.ok) {
-      return { statusCode: response.status, data: parsed };
-    } else {
-      return {
-        statusCode: response.status,
-        error: parsed.message || parsed.error || `HTTP ${response.status}`,
-        data: parsed
-      };
-    }
-  } catch (err) {
-    clearTimeout(timeoutId);
-    if (err.name === 'AbortError') {
-      const timeoutErr = new Error('सरकारी सर्वर (data.gov.in) से संपर्क समय-सीमा समाप्त (Timeout)');
-      timeoutErr.isTimeout = true;
-      throw timeoutErr;
-    }
-    throw err;
+    const result = await httpsGet(url, 12000);
+    statusCode = result.statusCode;
+    body = result.body;
+  } catch (netErr) {
+    throw netErr; // Caller handles: network/timeout
   }
+
+  let parsed;
+  try {
+    parsed = JSON.parse(body);
+  } catch (_) {
+    return {
+      statusCode,
+      error: 'सरकारी सर्वर से अमान्य उत्तर (JSON parse failed): ' + body.slice(0, 120)
+    };
+  }
+
+  // Detect rate limit: HTTP 429 or in payload
+  const isRateLimit =
+    statusCode === 429 ||
+    (parsed.status && String(parsed.status).includes('RATE_LIMIT')) ||
+    (parsed.message && String(parsed.message).toLowerCase().includes('rate limit')) ||
+    (parsed.error && String(parsed.error).toLowerCase().includes('rate limit'));
+
+  if (isRateLimit) {
+    return { statusCode: 429, isRateLimit: true, error: 'data.gov.in पर अनुरोध सीमा (Rate Limit) पूरी हो गई है।' };
+  }
+
+  if (statusCode >= 200 && statusCode < 300) {
+    return { statusCode, data: parsed };
+  }
+
+  return {
+    statusCode,
+    error: (parsed.message || parsed.error || 'HTTP ' + statusCode)
+  };
 }
 
 /**
- * Fetch Mandi records with deduplication, multi-tier caching and rate-limit protection
+ * Core fetch: multi-tier cache + live fetch + pagination
  */
-async function fetchMandiRecordsCore({ apiKey = DEFAULT_API_KEY, district, market, commodity, limit = 50, force = false }) {
-  const activeKey = apiKey || DEFAULT_API_KEY;
-  const normDist = district ? district.trim() : 'ALL';
-  const cacheKey = `${normDist}|${market || 'ALL'}|${commodity || 'ALL'}`;
+async function fetchCore({ district, market, commodity, limit = 50, force = false }) {
+  const normDist = (district || '').trim() || 'ALL';
+  const cacheKey = normDist + '|' + (market || 'ALL') + '|' + (commodity || 'ALL');
   const now = Date.now();
 
-  // 1. Check in-memory cache
-  let cached = mandiMemoryCache.get(cacheKey);
+  // 1. Memory cache
+  let cached = memoryCache.get(cacheKey);
 
-  // 2. Check /tmp disk cache if not in memory
+  // 2. Disk cache fallback
   if (!cached) {
-    cached = getFromDiskCache(cacheKey);
-    if (cached) {
-      mandiMemoryCache.set(cacheKey, cached);
+    const disk = readTmpCache(cacheKey);
+    if (disk) {
+      memoryCache.set(cacheKey, disk);
+      cached = disk;
     }
   }
 
-  // Return fresh cache if not forced and within 30 minutes
+  // Serve fresh cache if not forcing
   if (!force && cached && (now - cached.timestamp < CACHE_TTL_MS)) {
-    return { ...cached.payload, cached: true, isFresh: true };
+    return { ...cached.payload, isCached: true };
   }
 
-  // 3. Live fetch from data.gov.in
-  let firstPage;
+  // 3. Live fetch
+  let page1;
   try {
-    firstPage = await fetchAgmarknetChunk({ apiKey: activeKey, district, market, commodity, offset: 0, limit: 10 });
+    page1 = await fetchPage({ district: normDist !== 'ALL' ? normDist : '', market, commodity, offset: 0, limit: 10 });
   } catch (netErr) {
     if (cached) {
-      console.warn(`[Vercel API] Network error, serving cached data for ${normDist}:`, netErr.message);
-      return {
-        ...cached.payload,
-        cached: true,
-        isStaleFallback: true,
-        staleNotice: 'नेटवर्क समस्या के कारण पूर्व सत्यापित सरकारी डेटा प्रदर्शित'
-      };
+      return { ...cached.payload, isCached: true, isStaleFallback: true, staleNotice: 'नेटवर्क समस्या - पूर्व सत्यापित सरकारी डेटा' };
     }
     return {
       success: false,
       isTimeout: Boolean(netErr.isTimeout),
-      error: netErr.message || 'सरकारी सर्वर से संपर्क नहीं हो सका। कृपया इंटरनेट कनेक्शन जांचें।'
+      error: netErr.isTimeout
+        ? 'सरकारी data.gov.in सर्वर से समय-सीमा के भीतर उत्तर नहीं मिला।'
+        : 'सरकारी सर्वर से संपर्क नहीं हो सका: ' + (netErr.message || '')
     };
   }
 
-  // 4. Handle Rate Limit gracefully: serve cached data if available
-  if (firstPage.isRateLimit || firstPage.statusCode === 429) {
+  // Rate limit handling
+  if (page1.isRateLimit || page1.statusCode === 429) {
     if (cached) {
-      console.warn(`[Vercel API] Rate limit hit. Serving cached data for ${normDist}`);
-      return {
-        ...cached.payload,
-        cached: true,
-        isRateLimitProtected: true,
-        rateLimitNotice: 'सरकारी सर्वर अनुरोध सीमा सुरक्षित - पूर्व सत्यापित सरकारी डेटा प्रदर्शित'
-      };
+      return { ...cached.payload, isCached: true, isRateLimitProtected: true, rateLimitNotice: 'अनुरोध सीमा - पूर्व सत्यापित सरकारी डेटा प्रदर्शित' };
     }
-
     return {
       success: false,
       isRateLimit: true,
-      error: 'सरकारी AGMARKNET सर्वर पर अस्थायी अनुरोध सीमा (Rate Limit) पूरी हो गई है। कृपया 30 सेकंड बाद पुनः प्रयास करें।'
+      error: 'सरकारी AGMARKNET सर्वर पर अनुरोध सीमा पूरी हो गई है। कृपया 30 सेकंड बाद पुनः प्रयास करें।'
     };
   }
 
-  if (firstPage.error || !firstPage.data) {
+  if (page1.error || !page1.data) {
     if (cached) {
-      return {
-        ...cached.payload,
-        cached: true,
-        isStaleFallback: true,
-        staleNotice: 'सर्वर रिस्पॉन्स विलंब के कारण पूर्व सत्यापित डेटा प्रदर्शित'
-      };
+      return { ...cached.payload, isCached: true, isStaleFallback: true };
     }
-    return {
-      success: false,
-      isServerError: true,
-      error: firstPage.error || 'data.gov.in से डेटा प्राप्त करने में असमर्थ'
-    };
+    return { success: false, isServerError: true, error: page1.error || 'data.gov.in से डेटा प्राप्त नहीं हो सका।' };
   }
 
-  const total = Number(firstPage.data.total) || 0;
-  const records = Array.isArray(firstPage.data.records) ? [...firstPage.data.records] : [];
+  const total = Number(page1.data.total) || 0;
+  const records = Array.isArray(page1.data.records) ? [...page1.data.records] : [];
 
-  // Paced multi-page batching: fetch at most 1 additional page (up to 20 records) to stay fast
+  // Fetch page 2 if needed (max 20 records total to stay rate-limit safe)
   if (total > records.length && limit > 10 && records.length < 20) {
     try {
-      await new Promise(r => setTimeout(r, 600));
-      const nextPage = await fetchAgmarknetChunk({
-        apiKey: activeKey,
-        district,
+      await new Promise(r => setTimeout(r, 700));
+      const page2 = await fetchPage({
+        district: normDist !== 'ALL' ? normDist : '',
         market,
         commodity,
         offset: records.length,
-        limit: 10
+        limit: Math.min(10, 20 - records.length)
       });
-
-      if (nextPage.data && Array.isArray(nextPage.data.records) && nextPage.data.records.length > 0) {
-        records.push(...nextPage.data.records);
+      if (page2.data && Array.isArray(page2.data.records) && page2.data.records.length > 0) {
+        records.push(...page2.data.records);
       }
-    } catch (err) {
-      // Non-fatal if page 2 fails, we still return page 1 records
-      console.warn('[Vercel API] Warning on page 2 fetch:', err.message);
+    } catch (_) {
+      // Page 2 failure is non-fatal; return page 1 records
     }
   }
 
-  // Format IST timestamp
   const nowIST = new Date().toLocaleString('hi-IN', {
     timeZone: 'Asia/Kolkata',
     dateStyle: 'medium',
@@ -286,50 +246,40 @@ async function fetchMandiRecordsCore({ apiKey = DEFAULT_API_KEY, district, marke
     success: true,
     source: 'AGMARKNET / data.gov.in (कृषि एवं किसान कल्याण मंत्रालय, भारत सरकार)',
     resourceId: RESOURCE_ID,
-    district: district || null,
+    district: normDist !== 'ALL' ? normDist : null,
     totalAvailable: total,
     count: records.length,
     updatedAtIST: nowIST,
     records
   };
 
-  // Save to memory cache and /tmp disk cache
-  mandiMemoryCache.set(cacheKey, {
-    timestamp: now,
-    payload
-  });
-  saveToDiskCache(cacheKey, payload);
+  // Write to both caches
+  const cacheEntry = { timestamp: now, payload };
+  memoryCache.set(cacheKey, cacheEntry);
+  writeTmpCache(cacheKey, payload);
 
-  return { ...payload, cached: false, isFresh: true };
+  return { ...payload, isCached: false };
 }
 
 /**
- * Deduplicated request wrapper
+ * Deduplicated wrapper — if same query is in-flight, share the Promise
  */
-export function fetchMandiRecords(params) {
-  const normDist = params.district ? params.district.trim() : 'ALL';
-  const dedupKey = `${normDist}|${params.market || 'ALL'}|${params.commodity || 'ALL'}`;
-
-  if (inFlightRequests.has(dedupKey)) {
-    return inFlightRequests.get(dedupKey);
-  }
-
-  const promise = fetchMandiRecordsCore(params).finally(() => {
-    inFlightRequests.delete(dedupKey);
-  });
-
-  inFlightRequests.set(dedupKey, promise);
-  return promise;
+function fetchMandi(params) {
+  const key = (params.district || 'ALL') + '|' + (params.market || 'ALL') + '|' + (params.commodity || 'ALL');
+  if (inFlight.has(key)) return inFlight.get(key);
+  const p = fetchCore(params).finally(() => inFlight.delete(key));
+  inFlight.set(key, p);
+  return p;
 }
 
 /**
  * Vercel Serverless Function Handler
  */
 export default async function handler(req, res) {
-  // 1. CORS headers on all responses
+  // CORS headers
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, x-api-key');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 
   if (req.method === 'OPTIONS') {
     res.statusCode = 204;
@@ -342,39 +292,26 @@ export default async function handler(req, res) {
     return res.end(JSON.stringify({ error: 'Method Not Allowed' }));
   }
 
-  // Parse query parameters from req.url or req.query
-  let query = req.query;
-  if (!query && req.url) {
+  // Parse query params
+  let q = req.query || {};
+  if (!req.query && req.url) {
     try {
-      const urlObj = new URL(req.url, 'http://localhost');
-      query = Object.fromEntries(urlObj.searchParams.entries());
-    } catch (e) {
-      query = {};
-    }
+      const u = new URL(req.url, 'http://localhost');
+      q = Object.fromEntries(u.searchParams.entries());
+    } catch (_) { q = {}; }
   }
-  query = query || {};
 
-  const district = (query.district || '').trim();
-  const market = (query.market || '').trim();
-  const commodity = (query.commodity || '').trim();
-  const limit = Math.min(parseInt(query.limit, 10) || 50, 50);
-  const force = query.force === 'true';
-
-  const customKey = (req.headers && req.headers['x-api-key']) || DEFAULT_API_KEY;
+  const district = (q.district || '').trim();
+  const market = (q.market || '').trim();
+  const commodity = (q.commodity || '').trim();
+  const limit = Math.min(parseInt(q.limit, 10) || 50, 50);
+  const force = q.force === 'true';
 
   try {
-    const result = await fetchMandiRecords({
-      apiKey: customKey,
-      district,
-      market,
-      commodity,
-      limit,
-      force
-    });
+    const result = await fetchMandi({ district, market, commodity, limit, force });
 
     res.statusCode = 200;
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
-    // Vercel Edge caching: fresh for 15 minutes, serve stale up to 30 minutes
     res.setHeader('Cache-Control', 'public, s-maxage=900, stale-while-revalidate=1800');
     return res.end(JSON.stringify(result));
   } catch (err) {
