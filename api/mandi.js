@@ -5,8 +5,12 @@
  * Target: Madhya Pradesh, India
  * Official Resource: 9ef84268-d588-465a-a308-a864a43d0070
  * Security: Server-side API key handling (never exposed to frontend)
- * Caching: Multi-tier memory cache + Vercel Edge Cache-Control headers
+ * Caching: Multi-tier memory cache + /tmp disk cache + Vercel Edge Cache-Control headers
  */
+
+import fs from 'fs';
+import path from 'path';
+import os from 'os';
 
 // Official data.gov.in Agmarknet Resource ID
 const RESOURCE_ID = '9ef84268-d588-465a-a308-a864a43d0070';
@@ -26,6 +30,45 @@ const inFlightRequests = new Map();
 // Global request throttler: Minimum gap of 600ms between requests to data.gov.in
 let lastApiRequestTime = 0;
 const MIN_REQUEST_INTERVAL_MS = 600;
+
+// /tmp persistent cache directory for serverless container lifecycle
+const TMP_CACHE_DIR = path.join(os.tmpdir(), 'krishi_mandi_cache');
+
+function initTmpCache() {
+  try {
+    if (!fs.existsSync(TMP_CACHE_DIR)) {
+      fs.mkdirSync(TMP_CACHE_DIR, { recursive: true });
+    }
+  } catch (e) {
+    // Non-fatal if /tmp is restricted
+  }
+}
+initTmpCache();
+
+function getFromDiskCache(cacheKey) {
+  try {
+    const filename = `${cacheKey.replace(/[^a-zA-Z0-9_-]/g, '_')}.json`;
+    const filepath = path.join(TMP_CACHE_DIR, filename);
+    if (fs.existsSync(filepath)) {
+      const data = JSON.parse(fs.readFileSync(filepath, 'utf8'));
+      if (data && data.payload) {
+        return data;
+      }
+    }
+  } catch (e) {}
+  return null;
+}
+
+function saveToDiskCache(cacheKey, payload) {
+  try {
+    const filename = `${cacheKey.replace(/[^a-zA-Z0-9_-]/g, '_')}.json`;
+    const filepath = path.join(TMP_CACHE_DIR, filename);
+    fs.writeFileSync(filepath, JSON.stringify({
+      timestamp: Date.now(),
+      payload
+    }), 'utf8');
+  } catch (e) {}
+}
 
 function throttleApiRequest() {
   const now = Date.now();
@@ -66,7 +109,7 @@ async function fetchAgmarknetChunk({ apiKey, district, market, commodity, offset
   const endpoint = `https://api.data.gov.in/resource/${RESOURCE_ID}?${queryParams.join('&')}`;
 
   const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 12000);
+  const timeoutId = setTimeout(() => controller.abort(), 10000);
 
   try {
     const response = await fetch(endpoint, {
@@ -118,7 +161,9 @@ async function fetchAgmarknetChunk({ apiKey, district, market, commodity, offset
   } catch (err) {
     clearTimeout(timeoutId);
     if (err.name === 'AbortError') {
-      throw new Error('सरकारी सर्वर (data.gov.in) से संपर्क समय-सीमा समाप्त (Timeout)');
+      const timeoutErr = new Error('सरकारी सर्वर (data.gov.in) से संपर्क समय-सीमा समाप्त (Timeout)');
+      timeoutErr.isTimeout = true;
+      throw timeoutErr;
     }
     throw err;
   }
@@ -133,14 +178,23 @@ async function fetchMandiRecordsCore({ apiKey = DEFAULT_API_KEY, district, marke
   const cacheKey = `${normDist}|${market || 'ALL'}|${commodity || 'ALL'}`;
   const now = Date.now();
 
-  const cached = mandiMemoryCache.get(cacheKey);
+  // 1. Check in-memory cache
+  let cached = mandiMemoryCache.get(cacheKey);
 
-  // Return fresh cache if not forced
+  // 2. Check /tmp disk cache if not in memory
+  if (!cached) {
+    cached = getFromDiskCache(cacheKey);
+    if (cached) {
+      mandiMemoryCache.set(cacheKey, cached);
+    }
+  }
+
+  // Return fresh cache if not forced and within 30 minutes
   if (!force && cached && (now - cached.timestamp < CACHE_TTL_MS)) {
     return { ...cached.payload, cached: true, isFresh: true };
   }
 
-  // Live fetch from data.gov.in
+  // 3. Live fetch from data.gov.in
   let firstPage;
   try {
     firstPage = await fetchAgmarknetChunk({ apiKey: activeKey, district, market, commodity, offset: 0, limit: 10 });
@@ -154,10 +208,14 @@ async function fetchMandiRecordsCore({ apiKey = DEFAULT_API_KEY, district, marke
         staleNotice: 'नेटवर्क समस्या के कारण पूर्व सत्यापित सरकारी डेटा प्रदर्शित'
       };
     }
-    throw new Error('सरकारी सर्वर से संपर्क नहीं हो सका। कृपया इंटरनेट कनेक्शन जांचें।');
+    return {
+      success: false,
+      isTimeout: Boolean(netErr.isTimeout),
+      error: netErr.message || 'सरकारी सर्वर से संपर्क नहीं हो सका। कृपया इंटरनेट कनेक्शन जांचें।'
+    };
   }
 
-  // Handle Rate Limit gracefully: serve cached data if available
+  // 4. Handle Rate Limit gracefully: serve cached data if available
   if (firstPage.isRateLimit || firstPage.statusCode === 429) {
     if (cached) {
       console.warn(`[Vercel API] Rate limit hit. Serving cached data for ${normDist}`);
@@ -169,22 +227,11 @@ async function fetchMandiRecordsCore({ apiKey = DEFAULT_API_KEY, district, marke
       };
     }
 
-    // Exponential retry if no cache exists (retry 1: 2000ms, retry 2: 3500ms)
-    await new Promise(r => setTimeout(r, 2000));
-    firstPage = await fetchAgmarknetChunk({ apiKey: activeKey, district, market, commodity, offset: 0, limit: 10 });
-
-    if (firstPage.isRateLimit || firstPage.statusCode === 429) {
-      await new Promise(r => setTimeout(r, 3500));
-      firstPage = await fetchAgmarknetChunk({ apiKey: activeKey, district, market, commodity, offset: 0, limit: 10 });
-    }
-
-    if (firstPage.isRateLimit || firstPage.statusCode === 429) {
-      return {
-        success: false,
-        isRateLimit: true,
-        error: 'सरकारी AGMARKNET सर्वर पर अस्थायी अनुरोध सीमा (Rate Limit) पूरी हो गई है। कृपया कुछ क्षण बाद पुनः प्रयास करें।'
-      };
-    }
+    return {
+      success: false,
+      isRateLimit: true,
+      error: 'सरकारी AGMARKNET सर्वर पर अस्थायी अनुरोध सीमा (Rate Limit) पूरी हो गई है। कृपया 30 सेकंड बाद पुनः प्रयास करें।'
+    };
   }
 
   if (firstPage.error || !firstPage.data) {
@@ -196,37 +243,35 @@ async function fetchMandiRecordsCore({ apiKey = DEFAULT_API_KEY, district, marke
         staleNotice: 'सर्वर रिस्पॉन्स विलंब के कारण पूर्व सत्यापित डेटा प्रदर्शित'
       };
     }
-    throw new Error(firstPage.error || 'data.gov.in से डेटा प्राप्त करने में असमर्थ');
+    return {
+      success: false,
+      isServerError: true,
+      error: firstPage.error || 'data.gov.in से डेटा प्राप्त करने में असमर्थ'
+    };
   }
 
   const total = Number(firstPage.data.total) || 0;
   const records = Array.isArray(firstPage.data.records) ? [...firstPage.data.records] : [];
 
-  // Paced multi-page batching: fetch up to 30 records with 400ms spacing
-  const targetFetchCount = Math.min(total, limit, 30);
-  let currentOffset = records.length;
-
-  while (currentOffset < targetFetchCount) {
+  // Paced multi-page batching: fetch at most 1 additional page (up to 20 records) to stay fast
+  if (total > records.length && limit > 10 && records.length < 20) {
     try {
-      await new Promise(r => setTimeout(r, 400));
+      await new Promise(r => setTimeout(r, 600));
       const nextPage = await fetchAgmarknetChunk({
         apiKey: activeKey,
         district,
         market,
         commodity,
-        offset: currentOffset,
+        offset: records.length,
         limit: 10
       });
 
       if (nextPage.data && Array.isArray(nextPage.data.records) && nextPage.data.records.length > 0) {
         records.push(...nextPage.data.records);
-        currentOffset += nextPage.data.records.length;
-      } else {
-        break;
       }
     } catch (err) {
-      console.warn(`[Vercel API] Warning on pagination offset ${currentOffset}:`, err.message);
-      break;
+      // Non-fatal if page 2 fails, we still return page 1 records
+      console.warn('[Vercel API] Warning on page 2 fetch:', err.message);
     }
   }
 
@@ -248,11 +293,12 @@ async function fetchMandiRecordsCore({ apiKey = DEFAULT_API_KEY, district, marke
     records
   };
 
-  // Save to memory cache
+  // Save to memory cache and /tmp disk cache
   mandiMemoryCache.set(cacheKey, {
     timestamp: now,
     payload
   });
+  saveToDiskCache(cacheKey, payload);
 
   return { ...payload, cached: false, isFresh: true };
 }
@@ -280,6 +326,16 @@ export function fetchMandiRecords(params) {
  * Vercel Serverless Function Handler
  */
 export default async function handler(req, res) {
+  // 1. CORS headers on all responses
+  res.setHeader('Access-Control-Allow-Origin', '*');
+  res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, x-api-key');
+
+  if (req.method === 'OPTIONS') {
+    res.statusCode = 204;
+    return res.end();
+  }
+
   if (req.method !== 'GET') {
     res.statusCode = 405;
     res.setHeader('Content-Type', 'application/json');
@@ -289,14 +345,18 @@ export default async function handler(req, res) {
   // Parse query parameters from req.url or req.query
   let query = req.query;
   if (!query && req.url) {
-    const urlObj = new URL(req.url, 'http://localhost');
-    query = Object.fromEntries(urlObj.searchParams.entries());
+    try {
+      const urlObj = new URL(req.url, 'http://localhost');
+      query = Object.fromEntries(urlObj.searchParams.entries());
+    } catch (e) {
+      query = {};
+    }
   }
   query = query || {};
 
-  const district = query.district || '';
-  const market = query.market || '';
-  const commodity = query.commodity || '';
+  const district = (query.district || '').trim();
+  const market = (query.market || '').trim();
+  const commodity = (query.commodity || '').trim();
   const limit = Math.min(parseInt(query.limit, 10) || 50, 50);
   const force = query.force === 'true';
 

@@ -60,6 +60,8 @@ export default function MandiSection() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [isRateLimited, setIsRateLimited] = useState(false);
+  const [isTimeout, setIsTimeout] = useState(false);
+  const [isServerDown, setIsServerDown] = useState(false);
   const [mandiResponse, setMandiResponse] = useState(null);
   const [lastFetchedAt, setLastFetchedAt] = useState('');
 
@@ -89,6 +91,8 @@ export default function MandiSection() {
     setLoading(true);
     setError(null);
     setIsRateLimited(false);
+    setIsTimeout(false);
+    setIsServerDown(false);
 
     try {
       const res = await fetchLiveMandiPrices({
@@ -102,13 +106,16 @@ export default function MandiSection() {
         setLastFetchedAt(res.fetchedAtIST || calendarInfo.fullTimestampIST);
       } else {
         setMandiResponse(null);
-        if (res.isRateLimit) {
-          setIsRateLimited(true);
-        }
+        if (res.isRateLimit) setIsRateLimited(true);
+        if (res.isTimeout) setIsTimeout(true);
+        if (res.isServerDown) setIsServerDown(true);
         setError(res.error || 'सरकारी मंडी सर्वर से डेटा प्राप्त नहीं हो सका।');
       }
     } catch (err) {
       setMandiResponse(null);
+      const msg = err.message || '';
+      if (msg.includes('429') || msg.toLowerCase().includes('rate limit')) setIsRateLimited(true);
+      if (msg.toLowerCase().includes('timeout') || msg.includes('समय-सीमा')) setIsTimeout(true);
       setError(err.message || 'सरकारी सर्वर से संपर्क नहीं हो सका');
     } finally {
       setLoading(false);
@@ -527,7 +534,11 @@ export default function MandiSection() {
             </span>
             <span>•</span>
             <span>
-              <strong>लाइव भाव प्रविष्टियां:</strong> {filteredRecords.length}
+              <strong>लाइव भाव प्रविष्टियां:</strong> {error ? (
+                <span className="text-red-600 font-semibold">अनुपलब्ध (त्रुटि)</span>
+              ) : (
+                filteredRecords.length
+              )}
             </span>
           </div>
 
@@ -564,15 +575,19 @@ export default function MandiSection() {
               </p>
             </div>
           ) : error ? (
-            /* Error State: Strictly distinguishing Rate Limit vs Server Error (Never showing 0 prices or no-arrival on error) */
+            /* Error State: Strictly distinguishing Rate Limit vs Timeout vs Server Error */
             <div className={`p-6 rounded-2xl text-center space-y-3.5 border ${
-              isRateLimited 
-                ? 'bg-blue-50/90 border-blue-200 text-blue-900' 
+              isRateLimited
+                ? 'bg-blue-50/90 border-blue-200 text-blue-900'
+                : isTimeout
+                ? 'bg-amber-50 border-amber-200 text-amber-900'
                 : 'bg-red-50 border-red-200 text-red-900'
             }`}>
               <div className="w-12 h-12 rounded-2xl mx-auto flex items-center justify-center shadow-xs">
                 {isRateLimited ? (
                   <ShieldCheck className="w-7 h-7 text-blue-600" />
+                ) : isTimeout ? (
+                  <Clock className="w-7 h-7 text-amber-600" />
                 ) : (
                   <AlertTriangle className="w-7 h-7 text-red-600" />
                 )}
@@ -581,11 +596,15 @@ export default function MandiSection() {
                 <h3 className="font-bold text-base">
                   {isRateLimited
                     ? 'सरकारी सर्वर अनुरोध सीमा (API Rate Limit Exceeded)'
+                    : isTimeout
+                    ? 'सरकारी data.gov.in सर्वर से कनेक्शन समय-सीमा समाप्त (Timeout)'
                     : 'सरकारी AGMARKNET सर्वर अस्थायी रूप से अनुपलब्ध है (API Error)'}
                 </h3>
                 <p className="text-xs max-w-lg mx-auto leading-relaxed opacity-90">
                   {isRateLimited
                     ? 'भारत सरकार के AGMARKNET / data.gov.in सर्वर पर वर्तमान में प्रति-मिनट अनुरोध सीमा पूरी हो गई है। सर्वर सुरक्षित अंतराल के साथ स्वचालित रूप से पुनः प्रयास कर रहा है। कृपया 30 सेकंड बाद पुनः प्रयास करें।'
+                    : isTimeout
+                    ? 'सरकारी data.gov.in सर्वर से समय-सीमा के भीतर उत्तर प्राप्त नहीं हुआ। कृपया अपना इंटरनेट कनेक्शन जांचें और पुनः प्रयास करें।'
                     : error}
                 </p>
               </div>
@@ -596,7 +615,11 @@ export default function MandiSection() {
                 <button
                   onClick={() => loadMandiData(true)}
                   className={`px-4 py-2 text-white rounded-xl text-xs font-bold shadow-xs cursor-pointer inline-flex items-center gap-1.5 transition-all ${
-                    isRateLimited ? 'bg-blue-600 hover:bg-blue-700' : 'bg-red-600 hover:bg-red-700'
+                    isRateLimited
+                      ? 'bg-blue-600 hover:bg-blue-700'
+                      : isTimeout
+                      ? 'bg-amber-600 hover:bg-amber-700'
+                      : 'bg-red-600 hover:bg-red-700'
                   }`}
                 >
                   <RefreshCw className="w-3.5 h-3.5" />

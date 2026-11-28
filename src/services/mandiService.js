@@ -147,12 +147,19 @@ export async function fetchLiveMandiPrices({
       throw new Error(errData.error || `सरकारी सर्वर से संपर्क नहीं हो सका (${response.status})`);
     }
 
+    const contentType = response.headers.get('content-type') || '';
+    if (!contentType.includes('application/json')) {
+      throw new Error('सर्वर से अमान्य उत्तर प्राप्त हुआ (JSON अपेक्षित था)।');
+    }
+
     const data = await response.json();
 
     if (!data.success) {
       return {
         success: false,
         isRateLimit: Boolean(data.isRateLimit),
+        isTimeout: Boolean(data.isTimeout),
+        isServerDown: Boolean(data.isServerError),
         error: data.error || 'सरकारी मंडी सर्वर से डेटा प्राप्त नहीं हो सका।',
         records: [],
         mandis: [],
@@ -251,15 +258,24 @@ export async function fetchLiveMandiPrices({
     return result;
   } catch (error) {
     console.error('[MandiService] Error fetching mandi prices:', error);
+    const msg = error.message || '';
+    const isRateLimit = msg.includes('429') || msg.toLowerCase().includes('rate limit') || msg.includes('अनुरोध सीमा');
+    const isTimeout = msg.toLowerCase().includes('timeout') || msg.includes('समय-सीमा');
+    const isServerDown = msg.includes('500') || msg.includes('502') || msg.includes('503') || msg.includes('504');
+
     return {
       success: false,
+      isRateLimit,
+      isTimeout,
+      isServerDown,
       error: error.message || 'सरकारी मंडी सर्वर से कनेक्ट करने में विफल',
       records: [],
       mandis: [],
       officialMandis: getOfficialMandisForDistrict(normDistrict),
       commodities: [],
       totalAvailable: 0,
-      calendarInfo
+      calendarInfo,
+      districtSearched: normDistrict
     };
   }
 }
